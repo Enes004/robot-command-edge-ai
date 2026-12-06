@@ -198,5 +198,61 @@ Raspberry Pi 5 benchmarks remain pending.
 ## Deployment handover
 
 The [measured results](results/README.md) include CSV and JSON reports and plots
-for all four models. See [HANDOVER.md](HANDOVER.md) for the separate deployment
-archive layout, offline inference examples and pending Raspberry Pi 5 work.
+for all models. See [HANDOVER.md](HANDOVER.md) for the deployment archive layout
+and offline inference reference.
+
+## Edge optimization and Raspberry Pi 5 benchmark
+
+### Export FP32 ONNX and apply dynamic INT8 quantization (x86-64 host)
+
+From the repository root with the trained models under `models/` and `data/processed/test.csv`:
+
+```sh
+python -m pip install -r requirements-export.txt
+python -m scripts.export_onnx
+python -m scripts.quantize_onnx
+python -m unittest discover -s tests -v
+```
+
+- `scripts/export_onnx.py` exports `bert-base-uncased` and `distilbert-base-uncased` to self-contained single-file FP32 ONNX models (opset 17, dynamic `batch_size` and `sequence_length`, `max_length=24`), copies `tokenizer.json` and label metadata into each bundle, and verifies parity against PyTorch and Hugging Face `AutoTokenizer` across all 1,879 test commands. Both exports achieved **1,879 / 1,879 (100.00%)** label agreement with PyTorch (`max |Δlogit| = 7.27e-6` for BERT, `8.34e-6` for DistilBERT) and **0** tokenizer mismatches with Rust `tokenizers`.
+- `scripts/quantize_onnx.py` runs `quant_pre_process` (`symbolic_auto_merge`) followed by dynamic `QInt8` quantization (`onnxruntime.quantization.quantize_dynamic`), shrinking both models by **74.9% (3.98×)** while preserving test Macro F1 within ~0.2 percentage points.
+
+### Run the Raspberry Pi 5 edge benchmark
+
+On 64-bit Raspberry Pi OS (without installing PyTorch):
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --only-binary=:all: -r requirements-edge.txt
+
+python -m scripts.benchmark_edge \
+  --output-dir results/edge-benchmark \
+  --threads 4 --warmup 30 --cold-runs 3 \
+  --cooling "Dual-fan active heatsink block (PWM)"
+```
+
+Generate the 300 dpi charts and Markdown summary table from `benchmark_results.json`:
+
+```sh
+python -m scripts.plot_edge_benchmark --input results/edge-benchmark/benchmark_results.json
+```
+
+### Measured Raspberry Pi 5 results
+
+Measured on **Raspberry Pi 5 Model B Rev 1.1** (`aarch64`, 4× Cortex-A76 @ 1.5–2.4 GHz, 8 GB RAM, dual-fan PWM active heatsink), **Debian GNU/Linux 13 (trixie)** (`6.18.50+rpt-rpi-2712`), Python `3.13.5`, `onnxruntime 1.23.2`, `tokenizers 0.23.3`, `scikit-learn 1.7.2`, `joblib 1.6.0`. Each of the six variants ran in an **isolated subprocess** (lazy imports, Linux `VmHWM` peak RSS) at **`batch_size=1`** end-to-end (raw string → tokenization/TF-IDF → inference → decoded label) across all **1,879** test commands (`warmup=30`, `cold_runs=3`, ONNX `intra_op_num_threads=4`, ML `threadpool_limits=1`).
+
+| Model | Precision | Test Acc (%) | Macro F1 (%) | Weight Size (MiB) | Cold Start (ms) | Warm p50 (ms) | Warm p95 (ms) | Throughput (cmd/s) | Peak RSS (MiB) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Logistic Regression | FP64 | 93.08 | 93.44 | 0.77 | 577.4 | 2.59 | 2.62 | 384.9 | 120.7 |
+| Linear SVM | FP64 | 93.29 | 93.60 | 0.77 | 577.6 | 2.18 | 2.21 | 457.8 | 120.3 |
+| BERT (FP32) | FP32 | 93.99 | 94.21 | 417.87 | 829.9 | 44.14 | 54.99 | 21.8 | 709.8 |
+| BERT (INT8) | INT8 | 93.72 | 93.98 | 105.09 | 300.7 | 14.86 | 19.46 | 64.5 | 249.2 |
+| DistilBERT (FP32) | FP32 | 93.93 | 94.16 | 255.54 | 497.6 | 22.54 | 27.82 | 42.9 | 438.2 |
+| DistilBERT (INT8) | INT8 | 93.72 | 93.98 | 64.21 | 194.6 | 7.66 | 9.89 | 125.7 | 156.6 |
+
+- **Thermal & ABBA order verification:** Across both the forward run (`results/edge-benchmark/`, 35.1–60.9 °C) and a full reverse-order ABBA verification run (`results/edge-benchmark-reverse/`, 39.5–63.7 °C), `vcgencmd get_throttled` remained `0x0` for all 12 model runs. Forward vs. reverse warm median latencies differed by **≤ 0.73%** across all six variants, and test Macro F1 scores were bit-for-bit identical.
+- **Key findings:**
+  - Dynamic INT8 quantization sped up BERT by **2.97×** (`44.14 → 14.86 ms`) and DistilBERT by **2.94×** (`22.54 → 7.66 ms`), cut disk size by **74.9% (3.98×)**, and reduced peak RAM by **64.9% / 64.3%**, at a cost of only **-0.23 / -0.18 percentage points** in Macro F1.
+  - Compared to **Linear SVM** (`93.60%` Macro F1, `2.18 ms`, `0.77 MiB`, `120.3 MiB` RSS), **BERT (FP32)** yields only **+0.61 pp** Macro F1 while costing **20.2×** higher latency, **544×** more disk space, and **5.9×** higher peak RAM.
+  - **DistilBERT (INT8)** provides the strongest transformer Pareto trade-off (`93.98%` Macro F1, `7.66 ms` median, `9.89 ms` p95, `64.2 MiB` disk, `156.6 MiB` RSS, `194.6 ms` cold start), while **Linear SVM** remains unbeatable under strict latency/storage budgets.

@@ -1,0 +1,7 @@
+id,model,family,precision,threads,weight_bytes,weight_mib,bundle_mib,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,cold_load_ms,cold_first_infer_ms,cold_total_ms,warm_median_ms,warm_p95_ms,warm_p99_ms,warm_mean_ms,throughput_cmd_per_sec,peak_rss_mib,load_rss_delta_mib,temp_before_c,temp_after_c,throttled_after
+logistic_regression,Logistic Regression,ml,fp64,1,805540,0.768,0.768,0.93081,0.93546,0.93402,0.9344,0.93136,569.44,8.0,577.43,2.592,2.623,2.676,2.597,384.88,120.72,85.08,35.1,36.7,0x0
+linear_svc,Linear SVM,ml,fp64,1,805408,0.768,0.768,0.93294,0.93703,0.93563,0.93602,0.93346,569.81,7.77,577.58,2.179,2.213,2.284,2.184,457.77,120.34,85.03,37.3,37.3,0x0
+bert_fp32,BERT (FP32),onnx,fp32,4,438162755,417.865,418.545,0.93986,0.94307,0.94244,0.94215,0.94048,785.38,44.8,829.94,44.138,54.993,60.82,45.785,21.84,709.75,674.53,37.3,57.6,0x0
+bert_int8,BERT (INT8),onnx,int8,4,110192019,105.087,105.768,0.9372,0.9426,0.93869,0.93982,0.93785,285.21,15.76,300.74,14.855,19.46,21.716,15.505,64.48,249.22,212.81,49.9,55.4,0x0
+distilbert_fp32,DistilBERT (FP32),onnx,fp32,4,267954957,255.542,256.223,0.93933,0.94402,0.94081,0.94164,0.93998,474.65,23.36,497.62,22.537,27.816,30.592,23.305,42.9,438.25,403.03,51.0,60.9,0x0
+distilbert_int8,DistilBERT (INT8),onnx,int8,4,67331608,64.212,64.893,0.9372,0.94267,0.93888,0.93979,0.93793,186.16,8.4,194.57,7.664,9.885,10.901,7.954,125.68,156.58,113.88,53.8,59.3,0x0
