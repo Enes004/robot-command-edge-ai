@@ -256,3 +256,9 @@ Measured on **Raspberry Pi 5 Model B Rev 1.1** (`aarch64`, 4× Cortex-A76 @ 1.5�
   - Dynamic INT8 quantization sped up BERT by **2.97×** (`44.14 → 14.86 ms`) and DistilBERT by **2.94×** (`22.54 → 7.66 ms`), cut disk size by **74.9% (3.98×)**, and reduced peak RAM by **64.9% / 64.3%**, at a cost of only **-0.23 / -0.18 percentage points** in Macro F1.
   - Compared to **Linear SVM** (`93.60%` Macro F1, `2.18 ms`, `0.77 MiB`, `120.3 MiB` RSS), **BERT (FP32)** yields only **+0.61 pp** Macro F1 while costing **20.2×** higher latency, **544×** more disk space, and **5.9×** higher peak RAM.
   - **DistilBERT (INT8)** provides the strongest transformer Pareto trade-off (`93.98%` Macro F1, `7.66 ms` median, `9.89 ms` p95, `64.2 MiB` disk, `156.6 MiB` RSS, `194.6 ms` cold start), while **Linear SVM** remains unbeatable under strict latency/storage budgets.
+
+## BİL482 submission preparation
+
+See [submission/README.md](submission/README.md) for the Colab notebook,
+dataset provenance, archived results, figures, and report and presentation
+checklists. The processed CSVs remain local.

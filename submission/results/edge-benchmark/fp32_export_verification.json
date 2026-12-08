@@ -1,0 +1,294 @@
+{
+  "test_csv": "data/processed/test.csv",
+  "test_rows": 1879,
+  "test_sha256": "dc7c5a1992f97f946d707a9006d54dc12fdb9808fae1bb2a1ca0e38f0b4c54cb",
+  "opset_version": 17,
+  "transformers": {
+    "bert-base-uncased": {
+      "export": {
+        "model": "bert-base-uncased",
+        "precision": "fp32",
+        "opset_version": 17,
+        "max_length": 24,
+        "input_names": [
+          "input_ids",
+          "token_type_ids",
+          "attention_mask"
+        ],
+        "output_names": [
+          "logits"
+        ],
+        "weight_bytes": 438162755,
+        "bundle_bytes": 438876124,
+        "onnx_sha256": "0a1b96c099338cbddf1aed053766c83160280aba5672c1a33097a24954404154",
+        "python": "3.10.12",
+        "dependencies": {
+          "torch": "2.9.1",
+          "transformers": "5.20.2",
+          "tokenizers": "0.23.3",
+          "onnx": "1.23.2",
+          "onnxruntime": "1.23.2"
+        }
+      },
+      "verification": {
+        "tokenizer_parity": {
+          "rows_checked": 1879,
+          "single_mismatches": 0,
+          "batch_mismatches": 0
+        },
+        "dynamic_shape_checks": [
+          {
+            "input_shape": [
+              1,
+              5
+            ],
+            "output_shape": [
+              1,
+              7
+            ]
+          },
+          {
+            "input_shape": [
+              1,
+              24
+            ],
+            "output_shape": [
+              1,
+              7
+            ]
+          },
+          {
+            "input_shape": [
+              4,
+              13
+            ],
+            "output_shape": [
+              4,
+              7
+            ]
+          }
+        ],
+        "pytorch_vs_onnx": {
+          "max_abs_logit_diff": 7.271766662597656e-06,
+          "mean_abs_logit_diff": 5.59846398573427e-07,
+          "single_vs_batch_onnx_max_diff": 0.0,
+          "label_matches": 1879,
+          "total_rows": 1879,
+          "label_agreement": 1.0
+        },
+        "pytorch_test_metrics": {
+          "accuracy": 0.9398616285258116,
+          "macro_precision": 0.943073377569504,
+          "macro_recall": 0.9424403191627232,
+          "macro_f1": 0.9421495091751304,
+          "weighted_f1": 0.9404763582122647
+        },
+        "onnx_fp32_test_metrics": {
+          "accuracy": 0.9398616285258116,
+          "macro_precision": 0.943073377569504,
+          "macro_recall": 0.9424403191627232,
+          "macro_f1": 0.9421495091751304,
+          "weighted_f1": 0.9404763582122647
+        },
+        "onnx_fp32_per_class": {
+          "look_at_obj_in_light": {
+            "precision": 0.9947089947089947,
+            "recall": 0.9947089947089947,
+            "f1-score": 0.9947089947089947,
+            "support": 189.0
+          },
+          "pick_and_place_simple": {
+            "precision": 0.8737864077669902,
+            "recall": 0.9310344827586207,
+            "f1-score": 0.9015025041736227,
+            "support": 290.0
+          },
+          "pick_and_place_with_movable_recep": {
+            "precision": 0.9545454545454546,
+            "recall": 0.9245283018867925,
+            "f1-score": 0.939297124600639,
+            "support": 318.0
+          },
+          "pick_clean_then_place_in_recep": {
+            "precision": 0.9794238683127572,
+            "recall": 0.9224806201550387,
+            "f1-score": 0.9500998003992016,
+            "support": 258.0
+          },
+          "pick_cool_then_place_in_recep": {
+            "precision": 0.8550185873605948,
+            "recall": 0.9349593495934959,
+            "f1-score": 0.8932038834951457,
+            "support": 246.0
+          },
+          "pick_heat_then_place_in_recep": {
+            "precision": 0.9601593625498008,
+            "recall": 0.9450980392156862,
+            "f1-score": 0.9525691699604744,
+            "support": 255.0
+          },
+          "pick_two_obj_and_place": {
+            "precision": 0.9838709677419355,
+            "recall": 0.9442724458204335,
+            "f1-score": 0.9636650868878357,
+            "support": 323.0
+          }
+        }
+      }
+    },
+    "distilbert-base-uncased": {
+      "export": {
+        "model": "distilbert-base-uncased",
+        "precision": "fp32",
+        "opset_version": 17,
+        "max_length": 24,
+        "input_names": [
+          "input_ids",
+          "token_type_ids",
+          "attention_mask"
+        ],
+        "output_names": [
+          "logits"
+        ],
+        "weight_bytes": 267954957,
+        "bundle_bytes": 268668337,
+        "onnx_sha256": "3b779fa52422fa75dbb495299d6ffe00eac45199dfe6405ced8e475e20857aa3",
+        "python": "3.10.12",
+        "dependencies": {
+          "torch": "2.9.1",
+          "transformers": "5.20.2",
+          "tokenizers": "0.23.3",
+          "onnx": "1.23.2",
+          "onnxruntime": "1.23.2"
+        }
+      },
+      "verification": {
+        "tokenizer_parity": {
+          "rows_checked": 1879,
+          "single_mismatches": 0,
+          "batch_mismatches": 0
+        },
+        "dynamic_shape_checks": [
+          {
+            "input_shape": [
+              1,
+              5
+            ],
+            "output_shape": [
+              1,
+              7
+            ]
+          },
+          {
+            "input_shape": [
+              1,
+              24
+            ],
+            "output_shape": [
+              1,
+              7
+            ]
+          },
+          {
+            "input_shape": [
+              4,
+              13
+            ],
+            "output_shape": [
+              4,
+              7
+            ]
+          }
+        ],
+        "pytorch_vs_onnx": {
+          "max_abs_logit_diff": 8.344650268554688e-06,
+          "mean_abs_logit_diff": 5.801349516332266e-07,
+          "single_vs_batch_onnx_max_diff": 0.0,
+          "label_matches": 1879,
+          "total_rows": 1879,
+          "label_agreement": 1.0
+        },
+        "pytorch_test_metrics": {
+          "accuracy": 0.9393294305481639,
+          "macro_precision": 0.9440168664458437,
+          "macro_recall": 0.9408100424645267,
+          "macro_f1": 0.9416380813165969,
+          "weighted_f1": 0.9399843693353099
+        },
+        "onnx_fp32_test_metrics": {
+          "accuracy": 0.9393294305481639,
+          "macro_precision": 0.9440168664458437,
+          "macro_recall": 0.9408100424645267,
+          "macro_f1": 0.9416380813165969,
+          "weighted_f1": 0.9399843693353099
+        },
+        "onnx_fp32_per_class": {
+          "look_at_obj_in_light": {
+            "precision": 0.9947089947089947,
+            "recall": 0.9947089947089947,
+            "f1-score": 0.9947089947089947,
+            "support": 189.0
+          },
+          "pick_and_place_simple": {
+            "precision": 0.8492307692307692,
+            "recall": 0.9517241379310345,
+            "f1-score": 0.8975609756097561,
+            "support": 290.0
+          },
+          "pick_and_place_with_movable_recep": {
+            "precision": 0.946031746031746,
+            "recall": 0.9371069182389937,
+            "f1-score": 0.9415481832543444,
+            "support": 318.0
+          },
+          "pick_clean_then_place_in_recep": {
+            "precision": 0.9834710743801653,
+            "recall": 0.9224806201550387,
+            "f1-score": 0.952,
+            "support": 258.0
+          },
+          "pick_cool_then_place_in_recep": {
+            "precision": 0.87890625,
+            "recall": 0.9146341463414634,
+            "f1-score": 0.896414342629482,
+            "support": 246.0
+          },
+          "pick_heat_then_place_in_recep": {
+            "precision": 0.975,
+            "recall": 0.9176470588235294,
+            "f1-score": 0.9454545454545454,
+            "support": 255.0
+          },
+          "pick_two_obj_and_place": {
+            "precision": 0.9807692307692307,
+            "recall": 0.9473684210526315,
+            "f1-score": 0.9637795275590552,
+            "support": 323.0
+          }
+        }
+      }
+    }
+  },
+  "ml_baselines": {
+    "logistic_regression": {
+      "weight_bytes": 805540,
+      "test_metrics": {
+        "accuracy": 0.9308142629058009,
+        "macro_precision": 0.935464516267076,
+        "macro_recall": 0.9340163901613451,
+        "macro_f1": 0.9344028107482384,
+        "weighted_f1": 0.931356278461392
+      }
+    },
+    "linear_svc": {
+      "weight_bytes": 805408,
+      "test_metrics": {
+        "accuracy": 0.9329430548163917,
+        "macro_precision": 0.9370325697086688,
+        "macro_recall": 0.9356347066641929,
+        "macro_f1": 0.9360223941909174,
+        "weighted_f1": 0.9334570928636321
+      }
+    }
+  }
+}

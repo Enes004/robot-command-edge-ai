@@ -1,0 +1,5 @@
+model,precision,weight_bytes,weight_mib,bundle_mib,size_reduction_pct,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,macro_f1_delta,fp32_label_agreement_pct
+bert-base-uncased,fp32,438162755,417.86,418.55,0.0,0.93986,0.94307,0.94244,0.94215,0.94048,0.0,100.0
+bert-base-uncased,int8,110192019,105.09,105.77,74.85,0.93667,0.94277,0.93813,0.93952,0.93743,-0.00263,97.76
+distilbert-base-uncased,fp32,267954957,255.54,256.22,0.0,0.93933,0.94402,0.94081,0.94164,0.93998,0.0,100.0
+distilbert-base-uncased,int8,67331608,64.21,64.89,74.87,0.93827,0.94394,0.93976,0.94074,0.93902,-0.0009,98.78
