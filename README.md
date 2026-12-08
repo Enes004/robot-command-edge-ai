@@ -2,6 +2,20 @@
 
 Natural language robot command classification using classical ML and Transformers, with INT8 quantization and edge deployment on Raspberry Pi 5.
 
+## Repository structure
+
+| Path | Description |
+| --- | --- |
+| `scripts/` | Dataset preparation, ML baseline training, Transformer fine-tuning/evaluation, ONNX export, INT8 quantization, and Raspberry Pi 5 benchmarking pipelines |
+| `tests/` | Offline unit tests covering dataset splitting, baselines, transformer training, and edge ONNX/INT8 pipeline |
+| `notebooks/` | GPU Colab training notebook ([alfred_transformer_training.ipynb](notebooks/alfred_transformer_training.ipynb)) |
+| `results/` | Recorded experiment CSV/JSON tables, metrics, and 300 dpi plots ([results/README.md](results/README.md)) |
+| `submission/` | Self-contained BİL482 delivery bundle with executed notebook ([BIL482_Robot_Command_Classification.ipynb](submission/BIL482_Robot_Command_Classification.ipynb)), figures, bundled source/results/requirements, and [checklists/](submission/checklists/) |
+| `requirements-*.txt` | Pinned dependencies per stage (`data`, `ml`, `transformers`, `export`, `edge`) |
+| `HANDOVER.md` | Deployment archive layout and offline inference reference ([HANDOVER.md](HANDOVER.md)) |
+
+> Local-only directories ignored by Git: `data/` (ALFRED raw archive and processed CSVs) and `models/` (trained checkpoints, joblib pipelines, and exported ONNX models).
+
 ## Prepare the ALFRED dataset
 
 Run from the repository root with Python 3.10 or newer, `curl`, and `7z`.
@@ -259,6 +273,8 @@ Measured on **Raspberry Pi 5 Model B Rev 1.1** (`aarch64`, 4× Cortex-A76 @ 1.5�
 
 ## BİL482 submission preparation
 
-See [submission/README.md](submission/README.md) for the Colab notebook,
-dataset provenance, archived results, figures, and report and presentation
-checklists. The processed CSVs remain local.
+See [submission/README.md](submission/README.md) for the self-contained BİL482
+delivery bundle, including the executed notebook
+([submission/BIL482_Robot_Command_Classification.ipynb](submission/BIL482_Robot_Command_Classification.ipynb)),
+dataset provenance, archived results, figures, and
+[submission/checklists/](submission/checklists/). The processed CSVs remain local.

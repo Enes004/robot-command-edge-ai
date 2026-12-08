@@ -5,6 +5,7 @@ Rapor ve sunum ekip tarafından hazırlanıyor. Tek ZIP tesliminden önce en az 
 | Konum | İçerik |
 | --- | --- |
 | `BIL482_Robot_Command_Classification.ipynb` | Açıklamalar, kayıtlı deneyler ve gerçek checkpoint değerlendirmesi |
+| `checklists/` | [Teslim](checklists/SUBMISSION_CHECKLIST.md), [rapor](checklists/REPORT_CHECKLIST.md) ve [sunum](checklists/PRESENTATION_CHECKLIST.md) kontrol listeleri |
 | `dataset/` | Sabit CSV bölümleri, özet, etiket eşlemesi ve veri kaynakları |
 | `figures/` | 300 dpi grafikler ve temsili mimari şemalar |
 | `results/` | Deney CSV/JSON verileri, iki Pi ölçümü ve tahminleri |
