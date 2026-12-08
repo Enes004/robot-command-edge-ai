@@ -1,6 +1,3 @@
-/dataset/train.csv
-/dataset/validation.csv
-/dataset/test.csv
 /models/
 /runs/
 /report.pdf

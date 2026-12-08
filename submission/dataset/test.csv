@@ -1,0 +1,1880 @@
+task_desc,task_type,task_id
+Examine a bowl using the light of a lamp.,look_at_obj_in_light,trial_T20190908_204915_583447
+Examine the bowl under light from the lamp,look_at_obj_in_light,trial_T20190908_204915_583447
+"Pick up a clear container, turn on a lamp.",look_at_obj_in_light,trial_T20190908_204915_583447
+Pick up remote and turn lamp on to look at it.,look_at_obj_in_light,trial_T20190909_110104_492441
+pick up the remote and turn on the light,look_at_obj_in_light,trial_T20190909_110104_492441
+To pick up a remote and turn on the lamp.,look_at_obj_in_light,trial_T20190909_110104_492441
+Bring the newspaper to the table with the lamp on it.,look_at_obj_in_light,trial_T20190906_234500_634705
+Look at the newspaper under the light of the table lamp,look_at_obj_in_light,trial_T20190906_234500_634705
+Read the newspaper by the light of the lamp.,look_at_obj_in_light,trial_T20190906_234500_634705
+Examine a laptop computer by the light of a small lamp.,look_at_obj_in_light,trial_T20190909_001814_883589
+Examine a laptop using the light of a lamp.,look_at_obj_in_light,trial_T20190909_001814_883589
+Examine the computer in the lamp light.,look_at_obj_in_light,trial_T20190909_001814_883589
+Inspect the phone using the light of the lamp.,look_at_obj_in_light,trial_T20190907_215610_331469
+Look at the cell phone under the light of the floor lamp,look_at_obj_in_light,trial_T20190907_215610_331469
+"pick up a cell phone, turn on the lamp light",look_at_obj_in_light,trial_T20190907_215610_331469
+"Grab the newspaper on the coffee table, turn on the lamp on side table",look_at_obj_in_light,trial_T20190906_234518_391010
+Take the newspaper and turn on the light.,look_at_obj_in_light,trial_T20190906_234518_391010
+While holding the newspaper turn on the light on the table.,look_at_obj_in_light,trial_T20190906_234518_391010
+Examine a cushion using the light of a lamp.,look_at_obj_in_light,trial_T20190908_232421_645610
+Pick up a pillow to look at it under a lit lamp.,look_at_obj_in_light,trial_T20190908_232421_645610
+Take a mat from the bed and turn on the table lamp,look_at_obj_in_light,trial_T20190908_232421_645610
+Pick up a pencil after turning the light on.,look_at_obj_in_light,trial_T20190909_064559_200594
+Pick up a pencil using the light of a lamp.,look_at_obj_in_light,trial_T20190909_064559_200594
+Turn on the lamp and pick up a pencil.,look_at_obj_in_light,trial_T20190909_064559_200594
+Examine the white tea pot under light of the floor lamp,look_at_obj_in_light,trial_T20190906_205726_057580
+Find the teapot and turn on the lamp.,look_at_obj_in_light,trial_T20190906_205726_057580
+"Grab the pot on the floor, turn on the floor lamp",look_at_obj_in_light,trial_T20190906_205726_057580
+Look at a disk by the light of the lamp.,look_at_obj_in_light,trial_T20190908_051139_258301
+Turn on the lamp in the bedroom.,look_at_obj_in_light,trial_T20190908_051139_258301
+Turn on your bedside lamp.,look_at_obj_in_light,trial_T20190908_051139_258301
+Examine a credit card in the light of a tall lamp.,look_at_obj_in_light,trial_T20190906_205653_775860
+Examine the credit card by light of the floor lamp.,look_at_obj_in_light,trial_T20190906_205653_775860
+Turn the lamp light on to see the card,look_at_obj_in_light,trial_T20190906_205653_775860
+drop a watch under a bed lamp and turn on the bed lamp,look_at_obj_in_light,trial_T20190907_001919_953335
+"Grab the watch on the table, turn on the lamp",look_at_obj_in_light,trial_T20190907_001919_953335
+turn on a lamp on a black desk while holding a wrist watch,look_at_obj_in_light,trial_T20190907_001919_953335
+"Grab the computer from the arm chair, turn off the floor lamp",look_at_obj_in_light,trial_T20190907_130001_953970
+To pick up a laptop before turning off a lamp.,look_at_obj_in_light,trial_T20190907_130001_953970
+Turn off the lamp,look_at_obj_in_light,trial_T20190907_130001_953970
+Examine a box using the light of a lamp.,look_at_obj_in_light,trial_T20190908_140203_064540
+"Pick up box from shelves, turn on table lamp.",look_at_obj_in_light,trial_T20190908_140203_064540
+"take the white box from under the TV, turn on the lamp",look_at_obj_in_light,trial_T20190908_140203_064540
+Examine a pillow by the light of a dresser lamp,look_at_obj_in_light,trial_T20190907_224200_196003
+"get a pillow from the bed, take it to the nightstand and turn on the lamp",look_at_obj_in_light,trial_T20190907_224200_196003
+Look at a pillow in the light of a lamp on a dresser.,look_at_obj_in_light,trial_T20190907_224200_196003
+Examine a blue vase by the light of the tall lamp.,look_at_obj_in_light,trial_T20190908_034944_835094
+turn on a floor lamp with a blue disk in hand,look_at_obj_in_light,trial_T20190908_034944_835094
+Turn on the lamp while holding the blue candle holder.,look_at_obj_in_light,trial_T20190908_034944_835094
+Look at  the tea pot by lamp light.,look_at_obj_in_light,trial_T20190907_122605_006021
+Turn on the lamp while holding a teapot.,look_at_obj_in_light,trial_T20190907_122605_006021
+turn on the lamp while holding a water spout,look_at_obj_in_light,trial_T20190907_122605_006021
+Examine the book by the light on the table.,look_at_obj_in_light,trial_T20190907_014417_271891
+Get book from bed walk to table and turn on lamp on table.,look_at_obj_in_light,trial_T20190907_014417_271891
+Inspect a book by lamplight.,look_at_obj_in_light,trial_T20190907_014417_271891
+Inspect a newspaper by lamplight.,look_at_obj_in_light,trial_T20190909_045123_249769
+Look at a newspaper under a lit lamp.,look_at_obj_in_light,trial_T20190909_045123_249769
+turn on the lamp to pick up the newspaper,look_at_obj_in_light,trial_T20190909_045123_249769
+Examine a set of keys by the light of a table lamp.,look_at_obj_in_light,trial_T20190906_202513_646704
+Examine the keys by the light of a lamp.,look_at_obj_in_light,trial_T20190906_202513_646704
+To get keys off the dresser and turn on the lamp on the dresser.,look_at_obj_in_light,trial_T20190906_202513_646704
+Examine a cloth by the light of a desk lamp.,look_at_obj_in_light,trial_T20190907_235325_604362
+Look at the rag in the light.,look_at_obj_in_light,trial_T20190907_235325_604362
+turn on the bed lamp while holding a cloth,look_at_obj_in_light,trial_T20190907_235325_604362
+Pick a book up and turn a lamp on.,look_at_obj_in_light,trial_T20190909_152354_870891
+pick up a book on the bed and view it in the lamp light,look_at_obj_in_light,trial_T20190909_152354_870891
+Turn on the lamp on the desk while holding a book,look_at_obj_in_light,trial_T20190909_152354_870891
+Examine the green cloth under the light of the table lamp,look_at_obj_in_light,trial_T20190906_194038_161260
+"Pick up the green cloth by the window, turn on the lamp on the night stand",look_at_obj_in_light,trial_T20190906_194038_161260
+Turn on a light as you hold a green washcloth.,look_at_obj_in_light,trial_T20190906_194038_161260
+"Grab the phone from the black cabinet, turn on the floor lamp",look_at_obj_in_light,trial_T20190907_144317_975972
+Turn on the lamp while holding a cell phone.,look_at_obj_in_light,trial_T20190907_144317_975972
+With a phone in hand turn on the lamp.,look_at_obj_in_light,trial_T20190907_144317_975972
+Examine a coffee mug under a lamp.,look_at_obj_in_light,trial_T20190908_045036_103114
+Look at a mug under a lamp,look_at_obj_in_light,trial_T20190908_045036_103114
+turn on the lamp to see the mug,look_at_obj_in_light,trial_T20190908_045036_103114
+Grab a CD and turn on the lamp.,look_at_obj_in_light,trial_T20190909_032921_008718
+Look at a CD under a lit lamp.,look_at_obj_in_light,trial_T20190909_032921_008718
+Turn on the lamp while holding a disc.,look_at_obj_in_light,trial_T20190909_032921_008718
+Hold a pen and turn the lamp on.,look_at_obj_in_light,trial_T20190909_044929_695149
+Turn a bedside lamp on while holding a pen.,look_at_obj_in_light,trial_T20190909_044929_695149
+turn on table lamp with pen in hand,look_at_obj_in_light,trial_T20190909_044929_695149
+Look at a credit card under the light of a desk lamp.,look_at_obj_in_light,trial_T20190906_201548_667159
+Turn on the lamp while holding the credit  card.,look_at_obj_in_light,trial_T20190906_201548_667159
+While holding a credit card turn on the lamp.,look_at_obj_in_light,trial_T20190906_201548_667159
+Inspect a blue pen by the light of the lamp.,look_at_obj_in_light,trial_T20190907_000456_839800
+Turn the lamp on  in the corner.,look_at_obj_in_light,trial_T20190907_000456_839800
+View a pen by lamp light.,look_at_obj_in_light,trial_T20190907_000456_839800
+Examine a vase by the light of a desk lamp.,look_at_obj_in_light,trial_T20190907_150431_362791
+Examine the yellow cover by the light of the lamp,look_at_obj_in_light,trial_T20190907_150431_362791
+pick up lid while turning on lamp,look_at_obj_in_light,trial_T20190907_150431_362791
+Carry a phone while turning on a lamp,look_at_obj_in_light,trial_T20190907_215525_285640
+Retrieve smart phone from couch and turn on some lights.,look_at_obj_in_light,trial_T20190907_215525_285640
+To turn the lamp on.,look_at_obj_in_light,trial_T20190907_215525_285640
+examine a plate with a lamp,look_at_obj_in_light,trial_T20190908_075846_888051
+examine the black plate by the lamp light,look_at_obj_in_light,trial_T20190908_075846_888051
+Hold a plate while turning on a lamp,look_at_obj_in_light,trial_T20190908_075846_888051
+Hold a box of tissues in front of a lit lamp.,look_at_obj_in_light,trial_T20190908_045203_114143
+Pick up a box of tissue from a lit desk,look_at_obj_in_light,trial_T20190908_045203_114143
+turn on desk lamp and pick up tissue box,look_at_obj_in_light,trial_T20190908_045203_114143
+Get the pen and turn on the light,look_at_obj_in_light,trial_T20190909_085506_003852
+Look at a pen by the light of a lamp.,look_at_obj_in_light,trial_T20190909_085506_003852
+Look at a pen under a lit lamp.,look_at_obj_in_light,trial_T20190909_085506_003852
+"Grab the bowl from the dresser, turn on the lamp",look_at_obj_in_light,trial_T20190907_094410_444756
+pick up cup while turning on lamp that is on dresser,look_at_obj_in_light,trial_T20190907_094410_444756
+Picking up a bowl from a dresser.,look_at_obj_in_light,trial_T20190907_094410_444756
+Examine a newspaper under the lamp.,look_at_obj_in_light,trial_T20190908_120249_264066
+Pick up the newspaper and turn on the lamp on the desk.,look_at_obj_in_light,trial_T20190908_120249_264066
+Read a newspaper by the light of a lamp.,look_at_obj_in_light,trial_T20190908_120249_264066
+Examine a vase by the light of a floor lamp.,look_at_obj_in_light,trial_T20190908_035003_943355
+Examine a vase in lamp light.,look_at_obj_in_light,trial_T20190908_035003_943355
+Turn on the Corner light.,look_at_obj_in_light,trial_T20190908_035003_943355
+Examine a clock using the light of a lamp.,look_at_obj_in_light,trial_T20190908_192756_298295
+Pick a clock up and turn a lamp on.,look_at_obj_in_light,trial_T20190908_192756_298295
+Turn on the lamp on the chest of drawers by the door.,look_at_obj_in_light,trial_T20190908_192756_298295
+Carry a cassette to a lamp and turn it on,look_at_obj_in_light,trial_T20190908_113226_117384
+"Pick up credit card off of table, go to lamp and turn it on.",look_at_obj_in_light,trial_T20190908_113226_117384
+Pick up the credit card and turn on the lamp.,look_at_obj_in_light,trial_T20190908_113226_117384
+Examine a cardboard box better by turning off the light from a floor lamp.,look_at_obj_in_light,trial_T20190906_211925_059562
+Examine the box next to the light of a tall lamp.,look_at_obj_in_light,trial_T20190906_211925_059562
+"Grab the box on the table, turn off the floor lamp by the sofa",look_at_obj_in_light,trial_T20190906_211925_059562
+Examine the green cloth under light of the table lamp,look_at_obj_in_light,trial_T20190906_194104_882784
+"Pick up the green cloth on the floor, turn on the lamp on the night stand",look_at_obj_in_light,trial_T20190906_194104_882784
+Take a green rag to the left bedside lamp to turn it on,look_at_obj_in_light,trial_T20190906_194104_882784
+Carry a gold statue while turning off a lamp,look_at_obj_in_light,trial_T20190908_103535_532023
+Inspect a statue near a lamp.,look_at_obj_in_light,trial_T20190908_103535_532023
+turn a lamp off while holding a trophy,look_at_obj_in_light,trial_T20190908_103535_532023
+Examine a figurine in lamp light.,look_at_obj_in_light,trial_T20190908_071304_936544
+"grab the statue on the coffee table, turn on the floor lamp",look_at_obj_in_light,trial_T20190908_071304_936544
+Turn a lamp on while holding a statue.,look_at_obj_in_light,trial_T20190908_071304_936544
+Examine a piece of a vase by the light of a floor lamp.,look_at_obj_in_light,trial_T20190908_034922_775481
+Grab a vase from the dining table and examine the vase under a lamp's light.,look_at_obj_in_light,trial_T20190908_034922_775481
+To retrieve the blue object to hold up against the lamp.,look_at_obj_in_light,trial_T20190908_034922_775481
+Carry a pen while turning on a lamp,look_at_obj_in_light,trial_T20190907_180922_034140
+Get the pen from the table and go turn on the floor lamp.,look_at_obj_in_light,trial_T20190907_180922_034140
+"Turn on the lamp, across from the desk where you go the pen.",look_at_obj_in_light,trial_T20190907_180922_034140
+Examine a bowl in lamp light.,look_at_obj_in_light,trial_T20190908_024019_183353
+turn on the bed lamp while holding the plate,look_at_obj_in_light,trial_T20190908_024019_183353
+Turn on the lamp while holding the bowl.,look_at_obj_in_light,trial_T20190908_024019_183353
+Examine the pen by the light,look_at_obj_in_light,trial_T20190907_180857_888197
+Inspect a pen under the light of a lamp.,look_at_obj_in_light,trial_T20190907_180857_888197
+Look at the pen under light from the floor lamp,look_at_obj_in_light,trial_T20190907_180857_888197
+Examine a glass vase in the light of a lamp.,look_at_obj_in_light,trial_T20190906_224945_676475
+Inspect a vase near a lit lamp.,look_at_obj_in_light,trial_T20190906_224945_676475
+View a vase by the light of a lamp.,look_at_obj_in_light,trial_T20190906_224945_676475
+Examine a cell phone by the light of a floor lamp.,look_at_obj_in_light,trial_T20190907_215548_528716
+examine a cell phone with light from a lamp,look_at_obj_in_light,trial_T20190907_215548_528716
+Turn on the floor lamp while carrying a phone,look_at_obj_in_light,trial_T20190907_215548_528716
+Examine a mug by the light of a small lamp.,look_at_obj_in_light,trial_T20190907_041056_308386
+Look at the mug in the lamp light.,look_at_obj_in_light,trial_T20190907_041056_308386
+Pick up a mug from a desk and turn on the lamp,look_at_obj_in_light,trial_T20190907_041056_308386
+Examine a pillow at the light of a lamp.,look_at_obj_in_light,trial_T20190907_034855_345410
+Turn on a light as you hold a pillow.,look_at_obj_in_light,trial_T20190907_034855_345410
+Turn on the light while holding a pillow.,look_at_obj_in_light,trial_T20190907_034855_345410
+Examine a bronze statue in the light of a tall lamp.,look_at_obj_in_light,trial_T20190908_062602_341755
+Turn on a lamp with a statue.,look_at_obj_in_light,trial_T20190908_062602_341755
+Turn the lamp on with a statue in your hand.,look_at_obj_in_light,trial_T20190908_062602_341755
+Examine a glass bowl using the light from a floor lamp.,look_at_obj_in_light,trial_T20190906_224958_143497
+"Grab the pot, turn on the floor lamp",look_at_obj_in_light,trial_T20190906_224958_143497
+View a vase by lamp light.,look_at_obj_in_light,trial_T20190906_224958_143497
+"Pick up pen from end of table, return to other end of table to turn on light",look_at_obj_in_light,trial_T20190909_020734_953975
+"pick up pen, turn on lamp",look_at_obj_in_light,trial_T20190909_020734_953975
+Pick up the pen from the dresser and turn the lamp on.,look_at_obj_in_light,trial_T20190909_020734_953975
+Inspect a laptop with a tall lamp.,look_at_obj_in_light,trial_T20190907_204105_603210
+Turn on the floor lamp using the console as a remote control.,look_at_obj_in_light,trial_T20190907_204105_603210
+Turn on the lamp in the right corner of the room while holding a lap top.,look_at_obj_in_light,trial_T20190907_204105_603210
+Carry an alarm clock while turning on a lamp,look_at_obj_in_light,trial_T20190907_174127_043461
+examine an alarm clock by the light of the lamp on the dresser,look_at_obj_in_light,trial_T20190907_174127_043461
+Pick up the alarm clock and turn on the lamp.,look_at_obj_in_light,trial_T20190907_174127_043461
+"Grab the box in the corner, turn on the night stand",look_at_obj_in_light,trial_T20190906_184930_811605
+Inspect a box in front of a lit lamp.,look_at_obj_in_light,trial_T20190906_184930_811605
+"Walk by a bed, pick up an empty box, turn on a light.",look_at_obj_in_light,trial_T20190906_184930_811605
+Pick up a CD.,look_at_obj_in_light,trial_T20190906_200435_424001
+Pick up the CD behind the clock.,look_at_obj_in_light,trial_T20190906_200435_424001
+"Turn on the lamp on the table, take the CD near the clock",look_at_obj_in_light,trial_T20190906_200435_424001
+Examine a blue cloth by the light of a desk lamp.,look_at_obj_in_light,trial_T20190908_170503_844252
+Examine the rag by the light of the lamp on the desk.,look_at_obj_in_light,trial_T20190908_170503_844252
+Pick up a towel and turn a light on.,look_at_obj_in_light,trial_T20190908_170503_844252
+Examine a bowl in the lamp light.,look_at_obj_in_light,trial_T20190908_230635_560113
+Examine a bowl using the light from the lamp on the desk.,look_at_obj_in_light,trial_T20190908_230635_560113
+Examine a wooden bowl in the light of a small lamp.,look_at_obj_in_light,trial_T20190908_230635_560113
+Inspect a mug with a lamp.,look_at_obj_in_light,trial_T20190908_155916_103990
+Look at a coffee mug under a lamp,look_at_obj_in_light,trial_T20190908_155916_103990
+Pick up a mug and turn a lamp on.,look_at_obj_in_light,trial_T20190908_155916_103990
+Carry a pencil while turning on a lamp,look_at_obj_in_light,trial_T20190907_235854_062993
+Examine the blue pencil by the light of the lamp on the desk.,look_at_obj_in_light,trial_T20190907_235854_062993
+Turn on the lamp on the desk.,look_at_obj_in_light,trial_T20190907_235854_062993
+Examine a tennis racket in the light of a small lamp.,look_at_obj_in_light,trial_T20190907_003948_761106
+Examine the racket with the light of the desk lamp.,look_at_obj_in_light,trial_T20190907_003948_761106
+turn on the table lamp with the bat,look_at_obj_in_light,trial_T20190907_003948_761106
+Move a spray bottle from the top of a toilet to a drawer.,pick_and_place_simple,trial_T20190909_071833_221808
+"Put a spray bottle in the drawer, under the sink.",pick_and_place_simple,trial_T20190909_071833_221808
+To place the white spray bottle in the drawer under the sink.,pick_and_place_simple,trial_T20190909_071833_221808
+Place a glass on a table.,pick_and_place_simple,trial_T20190909_053321_571622
+Put a gold decoration on the end table.,pick_and_place_simple,trial_T20190909_053321_571622
+put the gold jar on to the small table,pick_and_place_simple,trial_T20190909_053321_571622
+Move the cell phone to the nightstand.,pick_and_place_simple,trial_T20190909_150146_042485
+Put a phone on the nightstand.,pick_and_place_simple,trial_T20190909_150146_042485
+put phone on night stand,pick_and_place_simple,trial_T20190909_150146_042485
+Move a lotion bottle to a cabinet.,pick_and_place_simple,trial_T20190908_110224_056978
+Pick up the soap dispenser and put it in the cabinet.,pick_and_place_simple,trial_T20190908_110224_056978
+"Place lotion under a vanity, in a cabinet.",pick_and_place_simple,trial_T20190908_110224_056978
+Move a bottle to the back of a toilet.,pick_and_place_simple,trial_T20190908_112135_164068
+Place a soap bottle on the top of a toilet.,pick_and_place_simple,trial_T20190908_112135_164068
+Put a dispenser on the back of the toilet.,pick_and_place_simple,trial_T20190908_112135_164068
+Move a statue to a side table.,pick_and_place_simple,trial_T20190909_035300_008956
+Put the statue from the coffee table on the end table.,pick_and_place_simple,trial_T20190909_035300_008956
+To move the man statue to the black side table.,pick_and_place_simple,trial_T20190909_035300_008956
+Move a watering can to the coffee table.,pick_and_place_simple,trial_T20190908_134510_511294
+Pick up the tea kettle and put it on the table.,pick_and_place_simple,trial_T20190908_134510_511294
+Put a watering can on a table.,pick_and_place_simple,trial_T20190908_134510_511294
+Move a cardboard box to the wooden desk.,pick_and_place_simple,trial_T20190908_000943_623511
+Place an empty box on the desk.,pick_and_place_simple,trial_T20190908_000943_623511
+To move an empty box from the floor to a desk.,pick_and_place_simple,trial_T20190908_000943_623511
+Move the plate by the phone to the TV cabinet,pick_and_place_simple,trial_T20190907_013508_041432
+put a black plate on top of the light brown cabinet,pick_and_place_simple,trial_T20190907_013508_041432
+Put a plate on the the TV stand.,pick_and_place_simple,trial_T20190907_013508_041432
+Place the sponge inside the cabinet below the microwave.,pick_and_place_simple,trial_T20190906_192854_230657
+Put a sponge in the cabinet.,pick_and_place_simple,trial_T20190906_192854_230657
+put the green sponge in the cupboard below the microwave,pick_and_place_simple,trial_T20190906_192854_230657
+get a soap container to put on the back of the toilet,pick_and_place_simple,trial_T20190908_123003_385685
+Move the bottle from the cabinet to the toilet,pick_and_place_simple,trial_T20190908_123003_385685
+Move the bottle of lotion.,pick_and_place_simple,trial_T20190908_123003_385685
+Move a bottle of soap from a counter top to a metal cart.,pick_and_place_simple,trial_T20190909_100609_714213
+Move a bottle to the bathroom shelf,pick_and_place_simple,trial_T20190909_100609_714213
+Put a bottle on the top shelf of the wire rack.,pick_and_place_simple,trial_T20190909_100609_714213
+put a remote by a tv,pick_and_place_simple,trial_T20190907_154756_629170
+Put a remote control by the television.,pick_and_place_simple,trial_T20190907_154756_629170
+To move the remote control near the television.,pick_and_place_simple,trial_T20190907_154756_629170
+move the disc from the cabinet to the night stand,pick_and_place_simple,trial_T20190908_002246_523800
+Place a CD on the night stand,pick_and_place_simple,trial_T20190908_002246_523800
+Transfer the CD from the desk to the bedside table.,pick_and_place_simple,trial_T20190908_002246_523800
+Move a bottle from the sink to the toilet.,pick_and_place_simple,trial_T20190908_015553_305032
+Move pump bottle to back of toilet.,pick_and_place_simple,trial_T20190908_015553_305032
+Place the bottle from the sink counter on the toilet basin.,pick_and_place_simple,trial_T20190908_015553_305032
+Put a hand towel in the sink.,pick_and_place_simple,trial_T20190909_032528_576498
+Put a towel in a sink.,pick_and_place_simple,trial_T20190909_032528_576498
+To move a towel from the wall to the left side of the sink.,pick_and_place_simple,trial_T20190909_032528_576498
+drop a plunger inside a cupboard,pick_and_place_simple,trial_T20190908_021510_064551
+Place a toilet plunger in the bathroom vanity.,pick_and_place_simple,trial_T20190908_021510_064551
+Put a plunger in the cabinet beneath the sink,pick_and_place_simple,trial_T20190908_021510_064551
+Place a cardboard roll on a toilet paper holder.,pick_and_place_simple,trial_T20190908_225522_245107
+Place an empty toilet paper roll on a toilet paper roll holder,pick_and_place_simple,trial_T20190908_225522_245107
+Put the empty toilet paper roll on the toilet roll holder.,pick_and_place_simple,trial_T20190908_225522_245107
+Move a cardboard tube to set on top of the toilet tank,pick_and_place_simple,trial_T20190907_215139_316260
+move empty toilet paper roll from table to back of toilet,pick_and_place_simple,trial_T20190907_215139_316260
+put the cup on top of the water tank,pick_and_place_simple,trial_T20190907_215139_316260
+Move the statue to the coffee table,pick_and_place_simple,trial_T20190909_221208_261373
+Put a statue on the nightstand.,pick_and_place_simple,trial_T20190909_221208_261373
+put statue on coffee table,pick_and_place_simple,trial_T20190909_221208_261373
+Move one of the book on the bed to the dresser by the key chain,pick_and_place_simple,trial_T20190906_204338_649353
+Place the book from the bed to the dresser.,pick_and_place_simple,trial_T20190906_204338_649353
+Take a magazine to the dresser.,pick_and_place_simple,trial_T20190906_204338_649353
+Move a candle to a bathroom rack.,pick_and_place_simple,trial_T20190909_055319_119903
+Move the candle to a silver shelf.,pick_and_place_simple,trial_T20190909_055319_119903
+Put a candle on the top rack.,pick_and_place_simple,trial_T20190909_055319_119903
+Move a bar of soap to the trash,pick_and_place_simple,trial_T20190908_020828_777495
+Move a bar of soap to the trash bin.,pick_and_place_simple,trial_T20190908_020828_777495
+Place a bar of soap in a garbage bin.,pick_and_place_simple,trial_T20190908_020828_777495
+Place a fork in the kitchen drawer,pick_and_place_simple,trial_T20190907_151014_567960
+Put a fork in a wide drawer.,pick_and_place_simple,trial_T20190907_151014_567960
+Put the fork from the counter going in the cabinet drawer,pick_and_place_simple,trial_T20190907_151014_567960
+Move a candle from the toilet tank to the tub.,pick_and_place_simple,trial_T20190906_200827_470056
+Put the candle down next to the bathtub,pick_and_place_simple,trial_T20190906_200827_470056
+Put the candle on the counter next to the tub.,pick_and_place_simple,trial_T20190906_200827_470056
+Place a salt shaker on the table.,pick_and_place_simple,trial_T20190906_213353_632634
+Place the salt shaker from the cabinet on to the black table.,pick_and_place_simple,trial_T20190906_213353_632634
+Put the salt from under the sink on the small black table.,pick_and_place_simple,trial_T20190906_213353_632634
+Move a phone into a drawer.,pick_and_place_simple,trial_T20190907_235359_470335
+Move a phone to the drawer,pick_and_place_simple,trial_T20190907_235359_470335
+Put a phone in a dresser drawer.,pick_and_place_simple,trial_T20190907_235359_470335
+Place a towel on a shelf.,pick_and_place_simple,trial_T20190908_122510_549790
+Put a black cloth in a cubby.,pick_and_place_simple,trial_T20190908_122510_549790
+put a gray rag on the shelf,pick_and_place_simple,trial_T20190908_122510_549790
+move the clock from the table to the dresser,pick_and_place_simple,trial_T20190907_121126_621870
+Place a clock on the wooden dresser.,pick_and_place_simple,trial_T20190907_121126_621870
+Put a clock on the dresser.,pick_and_place_simple,trial_T20190907_121126_621870
+Move a watch from a drawer to a safe.,pick_and_place_simple,trial_T20190907_074556_124850
+Move the watch from the cabinet to the safe,pick_and_place_simple,trial_T20190907_074556_124850
+Secure watch in safe.,pick_and_place_simple,trial_T20190907_074556_124850
+move box from floor to coffee table,pick_and_place_simple,trial_T20190909_011619_705148
+Place the box onto the coffee table.,pick_and_place_simple,trial_T20190909_011619_705148
+Put the cardboard box on the coffee table,pick_and_place_simple,trial_T20190909_011619_705148
+Slice an apple in the microwave.,pick_and_place_simple,trial_T20190908_171151_027975
+To place an apple in the microwave and cut it into three slices.,pick_and_place_simple,trial_T20190908_171151_027975
+To put an apple in the microwave and cut it into slices.,pick_and_place_simple,trial_T20190908_171151_027975
+Move a set of keys to a wooden desk.,pick_and_place_simple,trial_T20190908_125324_094909
+Move keys to the desk.,pick_and_place_simple,trial_T20190908_125324_094909
+Take a set of keys to the desk,pick_and_place_simple,trial_T20190908_125324_094909
+Move a laptop to the bed.,pick_and_place_simple,trial_T20190908_112436_878411
+move computer from desk to the bed,pick_and_place_simple,trial_T20190908_112436_878411
+Place a laptop on a bed.,pick_and_place_simple,trial_T20190908_112436_878411
+Move a cell phone from a bed to a table.,pick_and_place_simple,trial_T20190909_074122_684942
+Put a cellphone on the table.,pick_and_place_simple,trial_T20190909_074122_684942
+put the computer tablet into the dock station,pick_and_place_simple,trial_T20190909_074122_684942
+Move the keys from the top of the cabinet to a lower shelf,pick_and_place_simple,trial_T20190908_071051_432683
+place keys on left side of shelf of black cabinet,pick_and_place_simple,trial_T20190908_071051_432683
+Put the keys under the top of the shelf.,pick_and_place_simple,trial_T20190908_071051_432683
+Move a set of keys to the ottoman.,pick_and_place_simple,trial_T20190908_123648_878822
+move the keys from coffee table to ottoman,pick_and_place_simple,trial_T20190908_123648_878822
+Put keys on the ottoman.,pick_and_place_simple,trial_T20190908_123648_878822
+Place an empty roll of toilet paper on a toilet paper holder.,pick_and_place_simple,trial_T20190907_152834_016179
+place the toilet paper roll roller in the toilet paper roll holder,pick_and_place_simple,trial_T20190907_152834_016179
+To put an empty toilet paper roll onto a plunger.,pick_and_place_simple,trial_T20190907_152834_016179
+Put a spray bottle in the cupboard under the sink.,pick_and_place_simple,trial_T20190908_221024_103153
+put spray bottle inside cabinet under sink,pick_and_place_simple,trial_T20190908_221024_103153
+Put the spray bottle under the sink.,pick_and_place_simple,trial_T20190908_221024_103153
+Pick up the knife from the table.,pick_and_place_simple,trial_T20190908_213541_082467
+Slice a tomato on a table.,pick_and_place_simple,trial_T20190908_213541_082467
+Slice a tomato on the black table.,pick_and_place_simple,trial_T20190908_213541_082467
+Move a box to the dresser.,pick_and_place_simple,trial_T20190907_164025_332377
+Move a box to the TV stand,pick_and_place_simple,trial_T20190907_164025_332377
+Put the box from the floor onto the TV stand.,pick_and_place_simple,trial_T20190907_164025_332377
+pick up a towel and put it down onto the edge of the bathtub,pick_and_place_simple,trial_T20190909_044455_524924
+Place a striped hand towel into a bathtub.,pick_and_place_simple,trial_T20190909_044455_524924
+Put the towel in the tub.,pick_and_place_simple,trial_T20190909_044455_524924
+Put the credit card from the table to  the book shelf,pick_and_place_simple,trial_T20190908_141045_644908
+take the credit card from one desk and put it on the shelf of the other.,pick_and_place_simple,trial_T20190908_141045_644908
+"Walk to the desk and pick up a credit card, place the credit card on a wooden shelf.",pick_and_place_simple,trial_T20190908_141045_644908
+Move the cell phone from the desk to the chair.,pick_and_place_simple,trial_T20190906_200534_135586
+Place the cell phone on the brown lounge chair.,pick_and_place_simple,trial_T20190906_200534_135586
+Put the phone down on the chair.,pick_and_place_simple,trial_T20190906_200534_135586
+Move a cushion from the chair to the couch.,pick_and_place_simple,trial_T20190907_101320_162709
+Move a pillow from a chair to an adjacent sofa.,pick_and_place_simple,trial_T20190907_101320_162709
+To move the basket to the couch.,pick_and_place_simple,trial_T20190907_101320_162709
+move statue from window to dresser,pick_and_place_simple,trial_T20190909_122415_877633
+Pick up a statue to move to the dresser.,pick_and_place_simple,trial_T20190909_122415_877633
+To move a sculpture to the dresser.,pick_and_place_simple,trial_T20190909_122415_877633
+move the plunger from behind the toilet to the cabinet,pick_and_place_simple,trial_T20190908_062908_529599
+Move the plunger from in between the sink and toilet to the cabinet underneath the sink.,pick_and_place_simple,trial_T20190908_062908_529599
+Place a plunger inside a cabinet,pick_and_place_simple,trial_T20190908_062908_529599
+Put a book on a bed.,pick_and_place_simple,trial_T20190907_125307_925923
+Put a geometry book on the bed.,pick_and_place_simple,trial_T20190907_125307_925923
+Take a book from the desk to the bed,pick_and_place_simple,trial_T20190907_125307_925923
+Carry a newspaper to the green chair,pick_and_place_simple,trial_T20190907_222240_893520
+Move the paper to chair.,pick_and_place_simple,trial_T20190907_222240_893520
+Put a paper on a chair.,pick_and_place_simple,trial_T20190907_222240_893520
+Move a baseball bat to the bed.,pick_and_place_simple,trial_T20190909_013633_346723
+move a bat from the floor to the bed,pick_and_place_simple,trial_T20190909_013633_346723
+Place a baseball bat on a bed,pick_and_place_simple,trial_T20190909_013633_346723
+Grab the book from the table to place on the bed.,pick_and_place_simple,trial_T20190907_125249_700188
+Move the book from the night stand to the bed,pick_and_place_simple,trial_T20190907_125249_700188
+Transferring a book from a desk to a bed.,pick_and_place_simple,trial_T20190907_125249_700188
+Move the knife from counter to the microwave table,pick_and_place_simple,trial_T20190906_214318_430974
+Place a knife on a counter.,pick_and_place_simple,trial_T20190906_214318_430974
+Place the knife next to the spoon.,pick_and_place_simple,trial_T20190906_214318_430974
+Move a cloth from a bath tub basin to a steel rack.,pick_and_place_simple,trial_T20190909_054512_021256
+Put a black rag on the silver rack.,pick_and_place_simple,trial_T20190909_054512_021256
+Put one of the wash clothes on the metal rack.,pick_and_place_simple,trial_T20190909_054512_021256
+Move a watering can to a black dresser.,pick_and_place_simple,trial_T20190909_015104_862652
+place a water spout on top of the black cabinet,pick_and_place_simple,trial_T20190909_015104_862652
+Put the tea pot on the dresser.,pick_and_place_simple,trial_T20190909_015104_862652
+Move the gold ornament from the shelf to the coffee table.,pick_and_place_simple,trial_T20190909_024648_216020
+Move the round gold object from the shelf to the coffee table.,pick_and_place_simple,trial_T20190909_024648_216020
+Place a gold bottle on a coffee table.,pick_and_place_simple,trial_T20190909_024648_216020
+Move a credit card from a dining table to a drawer.,pick_and_place_simple,trial_T20190909_010644_297017
+Place a credit card into a drawer,pick_and_place_simple,trial_T20190909_010644_297017
+Put the credit card in the drawer.,pick_and_place_simple,trial_T20190909_010644_297017
+Move a remote to the coffee table.,pick_and_place_simple,trial_T20190909_062232_520101
+move the remote from the chair to the coffee table,pick_and_place_simple,trial_T20190909_062232_520101
+pick up remote and place it on the table,pick_and_place_simple,trial_T20190909_062232_520101
+move the computer from the table to the chair,pick_and_place_simple,trial_T20190908_082554_250199
+Pick up a laptop and put in on the red sofa.,pick_and_place_simple,trial_T20190908_082554_250199
+Put a laptop on the armchair.,pick_and_place_simple,trial_T20190908_082554_250199
+Move a white towel from it's hanger to the sink countertop.,pick_and_place_simple,trial_T20190909_045221_760575
+Move the towel to the sink counter.,pick_and_place_simple,trial_T20190909_045221_760575
+To place the hand towel onto the bathroom sink next the candle.,pick_and_place_simple,trial_T20190909_045221_760575
+Place a pencil on a dresser.,pick_and_place_simple,trial_T20190909_071051_120393
+Place pencil on brown dresser,pick_and_place_simple,trial_T20190909_071051_120393
+To place the pencil onto the black dresser in front of the statue.,pick_and_place_simple,trial_T20190909_071051_120393
+Bring the book on the bed to the nightstand,pick_and_place_simple,trial_T20190908_050554_865588
+Place a book on a night stand,pick_and_place_simple,trial_T20190908_050554_865588
+Put a book on a night stand.,pick_and_place_simple,trial_T20190908_050554_865588
+Move a basketball from the floor to the table.,pick_and_place_simple,trial_T20190909_035458_054382
+Move a basketball from underneath the white desk to on top of it.,pick_and_place_simple,trial_T20190909_035458_054382
+To pick up a basketball and place it on the white table.,pick_and_place_simple,trial_T20190909_035458_054382
+Moving a CD to the desk,pick_and_place_simple,trial_T20190908_071437_984059
+Put a CD on the long brown table.,pick_and_place_simple,trial_T20190908_071437_984059
+Put a CD on the table.,pick_and_place_simple,trial_T20190908_071437_984059
+Move a hand towel to the toilet,pick_and_place_simple,trial_T20190908_064252_498410
+move a towel from the holder to the toilet,pick_and_place_simple,trial_T20190908_064252_498410
+Put a towel on the toilet.,pick_and_place_simple,trial_T20190908_064252_498410
+Move a salt shaker from the counter to the white table,pick_and_place_simple,trial_T20190907_113833_592985
+Move the salt shaker from the counter to the table.,pick_and_place_simple,trial_T20190907_113833_592985
+Put salt on the table to the left of the knife.,pick_and_place_simple,trial_T20190907_113833_592985
+Move a bottle of lotion from the trash to the toilet tank lid.,pick_and_place_simple,trial_T20190909_042914_071706
+take the soap bottle out of the garbage and put it on the toilet,pick_and_place_simple,trial_T20190909_042914_071706
+To remove the soap from the garbage and place it on top of the white toilet.,pick_and_place_simple,trial_T20190909_042914_071706
+Move a sponge from the trash to the back of the toilet,pick_and_place_simple,trial_T20190907_144850_467372
+Move the green sponge from the blue trash bin to the toilet,pick_and_place_simple,trial_T20190907_144850_467372
+Put the green sponge from the blue bin on top of the water tank of the toilet.,pick_and_place_simple,trial_T20190907_144850_467372
+move keys from table to dresser,pick_and_place_simple,trial_T20190910_184933_511149
+Move keys to the dresser,pick_and_place_simple,trial_T20190910_184933_511149
+Put keys on the dresser.,pick_and_place_simple,trial_T20190910_184933_511149
+Move an alarm clock to the table.,pick_and_place_simple,trial_T20190909_011727_722798
+Place an alarm clock on the desk.,pick_and_place_simple,trial_T20190909_011727_722798
+Put the alarm clock on top of the shelf,pick_and_place_simple,trial_T20190909_011727_722798
+Put a book on the dresser.,pick_and_place_simple,trial_T20190906_204305_696118
+put a book on top of the dresser drawer,pick_and_place_simple,trial_T20190906_204305_696118
+Put the book on the dresser,pick_and_place_simple,trial_T20190906_204305_696118
+Place a smartphone on the nightstand.,pick_and_place_simple,trial_T20190909_234652_764208
+Put a cell phone on a table.,pick_and_place_simple,trial_T20190909_234652_764208
+put phone on bedroom night stand,pick_and_place_simple,trial_T20190909_234652_764208
+Move the bat in the corner to the bed,pick_and_place_simple,trial_T20190906_185515_986084
+place a bat on top of the bed,pick_and_place_simple,trial_T20190906_185515_986084
+Place the bat on the bed.,pick_and_place_simple,trial_T20190906_185515_986084
+Place a watering can on a black desk.,pick_and_place_simple,trial_T20190906_193301_828239
+Put a tea pot on the desk.,pick_and_place_simple,trial_T20190906_193301_828239
+Putting the watering can on the black desk.,pick_and_place_simple,trial_T20190906_193301_828239
+Move a tennis racket from the corner of the room to the night stand,pick_and_place_simple,trial_T20190907_040920_796378
+Move a tennis racket from the floor to a side table.,pick_and_place_simple,trial_T20190907_040920_796378
+Put a racket on a night stand next to a bed.,pick_and_place_simple,trial_T20190907_040920_796378
+Heat the bread in the microwave,pick_and_place_simple,trial_T20190907_040932_836330
+place bread inside of the microwave,pick_and_place_simple,trial_T20190907_040932_836330
+To put the bread in the microwave.,pick_and_place_simple,trial_T20190907_040932_836330
+Move a bottle of soap from a counter to a drawer.,pick_and_place_simple,trial_T20190909_064832_959288
+Move a bottle to a drawer to the left of the shower.,pick_and_place_simple,trial_T20190909_064832_959288
+Put the soap dispenser in a drawer.,pick_and_place_simple,trial_T20190909_064832_959288
+Move a credit card from the round table to a brown armchair.,pick_and_place_simple,trial_T20190909_055043_050166
+Move the credit card on the round table to the lounge chair.,pick_and_place_simple,trial_T20190909_055043_050166
+Put the credit card on one of the living room chairs.,pick_and_place_simple,trial_T20190909_055043_050166
+Place a watch inside a safe.,pick_and_place_simple,trial_T20190907_074643_810052
+Place a watch inside of the safe,pick_and_place_simple,trial_T20190907_074643_810052
+Put a watch in a safe.,pick_and_place_simple,trial_T20190907_074643_810052
+Put a cloth on the back of a toilet.,pick_and_place_simple,trial_T20190909_152505_280472
+Put a rag on the back of the toilet.,pick_and_place_simple,trial_T20190909_152505_280472
+Put the rag on the toilet.,pick_and_place_simple,trial_T20190909_152505_280472
+put a toilet roll into a bathroom drawer,pick_and_place_simple,trial_T20190908_162032_928842
+Put an empty toilet paper roll in a drawer.,pick_and_place_simple,trial_T20190908_162032_928842
+Put the empty tissue roll in the cabinet,pick_and_place_simple,trial_T20190908_162032_928842
+get spray from white drawer to sink,pick_and_place_simple,trial_T20190907_114903_411834
+place a spray bottle in the bottom left bathroom cabinet,pick_and_place_simple,trial_T20190907_114903_411834
+Put a spray bottle into a cabinet under the sink.,pick_and_place_simple,trial_T20190907_114903_411834
+Move a candle to the bathroom counter top,pick_and_place_simple,trial_T20190909_142316_108523
+Place a candle on a counter,pick_and_place_simple,trial_T20190909_142316_108523
+Put a candle on the counter.,pick_and_place_simple,trial_T20190909_142316_108523
+Remove the tomato from the fridge and cut it up on the table.,pick_and_place_simple,trial_T20190908_091633_587949
+Slice up a tomato on the counter.,pick_and_place_simple,trial_T20190908_091633_587949
+Use a knife to cut a tomato.,pick_and_place_simple,trial_T20190908_091633_587949
+move soap bottle from the counter to the drawer,pick_and_place_simple,trial_T20190909_064750_271273
+Place a soap bottle in a drawer.,pick_and_place_simple,trial_T20190909_064750_271273
+To move a bottle to the bottom drawer.,pick_and_place_simple,trial_T20190909_064750_271273
+Move the candle from the bath tub to the desk next to the toilet paper.,pick_and_place_simple,trial_T20190907_025706_872961
+Move the candle from the tub to the table.,pick_and_place_simple,trial_T20190907_025706_872961
+Move the candle to a different location on the table.,pick_and_place_simple,trial_T20190907_025706_872961
+get a knife to cut a tomato,pick_and_place_simple,trial_T20190907_233445_502551
+"Pick up a knife, turn a tomato over.",pick_and_place_simple,trial_T20190907_233445_502551
+Remove the stem from a tomato using a knife.,pick_and_place_simple,trial_T20190907_233445_502551
+Grab candle that is on toilet to place it by the bath tub.,pick_and_place_simple,trial_T20190906_200812_843662
+Put a candle by the edge of a bath tub.,pick_and_place_simple,trial_T20190906_200812_843662
+Put the candle on the surface by the bathtub,pick_and_place_simple,trial_T20190906_200812_843662
+Move a credit card from a television stand to an armchair.,pick_and_place_simple,trial_T20190909_011645_748929
+place a credit card down on the chair in the corner of the room,pick_and_place_simple,trial_T20190909_011645_748929
+Put a credit card in the chair.,pick_and_place_simple,trial_T20190909_011645_748929
+Move the pepper shaker to a shelf.,pick_and_place_simple,trial_T20190907_162334_232853
+Put a salt shaker on the wooden shelf.,pick_and_place_simple,trial_T20190907_162334_232853
+Put a shaker on a shelf.,pick_and_place_simple,trial_T20190907_162334_232853
+move a disc from the desk to the  shelf,pick_and_place_simple,trial_T20190910_060853_032012
+move the disc from on the table to the shelf underneath,pick_and_place_simple,trial_T20190910_060853_032012
+Put a disc on the shelf of a desk.,pick_and_place_simple,trial_T20190910_060853_032012
+Move a watering can from the floor to a cabinet.,pick_and_place_simple,trial_T20190908_171826_312396
+Place a watering can inside the television stand cabinet.,pick_and_place_simple,trial_T20190908_171826_312396
+Put the tea pot in the buffet.,pick_and_place_simple,trial_T20190908_171826_312396
+Move the Spray bottle from Bath tub to Toilet Tank.,pick_and_place_simple,trial_T20190909_110934_367159
+move the spray bottle from the bath tub to the top of the toilet,pick_and_place_simple,trial_T20190909_110934_367159
+take a spray bottle from the bathtub to the toilet,pick_and_place_simple,trial_T20190909_110934_367159
+Move an empty roll of toilet paper from the floor to the top of a toilet.,pick_and_place_simple,trial_T20190907_215125_124054
+Pick up an empty toilet paper roll and place it on the toilet.,pick_and_place_simple,trial_T20190907_215125_124054
+"Take the toilet paper tube off the floor, put it on top of the toilet",pick_and_place_simple,trial_T20190907_215125_124054
+Put a golden cup in the sink.,pick_and_place_simple,trial_T20190919_022014_388551
+Put a wooden goblet in the sink.,pick_and_place_simple,trial_T20190919_022014_388551
+move a knife over to the microwaves cabinet,pick_and_place_simple,trial_T20190918_184236_557252
+place a knife on the microwave oven table,pick_and_place_simple,trial_T20190918_184236_557252
+Move a box to a couch,pick_and_place_simple,trial_T20190908_182910_404775
+Pick up the box and put it in the black chair.,pick_and_place_simple,trial_T20190908_182910_404775
+Put a credit card away in the drawer.,pick_and_place_simple,trial_T20190918_215750_186147
+Put a credit card in a drawer.,pick_and_place_simple,trial_T20190918_215750_186147
+Move the pan that's on the stove top to the white kitchen table.,pick_and_place_simple,trial_T20190908_182413_239334
+Move the white pan from the stove to the white table.,pick_and_place_simple,trial_T20190908_182413_239334
+Place a tomato slice into the freezer.,pick_and_place_simple,trial_T20190918_162404_957531
+Place pencil on bed side table.,pick_and_place_with_movable_recep,trial_T20190908_203547_041542
+"Put a black mug, with a red pen in it, on the nightstand.",pick_and_place_with_movable_recep,trial_T20190908_203547_041542
+Put a pencil inside a cup and place the cup on the nightstand.,pick_and_place_with_movable_recep,trial_T20190908_203547_041542
+Putting a pan with a slice of cabbage in it on the white table,pick_and_place_with_movable_recep,trial_T20190907_160923_689765
+"Slice cabbage, put in a pan, place the pan at the other end of the table",pick_and_place_with_movable_recep,trial_T20190907_160923_689765
+To cut a slice of lettuce plus insert it into a pan as well as move the pan from the stove to the table.,pick_and_place_with_movable_recep,trial_T20190907_160923_689765
+Move a watch and box to a table.,pick_and_place_with_movable_recep,trial_T20190908_143600_918787
+Put a box with a watch inside on the round table.,pick_and_place_with_movable_recep,trial_T20190908_143600_918787
+Put a cardboard box with a watch in it on a round table.,pick_and_place_with_movable_recep,trial_T20190908_143600_918787
+Move candle from table to television stand,pick_and_place_with_movable_recep,trial_T20190908_140932_493011
+Place a plate with a candle on a shelf.,pick_and_place_with_movable_recep,trial_T20190908_140932_493011
+Put the plate with the candle under the TV.,pick_and_place_with_movable_recep,trial_T20190908_140932_493011
+Place a metal pan with a piece of sliced lettuce in it onto the round black table.,pick_and_place_with_movable_recep,trial_T20190906_232604_097173
+Put a chilled plate with lettuce on it onto the table.,pick_and_place_with_movable_recep,trial_T20190906_232604_097173
+Set the lettuce that's on the plate on top of the black table.,pick_and_place_with_movable_recep,trial_T20190906_232604_097173
+Cut a potato into slices that is sitting on a broiling pan in the fridge,pick_and_place_with_movable_recep,trial_T20190908_034726_193331
+slice a chilled potato,pick_and_place_with_movable_recep,trial_T20190908_034726_193331
+To place a sliced potato on a pan and store it in the fridge.,pick_and_place_with_movable_recep,trial_T20190908_034726_193331
+Place the pan with a knife along with a slice of tomato inside the fridge.,pick_and_place_with_movable_recep,trial_T20190908_120805_740959
+"Put a pot with a knife, slice of potato in it in the fridge.",pick_and_place_with_movable_recep,trial_T20190908_120805_740959
+Put a slice of potato inside the metal cooking pot put the metal pot inside the fridge,pick_and_place_with_movable_recep,trial_T20190908_120805_740959
+"find black, round object, put into box, and put the box onto a glass table",pick_and_place_with_movable_recep,trial_T20190907_210951_423759
+Place a bowl in a box and move them both to a table.,pick_and_place_with_movable_recep,trial_T20190907_210951_423759
+Put a box with a bowl in it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190907_210951_423759
+Move a wine glass and butter knife to the counter.,pick_and_place_with_movable_recep,trial_T20190908_233123_772326
+Pick up the butter knife and glass cup to place them on the counter.,pick_and_place_with_movable_recep,trial_T20190908_233123_772326
+Put the glass with knife on the right side of the counter,pick_and_place_with_movable_recep,trial_T20190908_233123_772326
+Place a pan with a sponge in it onto the table.,pick_and_place_with_movable_recep,trial_T20190908_141309_864493
+"Put a bowl with sponge in it, on the round table.",pick_and_place_with_movable_recep,trial_T20190908_141309_864493
+Put a metal pot with a sponge in it on a round white table.,pick_and_place_with_movable_recep,trial_T20190908_141309_864493
+Move a credit card and bowl to a different table,pick_and_place_with_movable_recep,trial_T20190908_192000_302714
+Put a bowl with a credit card on the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_192000_302714
+Put a card in a bowl and move them to the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_192000_302714
+clean up a fork and a pan and put them into the sink,pick_and_place_with_movable_recep,trial_T20190913_154657_955499
+Place a plate with a fork on it in a sink.,pick_and_place_with_movable_recep,trial_T20190913_154657_955499
+Put a plate with a fork on it in the left sink basin.,pick_and_place_with_movable_recep,trial_T20190913_154657_955499
+Place a plate with a cell phone on it on a coffee table.,pick_and_place_with_movable_recep,trial_T20190909_060746_550958
+place a plate with a cellphone on it on top of the coffee table,pick_and_place_with_movable_recep,trial_T20190909_060746_550958
+Put a smartphone on a plate to set on the coffee table.,pick_and_place_with_movable_recep,trial_T20190909_060746_550958
+place a pan with a spoon on it on the kitchen island counter,pick_and_place_with_movable_recep,trial_T20190907_011904_677307
+Put a pot with a spoon in it on the table.,pick_and_place_with_movable_recep,trial_T20190907_011904_677307
+Put the pan with spoon on the table,pick_and_place_with_movable_recep,trial_T20190907_011904_677307
+place a blue bowl with a spatula in it down on the black table,pick_and_place_with_movable_recep,trial_T20190906_200000_088044
+Place the bucket with the utensils on the black table,pick_and_place_with_movable_recep,trial_T20190906_200000_088044
+Put the blue bowl with spatula on the small dark table,pick_and_place_with_movable_recep,trial_T20190906_200000_088044
+Place a plate with a spoon inside the cabinet.,pick_and_place_with_movable_recep,trial_T20190907_070303_578496
+Plae a plate with a ladle on it in a cabinet.,pick_and_place_with_movable_recep,trial_T20190907_070303_578496
+Put a plate with a ladle in the cabinet closest to the stove.,pick_and_place_with_movable_recep,trial_T20190907_070303_578496
+"Place a pot, with a sponge in it, on the table.",pick_and_place_with_movable_recep,trial_T20190908_141208_420764
+Put a bowl with a sponge in it on a table,pick_and_place_with_movable_recep,trial_T20190908_141208_420764
+Put the pot with the green sponge on the table.,pick_and_place_with_movable_recep,trial_T20190908_141208_420764
+Put a butter knife in a glass on the counter.,pick_and_place_with_movable_recep,trial_T20190908_153046_250949
+Put a glass in a shelf with a knife in it.,pick_and_place_with_movable_recep,trial_T20190908_153046_250949
+Put a knife in a glass cup.,pick_and_place_with_movable_recep,trial_T20190908_153046_250949
+Move the box with a phone in it to the end table.,pick_and_place_with_movable_recep,trial_T20190909_153635_517099
+Place a cardboard box containing a smartphone on the cabinet.,pick_and_place_with_movable_recep,trial_T20190909_153635_517099
+"Put a phone in a box, place box on a stand.",pick_and_place_with_movable_recep,trial_T20190909_153635_517099
+Place a bowl with a watch in it on an end table between two beds,pick_and_place_with_movable_recep,trial_T20190907_183206_906995
+Put a grey bowl with a watch in it on the end table.,pick_and_place_with_movable_recep,trial_T20190907_183206_906995
+Put the watch in the bowl and put it away on the bedside table.,pick_and_place_with_movable_recep,trial_T20190907_183206_906995
+Place a pot with an apple slice in it on the table.,pick_and_place_with_movable_recep,trial_T20190910_015607_216992
+Slice an apple to put in a pot to take to the table.,pick_and_place_with_movable_recep,trial_T20190910_015607_216992
+To put an apple piece in a pot plus place it on the table.,pick_and_place_with_movable_recep,trial_T20190910_015607_216992
+Place an apple on a plate into a microwave.,pick_and_place_with_movable_recep,trial_T20190907_052446_780366
+Put an apple into a plate to cook it in the microwave,pick_and_place_with_movable_recep,trial_T20190907_052446_780366
+To place an apple on a plate in the microwave.,pick_and_place_with_movable_recep,trial_T20190907_052446_780366
+Place a pan with a spoon in it on the table,pick_and_place_with_movable_recep,trial_T20190918_192538_016473
+place a sauce pan with a spoon in it on the kitchen table,pick_and_place_with_movable_recep,trial_T20190918_192538_016473
+Put a pan with a spoon in it on a table.,pick_and_place_with_movable_recep,trial_T20190918_192538_016473
+Put a plate with keys on it on a white table.,pick_and_place_with_movable_recep,trial_T20190908_090434_438779
+Put keys on a plate and return them to a table,pick_and_place_with_movable_recep,trial_T20190908_090434_438779
+To put keys on a plate as well as set them on the desk.,pick_and_place_with_movable_recep,trial_T20190908_090434_438779
+Place a cardboard with a remote in it on a desk.,pick_and_place_with_movable_recep,trial_T20190907_150056_321362
+Put a remote in a box on the black desk.,pick_and_place_with_movable_recep,trial_T20190907_150056_321362
+"Put the remote in a box, on the table.",pick_and_place_with_movable_recep,trial_T20190907_150056_321362
+"Place a cardboard box containing a credit card, in front of the TV, on the dresser.",pick_and_place_with_movable_recep,trial_T20190907_171322_825653
+Put a box with a card inside near the TV.,pick_and_place_with_movable_recep,trial_T20190907_171322_825653
+Put the credit card in a box and place both in front of the TV.,pick_and_place_with_movable_recep,trial_T20190907_171322_825653
+Place a pot with a pear in it in a fridge.,pick_and_place_with_movable_recep,trial_T20190908_223840_799895
+place pot inside a fridge with a potato in it,pick_and_place_with_movable_recep,trial_T20190908_223840_799895
+Put a pot with a potato inside into the fridge.,pick_and_place_with_movable_recep,trial_T20190908_223840_799895
+Move a box from the sofa to the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_085632_183669
+Put a cardboard box with a credit card in it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_085632_183669
+Put the box with credit card on the right side of the table,pick_and_place_with_movable_recep,trial_T20190908_085632_183669
+Put a mug with a pencil in it on a shelf.,pick_and_place_with_movable_recep,trial_T20190908_122731_772005
+Put a mug with a pencil in it on the table.,pick_and_place_with_movable_recep,trial_T20190908_122731_772005
+Put a mug with a pencil on it on a tabletop,pick_and_place_with_movable_recep,trial_T20190908_122731_772005
+Place a tray with a candle on it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190906_232622_065156
+Put a place mat with a candle on it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190906_232622_065156
+Put a plate that has a candle on it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190906_232622_065156
+Put a pan containing a slice of potato and a knife on the table.,pick_and_place_with_movable_recep,trial_T20190908_093235_438579
+Put a pan with sliced potato on the round table.,pick_and_place_with_movable_recep,trial_T20190908_093235_438579
+Put a pot with a potato slice and knife down on a table,pick_and_place_with_movable_recep,trial_T20190908_093235_438579
+Place a cup with a fork in it on the counter.,pick_and_place_with_movable_recep,trial_T20190906_213509_343623
+Place the fork in a cup from the fridge.,pick_and_place_with_movable_recep,trial_T20190906_213509_343623
+Put a cup with a fork in it on the counter in front of the bread.,pick_and_place_with_movable_recep,trial_T20190906_213509_343623
+It make an few tools come together as the robot knows they belong near the kitchen sink.,pick_and_place_with_movable_recep,trial_T20190907_215117_439685
+Move a pot with a turner to another counter.,pick_and_place_with_movable_recep,trial_T20190907_215117_439685
+Place a pan with a spatula in it on the counter.,pick_and_place_with_movable_recep,trial_T20190907_215117_439685
+Move a plate from the black table to the white table.,pick_and_place_with_movable_recep,trial_T20190909_005222_878222
+Move a plate to a white table.,pick_and_place_with_movable_recep,trial_T20190909_005222_878222
+Place gray try on white table,pick_and_place_with_movable_recep,trial_T20190909_005222_878222
+Plate keys and put them next to the TV,pick_and_place_with_movable_recep,trial_T20190908_090523_517361
+Put a plate with keys on it on the white table.,pick_and_place_with_movable_recep,trial_T20190908_090523_517361
+To put a plate with keys on it on the table to the left of the TV.,pick_and_place_with_movable_recep,trial_T20190908_090523_517361
+Place a chilled egg on a plate in a fridge.,pick_and_place_with_movable_recep,trial_T20190911_052229_156493
+put a pan in the fridge with an egg.,pick_and_place_with_movable_recep,trial_T20190911_052229_156493
+Put an egg on a grey plate in the fridge.,pick_and_place_with_movable_recep,trial_T20190911_052229_156493
+"Move pen to nightstand, and mug with spoon to desk.",pick_and_place_with_movable_recep,trial_T20190907_195433_774849
+"Place pen on bedside table, place coffee mug on desk to left of chair",pick_and_place_with_movable_recep,trial_T20190907_195433_774849
+Put a cup with a pen in it on the desk to the left of the bed.,pick_and_place_with_movable_recep,trial_T20190907_195433_774849
+place mug with spoon on top of black shelves,pick_and_place_with_movable_recep,trial_T20190909_003734_276999
+Put a mug with a spoon in it on a black shelving unit.,pick_and_place_with_movable_recep,trial_T20190909_003734_276999
+To put a spoon in a mug and put the mug on the black table.,pick_and_place_with_movable_recep,trial_T20190909_003734_276999
+place a plate with a fork on it inside the left side kitchen sink,pick_and_place_with_movable_recep,trial_T20190909_024035_050796
+Place the fork and plate inside the kitchen sink.,pick_and_place_with_movable_recep,trial_T20190909_024035_050796
+Put a plate with a fork on it in the sink.,pick_and_place_with_movable_recep,trial_T20190909_024035_050796
+Move a plate and candle stick to the shelf.,pick_and_place_with_movable_recep,trial_T20190909_063534_268824
+Place gold plate with candle on television stand,pick_and_place_with_movable_recep,trial_T20190909_063534_268824
+To put finger nail polish on a plate and place it on the bottom shelf under the television.,pick_and_place_with_movable_recep,trial_T20190909_063534_268824
+Place a pan with lettuce in the refrigerator.,pick_and_place_with_movable_recep,trial_T20190908_182515_567987
+Place lettuce in the fridge.,pick_and_place_with_movable_recep,trial_T20190908_182515_567987
+"Slice a lettuce, put a slice into the pan, put the pan in the fridge",pick_and_place_with_movable_recep,trial_T20190908_182515_567987
+Place a box with a CD in it on a dresser.,pick_and_place_with_movable_recep,trial_T20190906_213833_564527
+Put a box with a candle in it on a stand.,pick_and_place_with_movable_recep,trial_T20190906_213833_564527
+Put the candle with box on the white cabinet.,pick_and_place_with_movable_recep,trial_T20190906_213833_564527
+Put a pan on the table.,pick_and_place_with_movable_recep,trial_T20190908_040502_709875
+Put a pan with a knife in it on the counter.,pick_and_place_with_movable_recep,trial_T20190908_040502_709875
+Putting a container with a knife in it on the kitchen island,pick_and_place_with_movable_recep,trial_T20190908_040502_709875
+Move a bowl with a sponge to the shelves in the corner.,pick_and_place_with_movable_recep,trial_T20190908_233427_946705
+"Pick up a sponge, put it in a bowl, put the bowl on a shelf",pick_and_place_with_movable_recep,trial_T20190908_233427_946705
+Place a bowl with a sponge inside on the shelf.,pick_and_place_with_movable_recep,trial_T20190908_233427_946705
+Put a pen in a bowl and put the bowl down on the night stand.,pick_and_place_with_movable_recep,trial_T20190909_012128_375274
+Put a pen in a bowl next to the bed on the dresser.,pick_and_place_with_movable_recep,trial_T20190909_012128_375274
+To put a pen in a bowl and move it to side table by the bed.,pick_and_place_with_movable_recep,trial_T20190909_012128_375274
+Place a pan containing a knife and tomato into a fridge,pick_and_place_with_movable_recep,trial_T20190911_115046_843723
+Put a pan containing tomato and a knife inside the fridge.,pick_and_place_with_movable_recep,trial_T20190911_115046_843723
+Put a pan with a tomato slice and a knife in the fridge,pick_and_place_with_movable_recep,trial_T20190911_115046_843723
+Place a frying pan with a tomato slice on a table.,pick_and_place_with_movable_recep,trial_T20190908_073040_181233
+Slice and fry a tomato in a pan,pick_and_place_with_movable_recep,trial_T20190908_073040_181233
+"Slice tomato, put slice on the pan on the stove, put pan on the table",pick_and_place_with_movable_recep,trial_T20190908_073040_181233
+Put a glass bowl with a phone in it on a nightstand.,pick_and_place_with_movable_recep,trial_T20190909_014240_025318
+Put a smartphone in a clear bowl to set down on the nightstand.,pick_and_place_with_movable_recep,trial_T20190909_014240_025318
+put bowl and phone on night table,pick_and_place_with_movable_recep,trial_T20190909_014240_025318
+Move the pan from the stove top to inside the black refrigerator.,pick_and_place_with_movable_recep,trial_T20190907_214515_769339
+"Place apple slice in microwave, into square pan on stove, place pan in refrigerator",pick_and_place_with_movable_recep,trial_T20190907_214515_769339
+"Slice a potato, place a slice in a pan, refrigerate it",pick_and_place_with_movable_recep,trial_T20190907_214515_769339
+Move the pot with a spoon in it to the sink.,pick_and_place_with_movable_recep,trial_T20190918_152439_600414
+Place a bowl with a spoon in a sink.,pick_and_place_with_movable_recep,trial_T20190918_152439_600414
+Place a bowl with a spoon inside the sink.,pick_and_place_with_movable_recep,trial_T20190918_152439_600414
+Place a plate on a table.,pick_and_place_with_movable_recep,trial_T20190908_025730_410314
+Place the plate with a watch on the table.,pick_and_place_with_movable_recep,trial_T20190908_025730_410314
+Put a plate with a watch on it on a black table.,pick_and_place_with_movable_recep,trial_T20190908_025730_410314
+Put a knife in a cup on a countertop,pick_and_place_with_movable_recep,trial_T20190910_012855_618011
+Put the bread knife in the glass on the counter,pick_and_place_with_movable_recep,trial_T20190910_012855_618011
+To move a glass and a knife to the counter.,pick_and_place_with_movable_recep,trial_T20190910_012855_618011
+Place a pan containing sliced tomato in the refrigerator.,pick_and_place_with_movable_recep,trial_T20190908_134410_550530
+Place a pan with a tomato slice and a knife in it in the refrigerator,pick_and_place_with_movable_recep,trial_T20190908_134410_550530
+Put a pan with a knife and a tomato slice in it in the fridge,pick_and_place_with_movable_recep,trial_T20190908_134410_550530
+drop a plate with a knife in it by the side of the oven,pick_and_place_with_movable_recep,trial_T20190918_215955_639300
+Move a plate and knife to a counter.,pick_and_place_with_movable_recep,trial_T20190918_215955_639300
+put a place with a knife on to the counter next to the microwave,pick_and_place_with_movable_recep,trial_T20190918_215955_639300
+place a bowl with a spoon in it in the kitchen cabinet next to the sink,pick_and_place_with_movable_recep,trial_T20190912_215602_395989
+Put a bowl with a spoon in a cabinet.,pick_and_place_with_movable_recep,trial_T20190912_215602_395989
+Put a bowl with an ice cream scoop in it in a cupboard.,pick_and_place_with_movable_recep,trial_T20190912_215602_395989
+Move a plate with a credit card to the coffee table.,pick_and_place_with_movable_recep,trial_T20190909_004400_782702
+Place a plate with a credit card on it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190909_004400_782702
+place a plate with a credit card on it on top of the coffee table,pick_and_place_with_movable_recep,trial_T20190909_004400_782702
+Place a box with a watch on a chair.,pick_and_place_with_movable_recep,trial_T20190909_161753_482457
+Put a box with a watch it on the red chair.,pick_and_place_with_movable_recep,trial_T20190909_161753_482457
+put box with watch on chair,pick_and_place_with_movable_recep,trial_T20190909_161753_482457
+Move a box with keys inside to the sofa.,pick_and_place_with_movable_recep,trial_T20190908_144019_755999
+Move a box with keys to the sofa.,pick_and_place_with_movable_recep,trial_T20190908_144019_755999
+Put keys inside a box and place on top of a sofa,pick_and_place_with_movable_recep,trial_T20190908_144019_755999
+Put a wine glass containing a fork on the dishwasher.,pick_and_place_with_movable_recep,trial_T20190908_195022_511568
+Put a wooden cup with a fork in it on the counter.,pick_and_place_with_movable_recep,trial_T20190908_195022_511568
+To put a fork in a cup and move it to the table to the right of the white table.,pick_and_place_with_movable_recep,trial_T20190908_195022_511568
+Put a pan that contains a slice of potato in the fridge.,pick_and_place_with_movable_recep,trial_T20190907_012835_900895
+Put a pan with a slice of potato in a fridge.,pick_and_place_with_movable_recep,trial_T20190907_012835_900895
+"Slice a potato, put the knife and slice of potato in pan, put pan in fridge",pick_and_place_with_movable_recep,trial_T20190907_012835_900895
+Move the dish with the pencil from the night table to the desk.,pick_and_place_with_movable_recep,trial_T20190911_175623_605587
+"Pick up a pencil, bowl, place it onto the desk",pick_and_place_with_movable_recep,trial_T20190911_175623_605587
+place a cup with a pencil in it down on the desk at the foot of the bed,pick_and_place_with_movable_recep,trial_T20190911_175623_605587
+Put a glass with knife it in on the counter near the toaster.,pick_and_place_with_movable_recep,trial_T20190908_233049_200893
+Put a knife from the counter into a wine glass from the table to put next to the toaster.,pick_and_place_with_movable_recep,trial_T20190908_233049_200893
+Put the glass with knife on the counter,pick_and_place_with_movable_recep,trial_T20190908_233049_200893
+Move a tomato on a plate to the counter by the coffee maker.,pick_and_place_with_movable_recep,trial_T20190908_053913_263571
+"Move tomato from table to pan, put both on a counter.",pick_and_place_with_movable_recep,trial_T20190908_053913_263571
+place a plate with a tomato in it on the table,pick_and_place_with_movable_recep,trial_T20190908_053913_263571
+Put a frying pan with a spoon on it on the table.,pick_and_place_with_movable_recep,trial_T20190908_020924_602601
+Put a pan with a spoon on the dining table.,pick_and_place_with_movable_recep,trial_T20190908_020924_602601
+Put a spoon in a bowl and put them both on the table,pick_and_place_with_movable_recep,trial_T20190908_020924_602601
+Place a pan with a spatula on it on a table.,pick_and_place_with_movable_recep,trial_T20190908_170246_373064
+put a pan with a spatula in it on the kitchen table,pick_and_place_with_movable_recep,trial_T20190908_170246_373064
+Put the deep pan with a spatula in it on the white dining table next to the stove.,pick_and_place_with_movable_recep,trial_T20190908_170246_373064
+Place a cup with a spoon in it on a counter.,pick_and_place_with_movable_recep,trial_T20190918_181826_283810
+Place a cup with a spoon in it on a kitchen counter,pick_and_place_with_movable_recep,trial_T20190918_181826_283810
+Put a cup with a spoon in it on the kitchen island.,pick_and_place_with_movable_recep,trial_T20190918_181826_283810
+Place a pan with a metal spoon in it on the kitchen island.,pick_and_place_with_movable_recep,trial_T20190907_011837_317287
+place a pan with a spoon in it on the kitchen island counter,pick_and_place_with_movable_recep,trial_T20190907_011837_317287
+Put a pot with a spoon onto the kitchen island.,pick_and_place_with_movable_recep,trial_T20190907_011837_317287
+Move the pan on the stove with a slice of tomato to the table.,pick_and_place_with_movable_recep,trial_T20190908_133925_607792
+"Place a tomato slice into a pan, place the pan on the table.",pick_and_place_with_movable_recep,trial_T20190908_133925_607792
+Put the bronze pan with a piece of diced tomato in it on the white table.,pick_and_place_with_movable_recep,trial_T20190908_133925_607792
+Cut a potato in a tray,pick_and_place_with_movable_recep,trial_T20190919_065425_517735
+Put a pan with a sliced potato on the table.,pick_and_place_with_movable_recep,trial_T20190919_065425_517735
+Put a potato in a pan and slice it,pick_and_place_with_movable_recep,trial_T20190919_065425_517735
+Place a mug with a pen in it on a nightstand.,pick_and_place_with_movable_recep,trial_T20190909_145051_133749
+put a coffee cup with a pen in it on the nightstand,pick_and_place_with_movable_recep,trial_T20190909_145051_133749
+To put a pen in a cup plus move it to the side table.,pick_and_place_with_movable_recep,trial_T20190909_145051_133749
+Get the cup from the refrigerator and put the big knife in it.,pick_and_place_with_movable_recep,trial_T20190913_150941_022587
+Place a knife inside of a chilled mug on the table.,pick_and_place_with_movable_recep,trial_T20190913_150941_022587
+Place the knife inside of the chilled black mug.,pick_and_place_with_movable_recep,trial_T20190913_150941_022587
+Put a pan containing a sponge on a table.,pick_and_place_with_movable_recep,trial_T20190909_032640_044586
+Put a pan with sponge on the round table.,pick_and_place_with_movable_recep,trial_T20190909_032640_044586
+"Take sponge from counter, place on pan on stove, pick both up, move to table.",pick_and_place_with_movable_recep,trial_T20190909_032640_044586
+put a box with 2 credit cards in it on top of the coffee table,pick_and_place_with_movable_recep,trial_T20190908_085443_413646
+Put a credit card in a cardboard box to put on the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_085443_413646
+To put a card in a box as well as re-locate them to the living room table.,pick_and_place_with_movable_recep,trial_T20190908_085443_413646
+Place a container with a pen on a stand.,pick_and_place_with_movable_recep,trial_T20190908_170842_682996
+Put a bowl with a pen in it on the tv stand.,pick_and_place_with_movable_recep,trial_T20190908_170842_682996
+Put a pen in a bowl and put the bowl on the TV stand.,pick_and_place_with_movable_recep,trial_T20190908_170842_682996
+Put a mug with a pen in it on a night stand.,pick_and_place_with_movable_recep,trial_T20190909_145028_554600
+Put a mug with a pen in it on the nightstand.,pick_and_place_with_movable_recep,trial_T20190909_145028_554600
+put cup and pen on night stand,pick_and_place_with_movable_recep,trial_T20190909_145028_554600
+Move a white mug with a spoon in it to the black circular table.,pick_and_place_with_movable_recep,trial_T20190909_114301_312971
+Place the mug with a spoon in it on the black round table.,pick_and_place_with_movable_recep,trial_T20190909_114301_312971
+Put a mug on a table.,pick_and_place_with_movable_recep,trial_T20190909_114301_312971
+Place a pot with a sponge on a table.,pick_and_place_with_movable_recep,trial_T20190909_174704_124397
+Place a sponge in a pot on a table.,pick_and_place_with_movable_recep,trial_T20190909_174704_124397
+Put a pot with a sponge in it on the table.,pick_and_place_with_movable_recep,trial_T20190909_174704_124397
+Close a cardboard box with keys inside.,pick_and_place_with_movable_recep,trial_T20190911_061501_585605
+place a box with keys in it on the right side of the red couch,pick_and_place_with_movable_recep,trial_T20190911_061501_585605
+Place a closed box with a set of keys inside on the red couch.,pick_and_place_with_movable_recep,trial_T20190911_061501_585605
+Move the pan from under the sink to the sink.,pick_and_place_with_movable_recep,trial_T20190907_161400_682593
+Put a plate with a knife in the sink.,pick_and_place_with_movable_recep,trial_T20190907_161400_682593
+Washing the dirty dishes,pick_and_place_with_movable_recep,trial_T20190907_161400_682593
+place a coffee mug with a pencil in it down on the cabinet to the left of the laptop,pick_and_place_with_movable_recep,trial_T20190909_040056_158702
+Put a pen in a cup on the desk.,pick_and_place_with_movable_recep,trial_T20190909_040056_158702
+put mug and pen on top of bureau,pick_and_place_with_movable_recep,trial_T20190909_040056_158702
+place a box with a credit card in it on the couch,pick_and_place_with_movable_recep,trial_T20190908_153234_664631
+Put a box with a credit card in it on a couch.,pick_and_place_with_movable_recep,trial_T20190908_153234_664631
+Put a box with card on the red couch.,pick_and_place_with_movable_recep,trial_T20190908_153234_664631
+Place a cold mug with a spoon on a table.,pick_and_place_with_movable_recep,trial_T20190909_003703_193091
+Put a coffee cup containing a spoon on the black stand.,pick_and_place_with_movable_recep,trial_T20190909_003703_193091
+put mug and spoon onto black shelves,pick_and_place_with_movable_recep,trial_T20190909_003703_193091
+Put a pan with the spoon in it in a sink,pick_and_place_with_movable_recep,trial_T20190907_230435_692773
+Put a plan with a spoon in the sink.,pick_and_place_with_movable_recep,trial_T20190907_230435_692773
+Put a skillet with a spoon in it into the sink.,pick_and_place_with_movable_recep,trial_T20190907_230435_692773
+Put a pot with a sponge in it in a sink.,pick_and_place_with_movable_recep,trial_T20190908_052617_221139
+put a square dish and sponge into a sink basin,pick_and_place_with_movable_recep,trial_T20190908_052617_221139
+"Put the green sponge in the pan, put the pan in the sink",pick_and_place_with_movable_recep,trial_T20190908_052617_221139
+Grab a pan on the stove to put in the sink.,pick_and_place_with_movable_recep,trial_T20190909_001432_079995
+"Pick up knife, pick up trash can, place into sink.",pick_and_place_with_movable_recep,trial_T20190909_001432_079995
+"Put the deep, copper pan with a knife in it in the corner of the counter top.",pick_and_place_with_movable_recep,trial_T20190909_001432_079995
+Put a bowl holding a pencil onto a coffee table.,pick_and_place_with_movable_recep,trial_T20190908_021332_546301
+Put a grey bowl with a pencil in it on the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_021332_546301
+Put the pencil in the bowl on the coffee table.,pick_and_place_with_movable_recep,trial_T20190908_021332_546301
+Move a plate and candle stick to a shelf.,pick_and_place_with_movable_recep,trial_T20190909_003209_935774
+Move the candle onto a plate and place it on the shelf.,pick_and_place_with_movable_recep,trial_T20190909_003209_935774
+Put the plate with candle under the tv stand,pick_and_place_with_movable_recep,trial_T20190909_003209_935774
+Put a cup on a counter with spoon inside.,pick_and_place_with_movable_recep,trial_T20190908_162148_394347
+Put a spoon in a cup on the counter.,pick_and_place_with_movable_recep,trial_T20190908_162148_394347
+"Put  a wine glass containing a spoon, on the dishwasher.",pick_and_place_with_movable_recep,trial_T20190908_162148_394347
+Move a pencil and bowl to a different desk.,pick_and_place_with_movable_recep,trial_T20190908_031004_339280
+Place the bowl with a pencil next to the book on the white desk.,pick_and_place_with_movable_recep,trial_T20190908_031004_339280
+To put a pencil in a bowl as well as move it to the left side of the computer table.,pick_and_place_with_movable_recep,trial_T20190908_031004_339280
+put a butter knife and cup into a sink,pick_and_place_with_movable_recep,trial_T20190909_025308_903206
+"Take a cup from the microwave, place it in the sink and put the knife inside the cup.",pick_and_place_with_movable_recep,trial_T20190909_025308_903206
+take a green cup from the microwave to the sink and move the knife,pick_and_place_with_movable_recep,trial_T20190909_025308_903206
+"Box a remote control, move it near the door.",pick_and_place_with_movable_recep,trial_T20190907_120634_187855
+Packing a remote control,pick_and_place_with_movable_recep,trial_T20190907_120634_187855
+"put a remote in a box, putting the box onto a chair",pick_and_place_with_movable_recep,trial_T20190907_120634_187855
+Move a plate and sponge to a cabinet.,pick_and_place_with_movable_recep,trial_T20190908_080652_453821
+Put a plate with a sponge on it in the cabinet.,pick_and_place_with_movable_recep,trial_T20190908_080652_453821
+Put in the plate with sponge in the cabinet,pick_and_place_with_movable_recep,trial_T20190908_080652_453821
+Move a spoon and cup from a table to the counter.,pick_and_place_with_movable_recep,trial_T20190907_225723_711151
+Put a cup with a spoon in it on a counter top.,pick_and_place_with_movable_recep,trial_T20190907_225723_711151
+Put a pot on the counter between the stove and the fridge.,pick_and_place_with_movable_recep,trial_T20190907_225723_711151
+Put a pan with a knife and a piece of lettuce in the refrigerator.,pick_and_place_with_movable_recep,trial_T20190919_000918_700780
+Put a pan with a knife and lettuce in it into a fridge.,pick_and_place_with_movable_recep,trial_T20190919_000918_700780
+slice a lettuce put it inside a pan into the refrigerator,pick_and_place_with_movable_recep,trial_T20190919_000918_700780
+Place a pot with a knife and a potato slice in it on a table,pick_and_place_with_movable_recep,trial_T20190910_011942_129084
+Put a pot containing potato and a knife on a table.,pick_and_place_with_movable_recep,trial_T20190910_011942_129084
+Put a pot with a knife and a potato slice on a table,pick_and_place_with_movable_recep,trial_T20190910_011942_129084
+Place a sliced potato in the silver pan into the refrigerator.,pick_and_place_with_movable_recep,trial_T20190908_034518_968653
+Putting pan with a sliced potato in it in the fridge,pick_and_place_with_movable_recep,trial_T20190908_034518_968653
+To put a pan with a potato slice in the fridge.,pick_and_place_with_movable_recep,trial_T20190908_034518_968653
+Place a cup with a fork in it on the table.,pick_and_place_with_movable_recep,trial_T20190909_011708_478368
+Place a mug with a fork on a table.,pick_and_place_with_movable_recep,trial_T20190909_011708_478368
+put a fork in a cup and put them on the table,pick_and_place_with_movable_recep,trial_T20190909_011708_478368
+Place a tray with a butter knife and slice of the fruit on the table,pick_and_place_with_movable_recep,trial_T20190910_001038_953470
+Put a pot containing a knife and a potato slice on the black table,pick_and_place_with_movable_recep,trial_T20190910_001038_953470
+Put a pot containing a knife and slice of potato on a table.,pick_and_place_with_movable_recep,trial_T20190910_001038_953470
+place a plate with a sponge on it on the kitchen table,pick_and_place_with_movable_recep,trial_T20190906_212449_208521
+Place a slice piece of lettuce on a blue plate on the table.,pick_and_place_with_movable_recep,trial_T20190906_212449_208521
+preparing a piece of avocado.,pick_and_place_with_movable_recep,trial_T20190906_212449_208521
+Place a plate with a watch on it on the black table.,pick_and_place_with_movable_recep,trial_T20190911_041620_392517
+Place a watch and a plate on the black table.,pick_and_place_with_movable_recep,trial_T20190911_041620_392517
+Place the watch on the table on a white plate.,pick_and_place_with_movable_recep,trial_T20190911_041620_392517
+Cutting a tomato into slices while it's in a pan,pick_and_place_with_movable_recep,trial_T20190908_020347_693400
+Place a tomato in a pan and cut into slices.,pick_and_place_with_movable_recep,trial_T20190908_020347_693400
+To slice a tomato on a pan as well as place the pan on the counter between the fridge and stove.,pick_and_place_with_movable_recep,trial_T20190908_020347_693400
+Place a mug with a fork in it on the kitchen counter.,pick_and_place_with_movable_recep,trial_T20190906_213233_621634
+Place the fork in a cup to put it on the counter.,pick_and_place_with_movable_recep,trial_T20190906_213233_621634
+Put a mug with fork on the counter.,pick_and_place_with_movable_recep,trial_T20190906_213233_621634
+Move a pot from the stove and place an apple in the pot.,pick_and_place_with_movable_recep,trial_T20190908_094908_704471
+Move a pot to a different location and place an apple inside.,pick_and_place_with_movable_recep,trial_T20190908_094908_704471
+Put a apple inside a pot beside the sink.,pick_and_place_with_movable_recep,trial_T20190908_094908_704471
+"Move two pots, one with the tomato slice inside, to the table.",pick_and_place_with_movable_recep,trial_T20190909_173028_016832
+place pan with tomato slice on white table,pick_and_place_with_movable_recep,trial_T20190909_173028_016832
+Put a pot with a slice of tomato in it on a table.,pick_and_place_with_movable_recep,trial_T20190909_173028_016832
+Place the red pen in the black mug on the dresser,pick_and_place_with_movable_recep,trial_T20190909_145723_528863
+Put a pen in a mug on the dresser.,pick_and_place_with_movable_recep,trial_T20190909_145723_528863
+Put a bowl with a potato in it in the microwave.,pick_and_place_with_movable_recep,trial_T20190907_082510_677045
+Put a bowl with a potato inside in the microwave.,pick_and_place_with_movable_recep,trial_T20190907_082510_677045
+Put a brown cup and spoon in the sink.,pick_and_place_with_movable_recep,trial_T20190919_073230_496782
+Move an empty box to the coffee table,pick_and_place_with_movable_recep,trial_T20190908_043545_723511
+Fill the mug with water for the coffee machine.,pick_clean_then_place_in_recep,trial_T20190906_213531_268919
+Place a mug of water in the coffee maker.,pick_clean_then_place_in_recep,trial_T20190906_213531_268919
+Put a cup of water in the coffee maker.,pick_clean_then_place_in_recep,trial_T20190906_213531_268919
+Put a clean washcloth on the back of the toilet.,pick_clean_then_place_in_recep,trial_T20190906_221206_329930
+Taking a dirty rag and cleaning it off to put away.,pick_clean_then_place_in_recep,trial_T20190906_221206_329930
+Washing a dirty rag,pick_clean_then_place_in_recep,trial_T20190906_221206_329930
+Place sliced lettuce into a bin.,pick_clean_then_place_in_recep,trial_T20190918_143430_997524
+Put a washed piece of lettuce in a bin and a knife in the fridge,pick_clean_then_place_in_recep,trial_T20190918_143430_997524
+put a wet slice of lettuce in the trash can,pick_clean_then_place_in_recep,trial_T20190918_143430_997524
+"Pick up dirty plate, clean it and finally put it away",pick_clean_then_place_in_recep,trial_T20190908_230022_030239
+Put a washed plate onto a shelving unit,pick_clean_then_place_in_recep,trial_T20190908_230022_030239
+Wash the dirty dish on the table with clean water and put it on the shelf.,pick_clean_then_place_in_recep,trial_T20190908_230022_030239
+Place clean green sponge in bottom drawer,pick_clean_then_place_in_recep,trial_T20190908_122130_366898
+Put a clean sponge in the bathroom drawer.,pick_clean_then_place_in_recep,trial_T20190908_122130_366898
+put a washed sponge inside a drawer,pick_clean_then_place_in_recep,trial_T20190908_122130_366898
+Clean a dirty rag in the bathtub.,pick_clean_then_place_in_recep,trial_T20190908_232302_241090
+Put a cleaned washcloth in the tub.,pick_clean_then_place_in_recep,trial_T20190908_232302_241090
+Put the cleaned rag in the bathtub,pick_clean_then_place_in_recep,trial_T20190908_232302_241090
+Place a clean towel on a toilet tank.,pick_clean_then_place_in_recep,trial_T20190908_102735_461565
+Put the washed rag on the top of the toilet tank.,pick_clean_then_place_in_recep,trial_T20190908_102735_461565
+Rinse a cloth and put it on the toilet tank.,pick_clean_then_place_in_recep,trial_T20190908_102735_461565
+place clean soap on top of the toilet,pick_clean_then_place_in_recep,trial_T20190906_201106_979461
+Put a clean bar of soap on top of a toilet's tank.,pick_clean_then_place_in_recep,trial_T20190906_201106_979461
+Wash bar soap from the trash to place back on the toilet tank,pick_clean_then_place_in_recep,trial_T20190906_201106_979461
+"Pick up dirty cloth from counter, wash cloth, put in drawer.",pick_clean_then_place_in_recep,trial_T20190908_140626_609969
+Put a cloth in a drawer.,pick_clean_then_place_in_recep,trial_T20190908_140626_609969
+"Wash the green rag for 4 seconds, put the rag in the drawer",pick_clean_then_place_in_recep,trial_T20190908_140626_609969
+Clean a ladle and place it on a table.,pick_clean_then_place_in_recep,trial_T20190908_080209_473768
+Put a clean large golden spoon on the kitchen island.,pick_clean_then_place_in_recep,trial_T20190908_080209_473768
+"wash the spoon by the sink, put it on the kitchen island",pick_clean_then_place_in_recep,trial_T20190908_080209_473768
+"Get green soap from tub, rinse it in sink, place back into tub.",pick_clean_then_place_in_recep,trial_T20190906_234820_863494
+"Get the sponge, get it wet to put in the tub.",pick_clean_then_place_in_recep,trial_T20190906_234820_863494
+"To wet a sponge, as to prepare the tub for cleaning.",pick_clean_then_place_in_recep,trial_T20190906_234820_863494
+"Cut an apple, wash a piece of apple",pick_clean_then_place_in_recep,trial_T20190908_121519_791037
+"Cut and wash a piece of apple, next put it back in the trash.",pick_clean_then_place_in_recep,trial_T20190908_121519_791037
+Place a rinsed slice of apple in a gray bin.,pick_clean_then_place_in_recep,trial_T20190908_121519_791037
+Cut a potato into slices placing it in front of the pepper shaker.,pick_clean_then_place_in_recep,trial_T20190907_061436_806550
+Prepare a potato to cook in the microwave without leaving dirty dishes out.,pick_clean_then_place_in_recep,trial_T20190907_061436_806550
+"Take a knife, slice a potato, wash a slice, place it on the counter in front of the microwave oven.",pick_clean_then_place_in_recep,trial_T20190907_061436_806550
+Put a wash clean cloth in a cabinet.,pick_clean_then_place_in_recep,trial_T20190908_040609_717998
+Rinse a cloth and put it away in the drawer.,pick_clean_then_place_in_recep,trial_T20190908_040609_717998
+"Wash the yellow cloth, put it in the drawer",pick_clean_then_place_in_recep,trial_T20190908_040609_717998
+Move a washed apple slice to the counter by a knife.,pick_clean_then_place_in_recep,trial_T20190907_175521_895052
+Put rinsed apple behind knife on counter.,pick_clean_then_place_in_recep,trial_T20190907_175521_895052
+"Slice the apple, put it in the sink, open the water faucet put the slice of apple on the counter",pick_clean_then_place_in_recep,trial_T20190907_175521_895052
+Place a rinsed glass in a microwave.,pick_clean_then_place_in_recep,trial_T20190909_150843_298006
+Put a clean drinking glass in the microwave.,pick_clean_then_place_in_recep,trial_T20190909_150843_298006
+Putting a clean glass in the microwave,pick_clean_then_place_in_recep,trial_T20190909_150843_298006
+Moving a tomato slice to the trash can,pick_clean_then_place_in_recep,trial_T20190918_164323_229573
+Put a clean slice of tomato in the trash.,pick_clean_then_place_in_recep,trial_T20190918_164323_229573
+Throw a clean piece of pepper away.,pick_clean_then_place_in_recep,trial_T20190918_164323_229573
+clean a spoon to put it in the drawer below the microwave,pick_clean_then_place_in_recep,trial_T20190906_211607_560303
+"Take the ladle out of the cupboard, wash it, return it to a drawer on the other side of the kitchen.",pick_clean_then_place_in_recep,trial_T20190906_211607_560303
+To place a cleaned ladle in the drawer under the microwave.,pick_clean_then_place_in_recep,trial_T20190906_211607_560303
+place a bar of soap in the cabinet to the bottom left of the sink,pick_clean_then_place_in_recep,trial_T20190907_035207_764646
+Put a wet soap in the left cabinet.,pick_clean_then_place_in_recep,trial_T20190907_035207_764646
+Put the cleaned soap bar in the cabinet,pick_clean_then_place_in_recep,trial_T20190907_035207_764646
+Move a clean tomato to the fridge.,pick_clean_then_place_in_recep,trial_T20190909_045742_414595
+Wash a tomato and put it in the refrigerator,pick_clean_then_place_in_recep,trial_T20190909_045742_414595
+Wash an apple to put in the fridge.,pick_clean_then_place_in_recep,trial_T20190909_045742_414595
+"Get dirty cloth out of cupboard, clean it off, put on counter",pick_clean_then_place_in_recep,trial_T20190908_103208_369693
+Put a clean purple rag on the counter.,pick_clean_then_place_in_recep,trial_T20190908_103208_369693
+Put a cleaned rag on the counter.,pick_clean_then_place_in_recep,trial_T20190908_103208_369693
+place a clean sponge on top of the bathroom toilet,pick_clean_then_place_in_recep,trial_T20190908_234137_732626
+Place a rinsed sponge on a toilet tank.,pick_clean_then_place_in_recep,trial_T20190908_234137_732626
+Put a wet sponge on the toilet.,pick_clean_then_place_in_recep,trial_T20190908_234137_732626
+Place a clean knife on a dirty plate,pick_clean_then_place_in_recep,trial_T20190908_162517_931841
+Put a clean metal knife on a plate on the table.,pick_clean_then_place_in_recep,trial_T20190908_162517_931841
+Rinse off the knife and put the knife down on the plate.,pick_clean_then_place_in_recep,trial_T20190908_162517_931841
+Place a cleaned potato in a refrigerator.,pick_clean_then_place_in_recep,trial_T20190909_135724_571540
+TO wash a potato and place it in the fridge.,pick_clean_then_place_in_recep,trial_T20190909_135724_571540
+wash the potato and put it in the fridge,pick_clean_then_place_in_recep,trial_T20190909_135724_571540
+Place a wet rag in the cabinet under the sink.,pick_clean_then_place_in_recep,trial_T20190908_022345_347148
+Put a cleaned cloth rag in a cabinet.,pick_clean_then_place_in_recep,trial_T20190908_022345_347148
+rinse the rag in the sink and put it in the cabinet,pick_clean_then_place_in_recep,trial_T20190908_022345_347148
+Put a rinsed tomato slice on the counter in front of the right sink.,pick_clean_then_place_in_recep,trial_T20190909_065647_687584
+Put clean tomato on a counter.,pick_clean_then_place_in_recep,trial_T20190909_065647_687584
+Slice and wash the tomato.,pick_clean_then_place_in_recep,trial_T20190909_065647_687584
+"fill the kettle with water, put it on the stove",pick_clean_then_place_in_recep,trial_T20190908_093815_701270
+Place a clean kettle on a stove.,pick_clean_then_place_in_recep,trial_T20190908_093815_701270
+Put a cleaned tea kettle on the stove.,pick_clean_then_place_in_recep,trial_T20190908_093815_701270
+Bring a washed mug to the coffee maker.,pick_clean_then_place_in_recep,trial_T20190907_143413_653855
+Clean the mug in the fridge and place it in the coffee machine,pick_clean_then_place_in_recep,trial_T20190907_143413_653855
+Put the white mug on the coffee maker,pick_clean_then_place_in_recep,trial_T20190907_143413_653855
+Clean the pan on the stove.,pick_clean_then_place_in_recep,trial_T20190907_012527_434405
+Rinse off the dirty pan on the stove.,pick_clean_then_place_in_recep,trial_T20190907_012527_434405
+Rinse off the pan.,pick_clean_then_place_in_recep,trial_T20190907_012527_434405
+Place a washed head of lettuce in the waste basket,pick_clean_then_place_in_recep,trial_T20190909_033447_916770
+Throw a clean head of lettuce away in a kitchen waste bin.,pick_clean_then_place_in_recep,trial_T20190909_033447_916770
+Wash and move lettuce to a green bin.,pick_clean_then_place_in_recep,trial_T20190909_033447_916770
+Clean the bar soap inside the green bin.,pick_clean_then_place_in_recep,trial_T20190906_201023_015139
+Put clean soap in a waste basket.,pick_clean_then_place_in_recep,trial_T20190906_201023_015139
+Throw away a rinsed bar of soap into a green wastebasket.,pick_clean_then_place_in_recep,trial_T20190906_201023_015139
+Put a cleaned ladle in the cupboard under the sink,pick_clean_then_place_in_recep,trial_T20190908_142754_866159
+Put the clean ladle in the cabinet below the sink,pick_clean_then_place_in_recep,trial_T20190908_142754_866159
+Rinse off the green and gold spoon.,pick_clean_then_place_in_recep,trial_T20190908_142754_866159
+"pick up a ladle, wash it, place it in a cabinet under sink",pick_clean_then_place_in_recep,trial_T20190907_195135_687248
+Put a scoop in a cabinet.,pick_clean_then_place_in_recep,trial_T20190907_195135_687248
+"Wash a ladle and store it in the cabinet on the right, under the sink.",pick_clean_then_place_in_recep,trial_T20190907_195135_687248
+Move a clean potato to the trash bin.,pick_clean_then_place_in_recep,trial_T20190908_073836_889531
+Place a rinsed potato in a container.,pick_clean_then_place_in_recep,trial_T20190908_073836_889531
+Put a cleaned potato in the trash can.,pick_clean_then_place_in_recep,trial_T20190908_073836_889531
+Put the clean slice cabbage on the edge of the table,pick_clean_then_place_in_recep,trial_T20190909_004813_978753
+Rinse a slice of lettuce and place on the white table next to the fork.,pick_clean_then_place_in_recep,trial_T20190909_004813_978753
+To put a clean cabbage slice on the table,pick_clean_then_place_in_recep,trial_T20190909_004813_978753
+Place a washed mug in a coffee machine.,pick_clean_then_place_in_recep,trial_T20190907_172113_249829
+Rinse a cup and place it on the coffee maker.,pick_clean_then_place_in_recep,trial_T20190907_172113_249829
+Take the mug from the cupboard and put it on the coffee maker.,pick_clean_then_place_in_recep,trial_T20190907_172113_249829
+Clean the dirty cloth put back on the tub,pick_clean_then_place_in_recep,trial_T20190907_183616_578160
+Place a clean rag in the middle of the tub.,pick_clean_then_place_in_recep,trial_T20190907_183616_578160
+Rinse a washcloth and take it to the bath tub.,pick_clean_then_place_in_recep,trial_T20190907_183616_578160
+"Fill pan with water, place on table with microwave",pick_clean_then_place_in_recep,trial_T20190907_000000_060760
+place a water filled bowl next to the toaster on the table,pick_clean_then_place_in_recep,trial_T20190907_000000_060760
+Put a water filled bowl on the table next to the stove.,pick_clean_then_place_in_recep,trial_T20190907_000000_060760
+Move the soap from the sink to the tub.,pick_clean_then_place_in_recep,trial_T20190907_133035_362220
+Put clean soap in the bath tub.,pick_clean_then_place_in_recep,trial_T20190907_133035_362220
+"wet a bar of soap, place it in the bath tub",pick_clean_then_place_in_recep,trial_T20190907_133035_362220
+Place a clean sponge on a counter.,pick_clean_then_place_in_recep,trial_T20190908_144357_621068
+place a clean sponge on top of the sink counter,pick_clean_then_place_in_recep,trial_T20190908_144357_621068
+Put a wet sponge on the counter.,pick_clean_then_place_in_recep,trial_T20190908_144357_621068
+"Cut, wash, and throw away an apple piece",pick_clean_then_place_in_recep,trial_T20190908_121813_388991
+Put a slice of apple in the trash can.,pick_clean_then_place_in_recep,trial_T20190908_121813_388991
+To clean a piece of apple and place it in the trash can.,pick_clean_then_place_in_recep,trial_T20190908_121813_388991
+Fill a plate with water and place it in the fridge.,pick_clean_then_place_in_recep,trial_T20190908_081813_754018
+Get a bowl and fill it with water to chill.,pick_clean_then_place_in_recep,trial_T20190908_081813_754018
+Place a clean bowl in a fridge.,pick_clean_then_place_in_recep,trial_T20190908_081813_754018
+Place a washed head of lettuce in the fridge.,pick_clean_then_place_in_recep,trial_T20190908_100102_253901
+Put washed lettuce in the fridge.,pick_clean_then_place_in_recep,trial_T20190908_100102_253901
+Wash off cabbage and put in fridge,pick_clean_then_place_in_recep,trial_T20190908_100102_253901
+Place a cleaned egg in a microwave.,pick_clean_then_place_in_recep,trial_T20190909_120632_691361
+Put a washed egg in a microwave.,pick_clean_then_place_in_recep,trial_T20190909_120632_691361
+take a rinsed egg to the microwave,pick_clean_then_place_in_recep,trial_T20190909_120632_691361
+Put a cup filled with water in the cupboard.,pick_clean_then_place_in_recep,trial_T20190908_165851_769161
+Put a filled cup in the right cabinet above the stove.,pick_clean_then_place_in_recep,trial_T20190908_165851_769161
+Put an empty glass in the cabinet above the store.,pick_clean_then_place_in_recep,trial_T20190908_165851_769161
+Clean a mug to place on the coffee maker,pick_clean_then_place_in_recep,trial_T20190907_233121_306180
+Put a cleaned mug on the coffee maker.,pick_clean_then_place_in_recep,trial_T20190907_233121_306180
+To rinse off a mug and place it in the coffee maker.,pick_clean_then_place_in_recep,trial_T20190907_233121_306180
+place a wet soap in the tub,pick_clean_then_place_in_recep,trial_T20190908_050624_219664
+Place clean soap in the tub.,pick_clean_then_place_in_recep,trial_T20190908_050624_219664
+Put the washed soap in the bath tub.,pick_clean_then_place_in_recep,trial_T20190908_050624_219664
+Put a clean bar of soap on the back of the toilet.,pick_clean_then_place_in_recep,trial_T20190908_043110_082550
+Put the rinsed bar of soap on the back of the toilet.,pick_clean_then_place_in_recep,trial_T20190908_043110_082550
+Rinse a bar of soap and place it on the back of the toilet.,pick_clean_then_place_in_recep,trial_T20190908_043110_082550
+Put a cleaned sponge on the counter.,pick_clean_then_place_in_recep,trial_T20190908_144337_493760
+Put the clean sponge on the counter,pick_clean_then_place_in_recep,trial_T20190908_144337_493760
+To rinse a sponge and put it down on the counter.,pick_clean_then_place_in_recep,trial_T20190908_144337_493760
+place a potato on the plate on the table,pick_clean_then_place_in_recep,trial_T20190909_113957_013325
+To rinse off a potato and put it down on the dirty gray plate on the table.,pick_clean_then_place_in_recep,trial_T20190909_113957_013325
+Wash the potato and put it on the plate,pick_clean_then_place_in_recep,trial_T20190909_113957_013325
+Put a clean head of lettuce on a plate in the fridge.,pick_clean_then_place_in_recep,trial_T20190908_100230_335827
+Wash and place lettuce in fridge.,pick_clean_then_place_in_recep,trial_T20190908_100230_335827
+Wash lettuce for storage in the fridge.,pick_clean_then_place_in_recep,trial_T20190908_100230_335827
+Place a washed tomato on a table.,pick_clean_then_place_in_recep,trial_T20190907_164924_809101
+Put a washed tomato on the black table.,pick_clean_then_place_in_recep,trial_T20190907_164924_809101
+Rinse a tomato for cooking.,pick_clean_then_place_in_recep,trial_T20190907_164924_809101
+Clean the spoon to put it in the drawer.,pick_clean_then_place_in_recep,trial_T20190907_152048_191327
+Find and clean a spoon then place inside of a drawer.,pick_clean_then_place_in_recep,trial_T20190907_152048_191327
+Put a clean spoon inside a drawer.,pick_clean_then_place_in_recep,trial_T20190907_152048_191327
+drop a cup filled with water on the coffee maker,pick_clean_then_place_in_recep,trial_T20190909_134634_406636
+put a mug full of water under the coffee pot,pick_clean_then_place_in_recep,trial_T20190909_134634_406636
+Wash the coffee mug and place it in the coffee maker,pick_clean_then_place_in_recep,trial_T20190909_134634_406636
+clean a cloth towel,pick_clean_then_place_in_recep,trial_T20190906_194305_501996
+"Clean the rag, put it on the metal rack.",pick_clean_then_place_in_recep,trial_T20190906_194305_501996
+Put a clean cloth on a metal shelf.,pick_clean_then_place_in_recep,trial_T20190906_194305_501996
+Put a clean ladle on the table in front of the sink.,pick_clean_then_place_in_recep,trial_T20190907_205518_988948
+Put a cleaned ladle on a dining table.,pick_clean_then_place_in_recep,trial_T20190907_205518_988948
+Wash the ladle and place it on the tomato.,pick_clean_then_place_in_recep,trial_T20190907_205518_988948
+Place a rinsed egg on a table.,pick_clean_then_place_in_recep,trial_T20190908_083830_429005
+Put a washed egg on the table,pick_clean_then_place_in_recep,trial_T20190908_083830_429005
+Wash an egg and put it back on the table.,pick_clean_then_place_in_recep,trial_T20190908_083830_429005
+place a wet sponge on the shelf,pick_clean_then_place_in_recep,trial_T20190908_072225_397518
+Put a clean sponge on the shelf rack,pick_clean_then_place_in_recep,trial_T20190908_072225_397518
+Put a cleaned sponge on a top shelf.,pick_clean_then_place_in_recep,trial_T20190908_072225_397518
+Put a washed apple on the white table.,pick_clean_then_place_in_recep,trial_T20190907_210640_211972
+Rinse an apple and place it on a table.,pick_clean_then_place_in_recep,trial_T20190907_210640_211972
+Rinse an apple and set it down on the table,pick_clean_then_place_in_recep,trial_T20190907_210640_211972
+Refrigerate a clean tomato.,pick_clean_then_place_in_recep,trial_T20190909_045817_847048
+Rinse a tomato and place it in the fridge.,pick_clean_then_place_in_recep,trial_T20190909_045817_847048
+To rinse a tomato and put it in the fridge.,pick_clean_then_place_in_recep,trial_T20190909_045817_847048
+Moving the tea kettle to a cabinet,pick_clean_then_place_in_recep,trial_T20190908_063358_779789
+place cleaned kettle in cabinet to the left of stove,pick_clean_then_place_in_recep,trial_T20190908_063358_779789
+Put a clean kettle in the cabinet.,pick_clean_then_place_in_recep,trial_T20190908_063358_779789
+"Clean the pan, place it on the stove top.",pick_clean_then_place_in_recep,trial_T20190909_052052_434558
+"Clean the pan, put it back on the stove.",pick_clean_then_place_in_recep,trial_T20190909_052052_434558
+Putting a clean pan on the stove,pick_clean_then_place_in_recep,trial_T20190909_052052_434558
+Put a bar of soap on the toilet.,pick_clean_then_place_in_recep,trial_T20190908_122725_253224
+put a washed bar of soap on top of the toilet tank,pick_clean_then_place_in_recep,trial_T20190908_122725_253224
+Put a washed soap on the toilet tank lid.,pick_clean_then_place_in_recep,trial_T20190908_122725_253224
+Put a clean spoon on a round black table.,pick_clean_then_place_in_recep,trial_T20190909_102022_120766
+Put a clean spoon on the kitchen table.,pick_clean_then_place_in_recep,trial_T20190909_102022_120766
+put washed spoon on table,pick_clean_then_place_in_recep,trial_T20190909_102022_120766
+Place a slice of apple along with a knife on the small black table.,pick_clean_then_place_in_recep,trial_T20190906_204856_148701
+Placing a clean apple slice on a table.,pick_clean_then_place_in_recep,trial_T20190906_204856_148701
+Prepare an apple to eat.,pick_clean_then_place_in_recep,trial_T20190906_204856_148701
+place a clean spatula inside of the pullout drawer in the corner of the kitchen,pick_clean_then_place_in_recep,trial_T20190907_154019_248212
+Place a clean spatula into the correct drawer.,pick_clean_then_place_in_recep,trial_T20190907_154019_248212
+"Take the spatula, rubber, from the countertop to the sink, rinse it,  put it in the drawer to the left of the sink.",pick_clean_then_place_in_recep,trial_T20190907_154019_248212
+Place a rinsed bar of soap in the rubbish bin.,pick_clean_then_place_in_recep,trial_T20190907_024728_127108
+Wash the bar soap from the silver bin.,pick_clean_then_place_in_recep,trial_T20190907_024728_127108
+Wash the pink towel in the trash bin and put it back,pick_clean_then_place_in_recep,trial_T20190907_024728_127108
+Place a washed soap bar in the trash.,pick_clean_then_place_in_recep,trial_T20190907_015923_805044
+Put a soap in the trash can.,pick_clean_then_place_in_recep,trial_T20190907_015923_805044
+"Take the pink sponge near the mirror, wash it in the sink, put the sponge in the trash bin",pick_clean_then_place_in_recep,trial_T20190907_015923_805044
+Put a bowl of water in the cupboard.,pick_clean_then_place_in_recep,trial_T20190909_061158_110530
+Put a clean bowl in a cabinet.,pick_clean_then_place_in_recep,trial_T20190909_061158_110530
+Put a filled bowl of water in the cabinet left of the microwave.,pick_clean_then_place_in_recep,trial_T20190909_061158_110530
+Clean an egg from the microwave to place it on the counter.,pick_clean_then_place_in_recep,trial_T20190907_113341_603440
+place a rinsed off egg on the kitchen counter right of the sink,pick_clean_then_place_in_recep,trial_T20190907_113341_603440
+Put a clean egg in front of the yellow apple,pick_clean_then_place_in_recep,trial_T20190907_113341_603440
+cook a clean potato in microwave,pick_clean_then_place_in_recep,trial_T20190909_124957_148528
+Put the washed egg in the microwave,pick_clean_then_place_in_recep,trial_T20190909_124957_148528
+rinse and cook a potato,pick_clean_then_place_in_recep,trial_T20190909_124957_148528
+Put a clean fork on the black table.,pick_clean_then_place_in_recep,trial_T20190909_041451_615253
+Put a cleaned fork on a small side table.,pick_clean_then_place_in_recep,trial_T20190909_041451_615253
+Wash a fork and put it back on the black table.,pick_clean_then_place_in_recep,trial_T20190909_041451_615253
+Put a cleaned washcloth away in a cabinet.,pick_clean_then_place_in_recep,trial_T20190907_080903_889497
+Put a wet towel in the cabinet.,pick_clean_then_place_in_recep,trial_T20190907_080903_889497
+To wash the red cloth.,pick_clean_then_place_in_recep,trial_T20190907_080903_889497
+"Clean and wash an apple piece, then microwave it.",pick_clean_then_place_in_recep,trial_T20190908_095850_157776
+Place a section of apple into the microwave.,pick_clean_then_place_in_recep,trial_T20190908_095850_157776
+Place a washed apple piece in a microwave,pick_clean_then_place_in_recep,trial_T20190908_095850_157776
+Put the cleaned plate in the fridge,pick_clean_then_place_in_recep,trial_T20190907_014117_377949
+"Wash the dirty plate on the counter, put it in the refrigerator",pick_clean_then_place_in_recep,trial_T20190907_014117_377949
+Wash the plate to put in the fridge.,pick_clean_then_place_in_recep,trial_T20190907_014117_377949
+Place a washed bar of soap in a bathtub.,pick_clean_then_place_in_recep,trial_T20190907_033339_816251
+Place a washed bar of soap into the tub.,pick_clean_then_place_in_recep,trial_T20190907_033339_816251
+Put washed soap in the tub.,pick_clean_then_place_in_recep,trial_T20190907_033339_816251
+Put a clean fork on the counter by the coffee maker.,pick_clean_then_place_in_recep,trial_T20190909_011702_864408
+Put a cleaned fork on a counter top.,pick_clean_then_place_in_recep,trial_T20190909_011702_864408
+put a washed fork onto a counter top,pick_clean_then_place_in_recep,trial_T20190909_011702_864408
+Put a knife in the sink and a clean apple slice in the refrigerator.,pick_clean_then_place_in_recep,trial_T20190918_153908_246159
+"slice the apple, rinse it off in the sink, and cool it in the refrigerator",pick_clean_then_place_in_recep,trial_T20190918_153908_246159
+To wash an apple piece and place it in the fridge.,pick_clean_then_place_in_recep,trial_T20190918_153908_246159
+Place a clean rag on a shelf,pick_clean_then_place_in_recep,trial_T20190909_051803_814459
+Put a clean cloth on the shelf.,pick_clean_then_place_in_recep,trial_T20190909_051803_814459
+Put the clean cloth on the second layer of the drawer,pick_clean_then_place_in_recep,trial_T20190909_051803_814459
+Put a clean potato in a white bin.,pick_clean_then_place_in_recep,trial_T20190908_073719_353393
+put a clean potato in to the trash can,pick_clean_then_place_in_recep,trial_T20190908_073719_353393
+Put the clean potato in the trash bin,pick_clean_then_place_in_recep,trial_T20190908_073719_353393
+Place a cleaned wine glass on the shelf.,pick_clean_then_place_in_recep,trial_T20190909_150550_335621
+Place a glass on a shelf.,pick_clean_then_place_in_recep,trial_T20190909_150550_335621
+place cleaned glass on brown shelves,pick_clean_then_place_in_recep,trial_T20190909_150550_335621
+Put a cleaned knife on a side table.,pick_clean_then_place_in_recep,trial_T20190907_162219_906540
+Put a cleaned knife on the black end table.,pick_clean_then_place_in_recep,trial_T20190907_162219_906540
+Washing a moving a knife to a table.,pick_clean_then_place_in_recep,trial_T20190907_162219_906540
+chill a cleaned tomato in the fridge,pick_clean_then_place_in_recep,trial_T20190909_045941_566760
+rinse off a tomato and put it into the fridge,pick_clean_then_place_in_recep,trial_T20190909_045941_566760
+Put a clean rag on a dresser.,pick_clean_then_place_in_recep,trial_T20190907_000021_504649
+Put a clean rag on the dresser.,pick_clean_then_place_in_recep,trial_T20190907_000021_504649
+Place a clean plate in the cabinet.,pick_clean_then_place_in_recep,trial_T20190909_123448_575866
+Put a rinsed plate in the cabinet below the toaster.,pick_clean_then_place_in_recep,trial_T20190909_123448_575866
+Put a clean pot of water on the back right burner of the stove.,pick_clean_then_place_in_recep,trial_T20190908_134336_754601
+Put a pot of water on the stove.,pick_clean_then_place_in_recep,trial_T20190908_134336_754601
+Place a wet bar of soap on the tank of the toilet.,pick_clean_then_place_in_recep,trial_T20190907_005259_630711
+Wash the bar soap to place it on the toilet.,pick_clean_then_place_in_recep,trial_T20190907_005259_630711
+Put a clean egg in the fridge.,pick_clean_then_place_in_recep,trial_T20190907_223548_960598
+Putting an egg in the fridge,pick_clean_then_place_in_recep,trial_T20190907_223548_960598
+Put a chilled bottle of wine in the cupboard.,pick_cool_then_place_in_recep,trial_T20190907_084028_991219
+Put the cold bottle in the cabinet,pick_cool_then_place_in_recep,trial_T20190907_084028_991219
+Putting a bottle in a cabinet,pick_cool_then_place_in_recep,trial_T20190907_084028_991219
+Put a chilled potato on the table.,pick_cool_then_place_in_recep,trial_T20190908_204023_864421
+Put a chilled sweet potato on a white table.,pick_cool_then_place_in_recep,trial_T20190908_204023_864421
+Put the chilled potato on the table,pick_cool_then_place_in_recep,trial_T20190908_204023_864421
+Chill an apple and put it in the red bin.,pick_cool_then_place_in_recep,trial_T20190908_234317_973748
+Chill the apple from the microwave in the fridge and put it in the red bin.,pick_cool_then_place_in_recep,trial_T20190908_234317_973748
+"Take out an apple from the microwave, chilled it and put it in the bin",pick_cool_then_place_in_recep,trial_T20190908_234317_973748
+Heat a potato slice from the recycling where the knife was recycled,pick_cool_then_place_in_recep,trial_T20190914_020406_181731
+place a cooled potato slice inside of the microwave,pick_cool_then_place_in_recep,trial_T20190914_020406_181731
+Place a slice of tomato in the fridge for a bit before putting it in the microwave.,pick_cool_then_place_in_recep,trial_T20190914_020406_181731
+Put a chilled potato in the left sink.,pick_cool_then_place_in_recep,trial_T20190909_052052_885855
+Put a cold potato in the left sink basin.,pick_cool_then_place_in_recep,trial_T20190909_052052_885855
+put chilled potato inside kitchen sink,pick_cool_then_place_in_recep,trial_T20190909_052052_885855
+"Cool the apple from the white table, put it back afterwards",pick_cool_then_place_in_recep,trial_T20190906_192043_926936
+place a cooled apple down on the kitchen table,pick_cool_then_place_in_recep,trial_T20190906_192043_926936
+Return a cooled apple from a refrigerator to the table,pick_cool_then_place_in_recep,trial_T20190906_192043_926936
+Cool a slice of bread and place it in the trash can.,pick_cool_then_place_in_recep,trial_T20190907_233516_916571
+Put a knife and cold bread in a garbage can.,pick_cool_then_place_in_recep,trial_T20190907_233516_916571
+Throw a cooled slice of bread into the trash bin.,pick_cool_then_place_in_recep,trial_T20190907_233516_916571
+Place a chilled piece of lettuce into the trash can by the window.,pick_cool_then_place_in_recep,trial_T20190907_163441_963782
+Place chilled melon slice in trash can,pick_cool_then_place_in_recep,trial_T20190907_163441_963782
+Put a cold slice of lettuce in the trash.,pick_cool_then_place_in_recep,trial_T20190907_163441_963782
+get a cup ready for coffee to be poured,pick_cool_then_place_in_recep,trial_T20190906_211135_782663
+Place a chilled mug in a coffee machine.,pick_cool_then_place_in_recep,trial_T20190906_211135_782663
+place a cold glass cup on the coffee maker,pick_cool_then_place_in_recep,trial_T20190906_211135_782663
+Chill an apple slice in the fridge to throw it away in the trash can.,pick_cool_then_place_in_recep,trial_T20190909_112602_867479
+Put a chilled piece of sliced apple in a silver bin.,pick_cool_then_place_in_recep,trial_T20190909_112602_867479
+Put cold piece of apple inside the garbage can.,pick_cool_then_place_in_recep,trial_T20190909_112602_867479
+Place a chilled square pan on the stove.,pick_cool_then_place_in_recep,trial_T20190907_182355_408484
+place a cooled pan on top of the stove,pick_cool_then_place_in_recep,trial_T20190907_182355_408484
+Take a cooled pan to the stove.,pick_cool_then_place_in_recep,trial_T20190907_182355_408484
+Chill a knife and place a slice of chilled bread in a microwave.,pick_cool_then_place_in_recep,trial_T20190909_035442_530893
+Prepare a slice of chilled bread and put it in the microwave.,pick_cool_then_place_in_recep,trial_T20190909_035442_530893
+Slice bread and cool it in the refrigerator so it can be warmed in the microwave,pick_cool_then_place_in_recep,trial_T20190909_035442_530893
+Chill the pan and put it away in the cupboard.,pick_cool_then_place_in_recep,trial_T20190919_044853_269939
+Place a cooled off pan into a cabinet.,pick_cool_then_place_in_recep,trial_T20190919_044853_269939
+Put a chilled pan in the bottom cabinet closest to the fridge.,pick_cool_then_place_in_recep,trial_T20190919_044853_269939
+chill the tomato in the fridge then throw it away,pick_cool_then_place_in_recep,trial_T20190909_083011_638518
+Place a chilled tomato in a garbage bin.,pick_cool_then_place_in_recep,trial_T20190909_083011_638518
+Put the chilled tomato in the trash bin,pick_cool_then_place_in_recep,trial_T20190909_083011_638518
+Put a cold slice of bread in the trash.,pick_cool_then_place_in_recep,trial_T20190909_030833_090260
+Put a knife and a cold slice of bread in the garbage.,pick_cool_then_place_in_recep,trial_T20190909_030833_090260
+"Slice a loaf of bread, throwing a slice of bread and the knife in the trash can.",pick_cool_then_place_in_recep,trial_T20190909_030833_090260
+Cool a mug and put it on a wooden shelf,pick_cool_then_place_in_recep,trial_T20190908_073714_857737
+place a cold mug on the shelf,pick_cool_then_place_in_recep,trial_T20190908_073714_857737
+Put a chilled mug on the wooden rack.,pick_cool_then_place_in_recep,trial_T20190908_073714_857737
+"cool the cup in the refrigerator, put the cup in the cabinet",pick_cool_then_place_in_recep,trial_T20190907_162013_417284
+Place the cold coffee cup in the cabinet.,pick_cool_then_place_in_recep,trial_T20190907_162013_417284
+Put a chilled mug in the bottom cabinet closest to the fridge.,pick_cool_then_place_in_recep,trial_T20190907_162013_417284
+Place a cold tomato slice on the counter.,pick_cool_then_place_in_recep,trial_T20190909_061838_159982
+Slice a tomato and cool a slice of it,pick_cool_then_place_in_recep,trial_T20190909_061838_159982
+Slice and refrigerate a slice of the tomato that is on the counter next to the stove.,pick_cool_then_place_in_recep,trial_T20190909_061838_159982
+"Place a chilled, cut piece of apple in a trash bin.",pick_cool_then_place_in_recep,trial_T20190908_022829_998348
+Place a cooled slice of apple in the black bin.,pick_cool_then_place_in_recep,trial_T20190908_022829_998348
+Put a chilled apple slice in a black bin.,pick_cool_then_place_in_recep,trial_T20190908_022829_998348
+Chill a slice of bread and put it back on the table.,pick_cool_then_place_in_recep,trial_T20190909_021901_849254
+Put a cold slice of bread on the table.,pick_cool_then_place_in_recep,trial_T20190909_021901_849254
+Putting cooled sliced bread on the white table,pick_cool_then_place_in_recep,trial_T20190909_021901_849254
+Chill a knife and place a chilled slice of tomato on a table.,pick_cool_then_place_in_recep,trial_T20190909_101216_297477
+"pick up knife, cut tomato, place tomato in the fridge, remove from fridge, place on table",pick_cool_then_place_in_recep,trial_T20190909_101216_297477
+Put cold tomato on the table.,pick_cool_then_place_in_recep,trial_T20190909_101216_297477
+Put a chilled bowl in a cabinet.,pick_cool_then_place_in_recep,trial_T20190908_031815_585714
+Put in the chilled bowl inside the cabinet,pick_cool_then_place_in_recep,trial_T20190908_031815_585714
+To chill a bowl and place it in the cupboard.,pick_cool_then_place_in_recep,trial_T20190908_031815_585714
+Chill the frying pan on the stove and move it to the dining table.,pick_cool_then_place_in_recep,trial_T20190909_005801_641557
+put a chilled frying pan onto a kitchen island,pick_cool_then_place_in_recep,trial_T20190909_005801_641557
+"take the pan from the stove, chill it, then put it on the dining table.",pick_cool_then_place_in_recep,trial_T20190909_005801_641557
+Put a chilled cabbage slice on the counter,pick_cool_then_place_in_recep,trial_T20190909_153504_497265
+Put a chilled slice of lettuce on the counter in front of the toaster.,pick_cool_then_place_in_recep,trial_T20190909_153504_497265
+TO cool a lettuce slice and place it on the counter to the left of the fridge.,pick_cool_then_place_in_recep,trial_T20190909_153504_497265
+Place a chilled piece of tomato into the recycling bin in the corner.,pick_cool_then_place_in_recep,trial_T20190907_213216_259054
+"Slice a tomato, refrigerate it, carry it to the recycling bin",pick_cool_then_place_in_recep,trial_T20190907_213216_259054
+Throw away a chilled slice of tomato.,pick_cool_then_place_in_recep,trial_T20190907_213216_259054
+Chill a plate and place it in the cabinet.,pick_cool_then_place_in_recep,trial_T20190908_102731_668233
+Put cold plate in a cabinet.,pick_cool_then_place_in_recep,trial_T20190908_102731_668233
+Put the chilled plate in the sink cabinet,pick_cool_then_place_in_recep,trial_T20190908_102731_668233
+chill a head of lettuce in the fridge,pick_cool_then_place_in_recep,trial_T20190909_122556_499597
+Chill the melon and put it on the table,pick_cool_then_place_in_recep,trial_T20190909_122556_499597
+put chilled lettuce on table,pick_cool_then_place_in_recep,trial_T20190909_122556_499597
+Place a chilled apple section into the bin.,pick_cool_then_place_in_recep,trial_T20190908_193525_796595
+Put the chilled  slice apple in the trash bin,pick_cool_then_place_in_recep,trial_T20190908_193525_796595
+Throw out a chilled piece of apple.,pick_cool_then_place_in_recep,trial_T20190908_193525_796595
+put a heated slice of bread on to the table,pick_cool_then_place_in_recep,trial_T20190909_000645_033021
+"Slice a bread, cool a slice of bread and bring it to the table",pick_cool_then_place_in_recep,trial_T20190909_000645_033021
+"Slice, chill and put the bread on the white table.",pick_cool_then_place_in_recep,trial_T20190909_000645_033021
+Move one of the pots on the stove to the cabinet next to the refrigerator.,pick_cool_then_place_in_recep,trial_T20190906_235541_875587
+Put a chilled pot in a cabinet under the microwave.,pick_cool_then_place_in_recep,trial_T20190906_235541_875587
+To place a pot in the fridge then put it away.,pick_cool_then_place_in_recep,trial_T20190906_235541_875587
+Place chilled wine onto the counter.,pick_cool_then_place_in_recep,trial_T20190907_165337_245316
+Put a chilled wine bottle near a loaf of bread.,pick_cool_then_place_in_recep,trial_T20190907_165337_245316
+Put a cold bottle of wine on the counter.,pick_cool_then_place_in_recep,trial_T20190907_165337_245316
+Place a cold slice of bread back in the loaf on the table.,pick_cool_then_place_in_recep,trial_T20190908_194409_961394
+Put the chilled slice potato on the table,pick_cool_then_place_in_recep,trial_T20190908_194409_961394
+Slice a potato and cool a slice of potato,pick_cool_then_place_in_recep,trial_T20190908_194409_961394
+Move a cup and fork to the cabinet.,pick_cool_then_place_in_recep,trial_T20190906_214223_937516
+place a cold glass cup in the sink,pick_cool_then_place_in_recep,trial_T20190906_214223_937516
+Put a chilled glass with fork in the right cabinet under the sink.,pick_cool_then_place_in_recep,trial_T20190906_214223_937516
+Place a cooled wine bottle on a table.,pick_cool_then_place_in_recep,trial_T20190908_003313_375871
+Place a cooled wine bottle on the table to the right of the fridge.,pick_cool_then_place_in_recep,trial_T20190908_003313_375871
+Put a cold wine bottle on the table.,pick_cool_then_place_in_recep,trial_T20190908_003313_375871
+Place a chilled plastic bowl inside a kitchen cabinet.,pick_cool_then_place_in_recep,trial_T20190907_021058_144729
+Place chilled container in a cabinet.,pick_cool_then_place_in_recep,trial_T20190907_021058_144729
+Place the cooled bowl in the cabinet next to the dishwasher.,pick_cool_then_place_in_recep,trial_T20190907_021058_144729
+Put a chilled slice of apple on the table.,pick_cool_then_place_in_recep,trial_T20190909_023422_376673
+Put a cooled and cut apple on the table,pick_cool_then_place_in_recep,trial_T20190909_023422_376673
+Slice an apple in the sink and cool a slice of it down in the refrigerator,pick_cool_then_place_in_recep,trial_T20190909_023422_376673
+put a  chilled sliced  piece of bread on the table,pick_cool_then_place_in_recep,trial_T20190909_082735_729386
+Refrigerate a bread slice and put it on a table.,pick_cool_then_place_in_recep,trial_T20190909_082735_729386
+To cool a slice of bread and place it on the table.,pick_cool_then_place_in_recep,trial_T20190909_082735_729386
+Place cold lettuce in black bin.,pick_cool_then_place_in_recep,trial_T20190909_213642_049125
+put a chilled slice of lettuce in to the trash can,pick_cool_then_place_in_recep,trial_T20190909_213642_049125
+Put a cold slice of lettuce in the garbage bin.,pick_cool_then_place_in_recep,trial_T20190909_213642_049125
+Cool a slice of potato and put it in the bin,pick_cool_then_place_in_recep,trial_T20190910_090143_488192
+To cool a potato slice plus place it in the trash can.,pick_cool_then_place_in_recep,trial_T20190910_090143_488192
+trash a cold potato slice,pick_cool_then_place_in_recep,trial_T20190910_090143_488192
+"Pick up potato from sink area, put in refrigerator to cool, put in garbage.",pick_cool_then_place_in_recep,trial_T20190908_101621_422961
+Place a chilled potato in the trash.,pick_cool_then_place_in_recep,trial_T20190908_101621_422961
+Put a chilled potato in the trashcan.,pick_cool_then_place_in_recep,trial_T20190908_101621_422961
+"Move lettuce from sink to refrigerator, chill, and move lettuce to garbage.",pick_cool_then_place_in_recep,trial_T20190909_014736_101510
+Place a chilled head of lettuce in a bin.,pick_cool_then_place_in_recep,trial_T20190909_014736_101510
+Put a cold head of lettuce in the garbage.,pick_cool_then_place_in_recep,trial_T20190909_014736_101510
+Chill an egg and place it in the sink.,pick_cool_then_place_in_recep,trial_T20190907_173215_875825
+"get egg from kitchen sink, chill in fridge, put back in sink",pick_cool_then_place_in_recep,trial_T20190907_173215_875825
+Put a chilled egg into the sink.,pick_cool_then_place_in_recep,trial_T20190907_173215_875825
+place a cooled plate to the left of the kitchen sink,pick_cool_then_place_in_recep,trial_T20190906_205231_163340
+Put a cold plate on the counter next to the sink.,pick_cool_then_place_in_recep,trial_T20190906_205231_163340
+Put the chilled plate down on the counter to the left of the sink.,pick_cool_then_place_in_recep,trial_T20190906_205231_163340
+Chill a potato slice in the fridge to throw away in the trash can.,pick_cool_then_place_in_recep,trial_T20190909_041110_300557
+"pick up knife, cut potato, put in fridge, remove from fridge, place in trash can",pick_cool_then_place_in_recep,trial_T20190909_041110_300557
+Put a knife in the refrigerator and a cold potato slice in the garbage.,pick_cool_then_place_in_recep,trial_T20190909_041110_300557
+Put a chilled tomato on the table to the left of the fridge.,pick_cool_then_place_in_recep,trial_T20190907_161020_211057
+Put a cooled tomato on a dining table.,pick_cool_then_place_in_recep,trial_T20190907_161020_211057
+Put the chilled tomato on the table,pick_cool_then_place_in_recep,trial_T20190907_161020_211057
+Place a chilled mug on a coffee maker.,pick_cool_then_place_in_recep,trial_T20190906_204100_482606
+Put the white mug on the coffee machine,pick_cool_then_place_in_recep,trial_T20190906_204100_482606
+Take a mug from the microwave to the coffeemaker.,pick_cool_then_place_in_recep,trial_T20190906_204100_482606
+Put a clean glass in the cabinet.,pick_cool_then_place_in_recep,trial_T20190909_102642_161594
+Put a cold tumbler into a kitchen cupboard.,pick_cool_then_place_in_recep,trial_T20190909_102642_161594
+Putting a cold cup in a cabinet,pick_cool_then_place_in_recep,trial_T20190909_102642_161594
+Place a cooled lettuce in the red bin.,pick_cool_then_place_in_recep,trial_T20190907_114546_602779
+Put the cabbage from the fridge going to the trash can,pick_cool_then_place_in_recep,trial_T20190907_114546_602779
+Throw away lettuce from the fridge.,pick_cool_then_place_in_recep,trial_T20190907_114546_602779
+Put a chilled grey plate in the sink.,pick_cool_then_place_in_recep,trial_T20190909_111555_066704
+put chilled plate in sink,pick_cool_then_place_in_recep,trial_T20190909_111555_066704
+put chilled plate in the sink,pick_cool_then_place_in_recep,trial_T20190909_111555_066704
+Place a cool apple in the white bin.,pick_cool_then_place_in_recep,trial_T20190906_195943_081289
+place a cooled apple inside of the garbage bin,pick_cool_then_place_in_recep,trial_T20190906_195943_081289
+Put an apple in the trash.,pick_cool_then_place_in_recep,trial_T20190906_195943_081289
+place a cooled pot on the brown shelf in the kitchen,pick_cool_then_place_in_recep,trial_T20190906_234856_560153
+Put a cold pot on a shelf.,pick_cool_then_place_in_recep,trial_T20190906_234856_560153
+Put the pot on the middle shelf.,pick_cool_then_place_in_recep,trial_T20190906_234856_560153
+Put a cold egg in the trash.,pick_cool_then_place_in_recep,trial_T20190906_190930_720395
+Removing an orange from the sink for cooling and throwing away.,pick_cool_then_place_in_recep,trial_T20190906_190930_720395
+Throw the white object from the sink into the trash.,pick_cool_then_place_in_recep,trial_T20190906_190930_720395
+Place a cold pot in the cabinet under the toaster.,pick_cool_then_place_in_recep,trial_T20190908_184232_754519
+Put a chilled metal pot in a cabinet.,pick_cool_then_place_in_recep,trial_T20190908_184232_754519
+Put the cold pot in the cabinet,pick_cool_then_place_in_recep,trial_T20190908_184232_754519
+slice a loaf of bread put the slice on top of the table,pick_cool_then_place_in_recep,trial_T20190908_075813_148407
+Slice bread and chill it in the fridge.,pick_cool_then_place_in_recep,trial_T20190908_075813_148407
+"Slice the bread, take a slice, put the slice in the fridge, put the slice on the table",pick_cool_then_place_in_recep,trial_T20190908_075813_148407
+"pick up knife, cut bread, put into fridge, take out, place on table",pick_cool_then_place_in_recep,trial_T20190909_082501_592535
+Refrigerate a slice of bread from the loaf on the brown table.,pick_cool_then_place_in_recep,trial_T20190909_082501_592535
+Set a cold slice of bread on the wooden table.,pick_cool_then_place_in_recep,trial_T20190909_082501_592535
+Chill a cup in a refrigerator.,pick_cool_then_place_in_recep,trial_T20190906_222229_326451
+Make a bowl cold by putting it in the refrigerator,pick_cool_then_place_in_recep,trial_T20190906_222229_326451
+Put the chilled cup on the wooden shelf,pick_cool_then_place_in_recep,trial_T20190906_222229_326451
+slice a loaf of bread put it inside the refrigerator onto to the trash can,pick_cool_then_place_in_recep,trial_T20190907_211927_283121
+"Slice a piece of bread, chill it and throw it away.",pick_cool_then_place_in_recep,trial_T20190907_211927_283121
+"Slice the bread, grab a slice of bread, put it in the fridge, after in the trash can",pick_cool_then_place_in_recep,trial_T20190907_211927_283121
+Cut a slice of lettuce then throw away the lettuce in the garbage can,pick_cool_then_place_in_recep,trial_T20190911_012842_999715
+Drop a cold slice of lettuce in front of the window.,pick_cool_then_place_in_recep,trial_T20190911_012842_999715
+Throw away the cooled piece of lettuce.,pick_cool_then_place_in_recep,trial_T20190911_012842_999715
+chill a pan then put it on the table,pick_cool_then_place_in_recep,trial_T20190909_094708_361033
+place a cooled off pan on the dining room table,pick_cool_then_place_in_recep,trial_T20190909_094708_361033
+Put a chilled metal pan on a wooden table.,pick_cool_then_place_in_recep,trial_T20190909_094708_361033
+cool a break loaf using the refrigerator.,pick_cool_then_place_in_recep,trial_T20190906_203202_877300
+Cool down the bread from the counter.,pick_cool_then_place_in_recep,trial_T20190906_203202_877300
+Place chilled bread next to the sink.,pick_cool_then_place_in_recep,trial_T20190906_203202_877300
+Put a chilled piece of sliced lettuce in a green bin.,pick_cool_then_place_in_recep,trial_T20190909_125307_108909
+Throw out a chilled slice of lettuce.,pick_cool_then_place_in_recep,trial_T20190909_125307_108909
+trash a cool lettuce slice,pick_cool_then_place_in_recep,trial_T20190909_125307_108909
+"Cut a head of lettuce, chill a slice of lettuce in the refrigerator, throw the lettuce in the trash can.",pick_cool_then_place_in_recep,trial_T20190907_163745_348219
+place a cold lettuce slice in the bin,pick_cool_then_place_in_recep,trial_T20190907_163745_348219
+slice a lettuce put it in the refrigerator into the trash can,pick_cool_then_place_in_recep,trial_T20190907_163745_348219
+drop a cooled lettuce slice on the table,pick_cool_then_place_in_recep,trial_T20190908_034137_579368
+Prepare vegetables for use,pick_cool_then_place_in_recep,trial_T20190908_034137_579368
+Put a cooled slice of lettuce on the counter.,pick_cool_then_place_in_recep,trial_T20190908_034137_579368
+"Cut a piece of lettuce, chill it, place it next to a loaf of bread",pick_cool_then_place_in_recep,trial_T20190907_004744_134324
+Place a cold slice of cabbage on the counter in front of the toaster.,pick_cool_then_place_in_recep,trial_T20190907_004744_134324
+"Slice a piece of lettuce, chill it in the fridge, set it next to the toaster",pick_cool_then_place_in_recep,trial_T20190907_004744_134324
+Chill a pan and put it away.,pick_cool_then_place_in_recep,trial_T20190908_131329_081708
+Chill a pot and place in a sink drawer,pick_cool_then_place_in_recep,trial_T20190908_131329_081708
+Place a chilled pan in the cabinet under the sink.,pick_cool_then_place_in_recep,trial_T20190908_131329_081708
+place a cooled pot on the middle rack of the wooden shelves,pick_cool_then_place_in_recep,trial_T20190906_235021_524522
+Put a chilled pot on a shelf.,pick_cool_then_place_in_recep,trial_T20190906_235021_524522
+Put a chilled pot on the brown shelf.,pick_cool_then_place_in_recep,trial_T20190906_235021_524522
+Put a cold slice of bread in a garbage can.,pick_cool_then_place_in_recep,trial_T20190909_030658_091372
+"Put a slice of bread from the loaf on the island in the fridge, put it in the trash.",pick_cool_then_place_in_recep,trial_T20190909_030658_091372
+"slice a piece of bread, cool it down, dispose of it in the garbage",pick_cool_then_place_in_recep,trial_T20190909_030658_091372
+Put a cooled slice of bread in the recycling bin.,pick_cool_then_place_in_recep,trial_T20190909_064438_485909
+put a slice of bread into the re cycle bin,pick_cool_then_place_in_recep,trial_T20190909_064438_485909
+Put cold bread in recycling bin.,pick_cool_then_place_in_recep,trial_T20190909_064438_485909
+Place a chilled bottle of wine in the cabinet under the sink.,pick_cool_then_place_in_recep,trial_T20190907_064240_113879
+Put a chilled bottle of wine under the sink.,pick_cool_then_place_in_recep,trial_T20190907_064240_113879
+Put a cold wine bottle in the cabinet.,pick_cool_then_place_in_recep,trial_T20190907_064240_113879
+"Pick the bottle, cool it and serve on the white table.",pick_cool_then_place_in_recep,trial_T20190908_024426_412044
+Place a cooled wine bottle next to the yellow knife on the white table.,pick_cool_then_place_in_recep,trial_T20190908_024426_412044
+Set a chilled bottle of wine on the table.,pick_cool_then_place_in_recep,trial_T20190908_024426_412044
+Put a cold bread in the trash can,pick_cool_then_place_in_recep,trial_T20190907_212223_428030
+Put a cold slice of bread in the garbage can.,pick_cool_then_place_in_recep,trial_T20190907_212223_428030
+Throw away a chilled slice of bread in the trash can,pick_cool_then_place_in_recep,trial_T20190907_212223_428030
+Slice a bread and cool a slice,pick_cool_then_place_in_recep,trial_T20190909_000536_618843
+Slice bread to be chilled in the fridge to be placed on the table.,pick_cool_then_place_in_recep,trial_T20190909_000536_618843
+To cool a slice of bread in the fridge and place it on the white table.,pick_cool_then_place_in_recep,trial_T20190909_000536_618843
+Chill a glass and put it away on the shelf.,pick_cool_then_place_in_recep,trial_T20190907_181551_510121
+Chill the glass in the fridge and return it to the shelf.,pick_cool_then_place_in_recep,trial_T20190907_181551_510121
+Cool the glass from the shelf so you can return it to a lower shelf,pick_cool_then_place_in_recep,trial_T20190907_181551_510121
+Move a kettle to a wooden rack.,pick_cool_then_place_in_recep,trial_T20190907_025034_867100
+place a cold pot on the shelf,pick_cool_then_place_in_recep,trial_T20190907_025034_867100
+Put a cold black pot to the wooden shelf at the second rack from the bottom,pick_cool_then_place_in_recep,trial_T20190907_025034_867100
+Chill the large pan in the fridge.,pick_cool_then_place_in_recep,trial_T20190906_234716_068806
+cool the pan on top of the stove,pick_cool_then_place_in_recep,trial_T20190906_234716_068806
+Take a pot from the stove to the fridge.,pick_cool_then_place_in_recep,trial_T20190906_234716_068806
+Place a chilled cup on the table.,pick_cool_then_place_in_recep,trial_T20190906_192823_237997
+Put a chilled vase on the three tiered black table.,pick_cool_then_place_in_recep,trial_T20190906_192823_237997
+Put a cold cup on a stand.,pick_cool_then_place_in_recep,trial_T20190906_192823_237997
+Place the refrigerated slice of bread on the white table.,pick_cool_then_place_in_recep,trial_T20190908_080050_227088
+Preparing bread and taking it to the table,pick_cool_then_place_in_recep,trial_T20190908_080050_227088
+"Slice the bread, take a slice to the fridge, put it in the table",pick_cool_then_place_in_recep,trial_T20190908_080050_227088
+Chill a potato and throw it away.,pick_cool_then_place_in_recep,trial_T20190909_044230_001791
+"Move potato from sink, put in refrigerator.  Remove from refrigerator, put in garbage.",pick_cool_then_place_in_recep,trial_T20190909_044230_001791
+Place a chilled potato in a garbage bin.,pick_cool_then_place_in_recep,trial_T20190909_044230_001791
+Move the bottle from and back to the trash can.,pick_cool_then_place_in_recep,trial_T20190907_014908_758565
+"Pick up a bottle, place it into the fridge, take it back to the trash",pick_cool_then_place_in_recep,trial_T20190907_014908_758565
+Place a chilled bottle of wine into the garbage bin.,pick_cool_then_place_in_recep,trial_T20190907_014908_758565
+Chill a tomato and heat it.,pick_cool_then_place_in_recep,trial_T20190909_012524_159092
+Putting a cooled tomato in the microwave,pick_cool_then_place_in_recep,trial_T20190909_012524_159092
+Chill and microwave a tomato.,pick_cool_then_place_in_recep,trial_T20190912_065518_499928
+Cool a tomato and put it into microwave,pick_cool_then_place_in_recep,trial_T20190912_065518_499928
+Chill a slice of bread in the fridge to put in the microwave.,pick_cool_then_place_in_recep,trial_T20190909_103023_221420
+place a cold slice of bread in the microwave oven,pick_cool_then_place_in_recep,trial_T20190909_103023_221420
+"Grab the tomato put it in the refrigerator, take it out. Take the tomato to the microwave put it in.",pick_cool_then_place_in_recep,trial_T20190907_024302_966752
+place a cooled tomato inside the microwave,pick_cool_then_place_in_recep,trial_T20190907_024302_966752
+To chill a potato and place it in the microwave.,pick_cool_then_place_in_recep,trial_T20190908_154506_193275
+Heat a cup and place it in the sink.,pick_heat_then_place_in_recep,trial_T20190908_132049_695332
+"Pick up mug, heat in microwave, put into sink.",pick_heat_then_place_in_recep,trial_T20190908_132049_695332
+"Take a mug, heat it, and put it back",pick_heat_then_place_in_recep,trial_T20190908_132049_695332
+Put a microwaved slice of bread in the oven.,pick_heat_then_place_in_recep,trial_T20190906_210118_740854
+Throw a warm bread slice in the waste basket.,pick_heat_then_place_in_recep,trial_T20190906_210118_740854
+Throw away a microwaved slice of bread.,pick_heat_then_place_in_recep,trial_T20190906_210118_740854
+Discard incorrectly cooked food.,pick_heat_then_place_in_recep,trial_T20190911_205457_862250
+Put a cooked apple in a bin.,pick_heat_then_place_in_recep,trial_T20190911_205457_862250
+Throwing away a cooked apple,pick_heat_then_place_in_recep,trial_T20190911_205457_862250
+"Acquire a sliced potato from the trash bin, microwave, and cool.",pick_heat_then_place_in_recep,trial_T20190907_214338_086596
+Put a arm potato slice in the freezer.,pick_heat_then_place_in_recep,trial_T20190907_214338_086596
+To cut a potato as well as place a slice in the freezer.,pick_heat_then_place_in_recep,trial_T20190907_214338_086596
+Place a warm tomato slice on the island.,pick_heat_then_place_in_recep,trial_T20190909_004007_149840
+"Put a cooked slice of tomato on the table, standing up.",pick_heat_then_place_in_recep,trial_T20190909_004007_149840
+Putting a hot sliced tomato on the kitchen island,pick_heat_then_place_in_recep,trial_T20190909_004007_149840
+"cook the potato with microwave, put the potato in the refrigerator",pick_heat_then_place_in_recep,trial_T20190908_014451_271080
+place a cooked potato inside the fridge,pick_heat_then_place_in_recep,trial_T20190908_014451_271080
+Put a microwaved potato inside a refrigerator.,pick_heat_then_place_in_recep,trial_T20190908_014451_271080
+Heat a glass and place it in the cabinet.,pick_heat_then_place_in_recep,trial_T20190907_173251_960848
+"heat the wine glasses with microwave, put it in the cabinet above",pick_heat_then_place_in_recep,trial_T20190907_173251_960848
+"Microwave a glass, put it in the cupboard",pick_heat_then_place_in_recep,trial_T20190907_173251_960848
+Get a plate to warm up in the microwave to place it on the table.,pick_heat_then_place_in_recep,trial_T20190907_223811_005665
+Place a warmed plate on the circular table in the corner.,pick_heat_then_place_in_recep,trial_T20190907_223811_005665
+Put a heated plate on the table.,pick_heat_then_place_in_recep,trial_T20190907_223811_005665
+"Heat the bread, put it back in the fridge.",pick_heat_then_place_in_recep,trial_T20190906_215325_042307
+Place a heated loaf of bread in a fridge.,pick_heat_then_place_in_recep,trial_T20190906_215325_042307
+Warm the bread up in the microwave.,pick_heat_then_place_in_recep,trial_T20190906_215325_042307
+Heat apple and knife in microwave,pick_heat_then_place_in_recep,trial_T20190908_152705_675071
+"Microwave a knife and an apple, put the apple down next to the bread",pick_heat_then_place_in_recep,trial_T20190908_152705_675071
+Microwave a slice of apple and place with bread.,pick_heat_then_place_in_recep,trial_T20190908_152705_675071
+Move a heated slice of bread to a small black table in the corner.,pick_heat_then_place_in_recep,trial_T20190907_211241_340986
+place microwaved bread slice next to loaf of bread on black table,pick_heat_then_place_in_recep,trial_T20190907_211241_340986
+Slice and microwave a slice of bread.,pick_heat_then_place_in_recep,trial_T20190907_211241_340986
+Heat a mug and place it back,pick_heat_then_place_in_recep,trial_T20190908_134328_888805
+Heat up the coffee cup.,pick_heat_then_place_in_recep,trial_T20190908_134328_888805
+Warm up coffee mug in microwave to place on coffee maker.,pick_heat_then_place_in_recep,trial_T20190908_134328_888805
+Cook a piece of an apple and cool it.,pick_heat_then_place_in_recep,trial_T20190909_073807_553746
+put a piece of sliced hot Apple  into   the refrigerator,pick_heat_then_place_in_recep,trial_T20190909_073807_553746
+"Slice an apple using a table knife, heat it and place it into the fridge.",pick_heat_then_place_in_recep,trial_T20190909_073807_553746
+"Heat the bread in microwave, cool it down in the fridge",pick_heat_then_place_in_recep,trial_T20190906_215435_171947
+put microwaved bread inside the fridge,pick_heat_then_place_in_recep,trial_T20190906_215435_171947
+Put warmed bread in the fridge.,pick_heat_then_place_in_recep,trial_T20190906_215435_171947
+Heat up a cup of coffee.,pick_heat_then_place_in_recep,trial_T20190906_235727_560816
+"Pick up the mug from the coffee machine, heat it in the microwave before returning it to the coffee machine.",pick_heat_then_place_in_recep,trial_T20190906_235727_560816
+put a microwaved cup underneath the coffee maker spout,pick_heat_then_place_in_recep,trial_T20190906_235727_560816
+Place a warmed glass in the sink.,pick_heat_then_place_in_recep,trial_T20190908_034343_705247
+Put a heated glass in the sink.,pick_heat_then_place_in_recep,trial_T20190908_034343_705247
+To take the glass from the microwave to put it in the sink.,pick_heat_then_place_in_recep,trial_T20190908_034343_705247
+Place a warm mug on the top shelf.,pick_heat_then_place_in_recep,trial_T20190907_075404_556171
+Place a warmed mug on a shelf.,pick_heat_then_place_in_recep,trial_T20190907_075404_556171
+Put a warmed mug on a shelf.,pick_heat_then_place_in_recep,trial_T20190907_075404_556171
+"cook the egg from the table, put the cooked egg by the spice jars",pick_heat_then_place_in_recep,trial_T20190906_204538_172764
+Place a cooked egg on a counter.,pick_heat_then_place_in_recep,trial_T20190906_204538_172764
+Put a cooked egg on the microwave stand.,pick_heat_then_place_in_recep,trial_T20190906_204538_172764
+cook an egg then put it back inside the fridge,pick_heat_then_place_in_recep,trial_T20190909_091314_636733
+Heat an egg up and put it back in the fridge,pick_heat_then_place_in_recep,trial_T20190909_091314_636733
+To put a heated egg in the fridge,pick_heat_then_place_in_recep,trial_T20190909_091314_636733
+Heat up a mug and place it under the coffee maker.,pick_heat_then_place_in_recep,trial_T20190907_171933_349922
+Move a heated mug to the base of the coffee maker.,pick_heat_then_place_in_recep,trial_T20190907_171933_349922
+put water on the cup and place it on the coffee machine,pick_heat_then_place_in_recep,trial_T20190907_171933_349922
+"Get a mug from the cupboard, heat it in the microwave, put it back in the cupboard",pick_heat_then_place_in_recep,trial_T20190908_072939_855818
+Heat a mug and replace it.,pick_heat_then_place_in_recep,trial_T20190908_072939_855818
+Put a warm coffee cup in the kitchen cabinet.,pick_heat_then_place_in_recep,trial_T20190908_072939_855818
+Cook a piece of potato and return it to the counter.,pick_heat_then_place_in_recep,trial_T20190908_094030_658399
+Cut and heat a slice of potato,pick_heat_then_place_in_recep,trial_T20190908_094030_658399
+Put a heated slice of potato next to the salt shaker on the black table.,pick_heat_then_place_in_recep,trial_T20190908_094030_658399
+"heat the plate and the statue in the microwave, put them on the dining table",pick_heat_then_place_in_recep,trial_T20190907_223726_407992
+Put a heated plate with a statue on it on the round table.,pick_heat_then_place_in_recep,trial_T20190907_223726_407992
+"warm plate place on table, warm dog state place on table",pick_heat_then_place_in_recep,trial_T20190907_223726_407992
+Heat a plate up and put it on the counter,pick_heat_then_place_in_recep,trial_T20190909_115728_885311
+Microwave the white plate to set it down by the sink.,pick_heat_then_place_in_recep,trial_T20190909_115728_885311
+Put a warm platter on the counter to the left of the sink.,pick_heat_then_place_in_recep,trial_T20190909_115728_885311
+Heat a slice of tomato and place it in the trash can.,pick_heat_then_place_in_recep,trial_T20190907_225734_462221
+Microwave the slice of tomato and throw it away.,pick_heat_then_place_in_recep,trial_T20190907_225734_462221
+Throw a warm tomato slice into the trash.,pick_heat_then_place_in_recep,trial_T20190907_225734_462221
+Put a heated mug down on a table.,pick_heat_then_place_in_recep,trial_T20190909_090729_088825
+"Put a heated mug on the small black table, left of the tomato.",pick_heat_then_place_in_recep,trial_T20190909_090729_088825
+Put a microwaved cup on a black table.,pick_heat_then_place_in_recep,trial_T20190909_090729_088825
+place a hot bread slice on the shelf,pick_heat_then_place_in_recep,trial_T20190907_211416_718790
+Place the microwaved slice of bread on the black shelf in the corner.,pick_heat_then_place_in_recep,trial_T20190907_211416_718790
+Put a slice of bread on the black table.,pick_heat_then_place_in_recep,trial_T20190907_211416_718790
+place a microwaved potato down on top of the kitchen counter,pick_heat_then_place_in_recep,trial_T20190909_025547_305753
+Put a cooked potato on the counter.,pick_heat_then_place_in_recep,trial_T20190909_025547_305753
+Put a hot potato on a small side table.,pick_heat_then_place_in_recep,trial_T20190909_025547_305753
+Microwave a knife with a piece of bread then put the bread on the table.,pick_heat_then_place_in_recep,trial_T20190906_200122_168916
+Move cooked food to the kitchen table.,pick_heat_then_place_in_recep,trial_T20190906_200122_168916
+Put a piece of microwaved bread on the round table.,pick_heat_then_place_in_recep,trial_T20190906_200122_168916
+put a warm piece of bread in front of the sink,pick_heat_then_place_in_recep,trial_T20190909_111032_667561
+Put a warm slice of bread on the counter in front of the sink.,pick_heat_then_place_in_recep,trial_T20190909_111032_667561
+Putting hot sliced bread in front of the sink,pick_heat_then_place_in_recep,trial_T20190909_111032_667561
+Put a heated cup away in a cabinet over the sink.,pick_heat_then_place_in_recep,trial_T20190909_053018_834213
+put heated glass away in kitchen cabinet,pick_heat_then_place_in_recep,trial_T20190909_053018_834213
+To place a heated cup inside a cabinet,pick_heat_then_place_in_recep,trial_T20190909_053018_834213
+Heat up some water in order to make coffee in a coffee machine.,pick_heat_then_place_in_recep,trial_T20190907_034122_883943
+Put a heated cup under the coffee maker.,pick_heat_then_place_in_recep,trial_T20190907_034122_883943
+Warm up a mug in the microwave to place it in the coffee machine,pick_heat_then_place_in_recep,trial_T20190907_034122_883943
+"Retrieve knife, slice potato, cook slice in microwave, put cooked slice in fridge.",pick_heat_then_place_in_recep,trial_T20190912_112528_616080
+Slice a potato to be heated with the microwave and chilled in the fridge.,pick_heat_then_place_in_recep,trial_T20190912_112528_616080
+To heat a slice of potato plus store it in the fridge.,pick_heat_then_place_in_recep,trial_T20190912_112528_616080
+Place a cooked slice of potato in the fridge,pick_heat_then_place_in_recep,trial_T20190911_004406_467506
+Put the warm sliced potato in the fridge,pick_heat_then_place_in_recep,trial_T20190911_004406_467506
+"Slice a potato, cook slice and cool it in fridge.",pick_heat_then_place_in_recep,trial_T20190911_004406_467506
+Place a heated apple slice in a fridge.,pick_heat_then_place_in_recep,trial_T20190914_085809_887681
+Put a piece of heated apple in the fridge.,pick_heat_then_place_in_recep,trial_T20190914_085809_887681
+put quartered and heated apple in fridge,pick_heat_then_place_in_recep,trial_T20190914_085809_887681
+Heat up a tomato to throw away.,pick_heat_then_place_in_recep,trial_T20190906_224146_370373
+place microwaved tomato slice in green can,pick_heat_then_place_in_recep,trial_T20190906_224146_370373
+Warm up a tomato slice to throw it away.,pick_heat_then_place_in_recep,trial_T20190906_224146_370373
+Put a heated potato slice in the left basin of the kitchen sink.,pick_heat_then_place_in_recep,trial_T20190907_184205_807250
+"Slice a potato, heat a slice, put it in the sink",pick_heat_then_place_in_recep,trial_T20190907_184205_807250
+Slice and cook a potato slice.,pick_heat_then_place_in_recep,trial_T20190907_184205_807250
+Put a heated apple slice on a table,pick_heat_then_place_in_recep,trial_T20190918_205809_436531
+Put warm apple on the table.,pick_heat_then_place_in_recep,trial_T20190918_205809_436531
+To heat a piece of apple and place it on the edge of the white table.,pick_heat_then_place_in_recep,trial_T20190918_205809_436531
+Put a cooked slice of bread in the fridge.,pick_heat_then_place_in_recep,trial_T20190909_074900_924402
+Put a knife and a warm slice of bread in the refrigerator.,pick_heat_then_place_in_recep,trial_T20190909_074900_924402
+To heat the potato and place it in the fridge.,pick_heat_then_place_in_recep,trial_T20190909_074900_924402
+Cooking and cooling an egg.,pick_heat_then_place_in_recep,trial_T20190907_184422_458884
+Heat and then chill an egg.,pick_heat_then_place_in_recep,trial_T20190907_184422_458884
+Put a microwaved egg in the microwave.,pick_heat_then_place_in_recep,trial_T20190907_184422_458884
+get a potato from the refrigerator heat it up in the microwave and put it back in the refrigerator,pick_heat_then_place_in_recep,trial_T20190907_125630_644421
+"heat the potato from the refrigerator in the microwave, put it back in the refrigerator",pick_heat_then_place_in_recep,trial_T20190907_125630_644421
+Place a cooked potato into a freezer,pick_heat_then_place_in_recep,trial_T20190907_125630_644421
+Put a microwaved slice of tomato in the trash can.,pick_heat_then_place_in_recep,trial_T20190909_004915_638100
+To put a heated slice of tomato in a bin,pick_heat_then_place_in_recep,trial_T20190909_004915_638100
+To put a heated slice of tomato in the trash can.,pick_heat_then_place_in_recep,trial_T20190909_004915_638100
+Place a mug in the coffee maker.,pick_heat_then_place_in_recep,trial_T20190907_222837_842651
+Put the warmed coffee mug under the coffee maker spout.,pick_heat_then_place_in_recep,trial_T20190907_222837_842651
+To move a cup from the table to the coffee maker.,pick_heat_then_place_in_recep,trial_T20190907_222837_842651
+Cook the potato and place it in sink,pick_heat_then_place_in_recep,trial_T20190906_185558_990788
+Place a microwaved potato in the sink.,pick_heat_then_place_in_recep,trial_T20190906_185558_990788
+Place the heated potato in the sink.,pick_heat_then_place_in_recep,trial_T20190906_185558_990788
+Throw away a microwaved slice of potato.,pick_heat_then_place_in_recep,trial_T20190912_220225_454348
+Throw out a heated slice of potato.,pick_heat_then_place_in_recep,trial_T20190912_220225_454348
+Throwing a potato slice in the trash can,pick_heat_then_place_in_recep,trial_T20190912_220225_454348
+heat up an egg in the microwave putting it on top of  the black table,pick_heat_then_place_in_recep,trial_T20190907_045104_949753
+Place a warmed egg on the small black table.,pick_heat_then_place_in_recep,trial_T20190907_045104_949753
+Put a heated egg on the black end table.,pick_heat_then_place_in_recep,trial_T20190907_045104_949753
+Heat an egg and place it in the trash bin,pick_heat_then_place_in_recep,trial_T20190909_100933_506578
+Heat up an egg in the microwave and put in the trash.,pick_heat_then_place_in_recep,trial_T20190909_100933_506578
+Place a cooked egg in a garbage bin.,pick_heat_then_place_in_recep,trial_T20190909_100933_506578
+Heat up an apple to put into the trash can.,pick_heat_then_place_in_recep,trial_T20190908_204114_322747
+Place a cooked apple inside the waste basket.,pick_heat_then_place_in_recep,trial_T20190908_204114_322747
+Place a heated apple in a container.,pick_heat_then_place_in_recep,trial_T20190908_204114_322747
+Place a cook apple on the microwave stand.,pick_heat_then_place_in_recep,trial_T20190907_164114_064314
+Put a warm apple on the counter.,pick_heat_then_place_in_recep,trial_T20190907_164114_064314
+Put a warmed apple in front of the microwave.,pick_heat_then_place_in_recep,trial_T20190907_164114_064314
+Place a heated slice of potato into a trash can.,pick_heat_then_place_in_recep,trial_T20190907_221141_001898
+Put a knife and cooked potato in a garbage can.,pick_heat_then_place_in_recep,trial_T20190907_221141_001898
+Throw away the end of the potato.,pick_heat_then_place_in_recep,trial_T20190907_221141_001898
+Heat a potato slice and place it on the back of the counter to the left of the lettuce.,pick_heat_then_place_in_recep,trial_T20190910_080418_065158
+Place a cooked potato slice on the counter shelf,pick_heat_then_place_in_recep,trial_T20190910_080418_065158
+Put the warm potato on the counter,pick_heat_then_place_in_recep,trial_T20190910_080418_065158
+Place a cooked tomato slice into the bin.,pick_heat_then_place_in_recep,trial_T20190909_004537_873323
+Put a hot slice of tomato and knife in the trash can.,pick_heat_then_place_in_recep,trial_T20190909_004537_873323
+to cook a sliced tomato to throw it in the trash.,pick_heat_then_place_in_recep,trial_T20190909_004537_873323
+Place a heated bowl on a table.,pick_heat_then_place_in_recep,trial_T20190909_090657_918872
+Put a heated mug on a black shelving unit.,pick_heat_then_place_in_recep,trial_T20190909_090657_918872
+Put a warm mug on the black table.,pick_heat_then_place_in_recep,trial_T20190909_090657_918872
+Moving the plate to a cabinet,pick_heat_then_place_in_recep,trial_T20190908_070802_314312
+Place a microwaved plate into the upper cabinet.,pick_heat_then_place_in_recep,trial_T20190908_070802_314312
+Put a heated plate in the cabinet right of the microwave.,pick_heat_then_place_in_recep,trial_T20190908_070802_314312
+Cut and cook a tomato and put it into the trash,pick_heat_then_place_in_recep,trial_T20190913_035937_718444
+Put a heated slice of tomato into the green recycling bin.,pick_heat_then_place_in_recep,trial_T20190913_035937_718444
+Put a slice of heated tomato in the trash can.,pick_heat_then_place_in_recep,trial_T20190913_035937_718444
+cook the egg from the sink and then throw it in the trash can,pick_heat_then_place_in_recep,trial_T20190910_151939_914332
+Place a cooked egg inside the waste basket.,pick_heat_then_place_in_recep,trial_T20190910_151939_914332
+Put a cooked egg in a garbage can.,pick_heat_then_place_in_recep,trial_T20190910_151939_914332
+Put a knife and cooked slice of bread into the trash can.,pick_heat_then_place_in_recep,trial_T20190908_105926_372842
+Put a microwaved slice of bread in the garbage.,pick_heat_then_place_in_recep,trial_T20190908_105926_372842
+Put cooked bread in the garbage can.,pick_heat_then_place_in_recep,trial_T20190908_105926_372842
+Put the heated piece of bread in the trash bin,pick_heat_then_place_in_recep,trial_T20190908_050526_403658
+Putting a slice of bread in the trash,pick_heat_then_place_in_recep,trial_T20190908_050526_403658
+"Slice bread, cook a slice in the microwave, put it in the trash can",pick_heat_then_place_in_recep,trial_T20190908_050526_403658
+put a heated slice of a tomato on the counter,pick_heat_then_place_in_recep,trial_T20190918_143259_481377
+Put the warm  slice tomato beside the knife on the counter,pick_heat_then_place_in_recep,trial_T20190918_143259_481377
+To heat a tomato slice and place it on the left end of the counter.,pick_heat_then_place_in_recep,trial_T20190918_143259_481377
+"Cut a slice of bread, microwave it, put it in the trash can",pick_heat_then_place_in_recep,trial_T20190906_205800_856686
+Making toast to be thrown away.,pick_heat_then_place_in_recep,trial_T20190906_205800_856686
+"Pick up knife, slice & cook bread, throw bread away in trash bin.",pick_heat_then_place_in_recep,trial_T20190906_205800_856686
+Cook the potato and put it on the table,pick_heat_then_place_in_recep,trial_T20190909_101343_448575
+Put a cooked potato on a table.,pick_heat_then_place_in_recep,trial_T20190909_101343_448575
+TO heat a potato and place it on the kitchen table.,pick_heat_then_place_in_recep,trial_T20190909_101343_448575
+Move a heated slice of apple to the white table with shelving below.,pick_heat_then_place_in_recep,trial_T20190918_205656_000147
+"Pick up knife, slice potato, put knife in bowl, heat slice of potato in microwave, put potato on table.",pick_heat_then_place_in_recep,trial_T20190918_205656_000147
+Place a heated apple slice on the large table,pick_heat_then_place_in_recep,trial_T20190918_205656_000147
+Microwave a plate and set it down on a kitchen table,pick_heat_then_place_in_recep,trial_T20190908_001313_828023
+"Warm a plate in the microwave, put the plate on the table.",pick_heat_then_place_in_recep,trial_T20190908_001313_828023
+Warm up the tray and place on the table.,pick_heat_then_place_in_recep,trial_T20190908_001313_828023
+place a microwaved apple slice inside of the refrigerator,pick_heat_then_place_in_recep,trial_T20190909_060337_384038
+place microwaved apple slice in refrigerator,pick_heat_then_place_in_recep,trial_T20190909_060337_384038
+Put cooked piece of apple inside the fridge.,pick_heat_then_place_in_recep,trial_T20190909_060337_384038
+place a cup you got out of the fridge on top of the brown shelves,pick_heat_then_place_in_recep,trial_T20190907_075332_719026
+Put a heated cup on a shelf.,pick_heat_then_place_in_recep,trial_T20190907_075332_719026
+Put a heated mug on the shelf.,pick_heat_then_place_in_recep,trial_T20190907_075332_719026
+"Heat the tomato from the table in the microwave, put it back on the table",pick_heat_then_place_in_recep,trial_T20190907_073102_685134
+Place a heated tomato on the white table.,pick_heat_then_place_in_recep,trial_T20190907_073102_685134
+Put a heated tomato on the table in front of the coffee machine.,pick_heat_then_place_in_recep,trial_T20190907_073102_685134
+Cook the Ice cream cup and put it in the cabinet.,pick_heat_then_place_in_recep,trial_T20190908_012834_411458
+"get a chalice, warm it in the microwave then put it back where it came from",pick_heat_then_place_in_recep,trial_T20190908_012834_411458
+Place a warmed wine glass in the cabinet.,pick_heat_then_place_in_recep,trial_T20190908_012834_411458
+Put a heated glass on the kitchen island.,pick_heat_then_place_in_recep,trial_T20190908_082118_667858
+Put a heated glass on the table.,pick_heat_then_place_in_recep,trial_T20190908_082118_667858
+Put the heated glass on the table,pick_heat_then_place_in_recep,trial_T20190908_082118_667858
+Place a cooked slice of tomato in the refrigerator.,pick_heat_then_place_in_recep,trial_T20190907_162219_692380
+"Slice the tomato, cook a slice put it in the fridge",pick_heat_then_place_in_recep,trial_T20190907_162219_692380
+To cut a tomato and put a slice in the freezer.,pick_heat_then_place_in_recep,trial_T20190907_162219_692380
+Put a cooked slice of bread on a table.,pick_heat_then_place_in_recep,trial_T20190908_180452_990627
+Put a microwaved slice of bread on the table near the fork,pick_heat_then_place_in_recep,trial_T20190908_180452_990627
+Put a warm slice of bread on the table.,pick_heat_then_place_in_recep,trial_T20190908_180452_990627
+Place the heated cup on the top shelf.,pick_heat_then_place_in_recep,trial_T20190906_203817_948928
+Put a heated mug on the wooden shelf.,pick_heat_then_place_in_recep,trial_T20190906_203817_948928
+Put the white mug on the wooden shelf,pick_heat_then_place_in_recep,trial_T20190906_203817_948928
+"pick up knife, cut bread, cook bread in microwave, place bread into the trash can",pick_heat_then_place_in_recep,trial_T20190909_054057_376864
+Put a hot slice of bread in the trash.,pick_heat_then_place_in_recep,trial_T20190909_054057_376864
+"Slice a bread, cook a slice and put it in the bin",pick_heat_then_place_in_recep,trial_T20190909_054057_376864
+Place a warm tomato slice into a refrigerator.,pick_heat_then_place_in_recep,trial_T20190908_061256_003021
+Refrigerate a slightly warm tomato slice,pick_heat_then_place_in_recep,trial_T20190908_061256_003021
+"Slice tomato in sink, heat in microwave, move tomato slice to refrigerator.",pick_heat_then_place_in_recep,trial_T20190908_061256_003021
+Place a heated apple piece next to a knife by a microwave,pick_heat_then_place_in_recep,trial_T20190908_110155_440676
+Put some warm apple on the table.,pick_heat_then_place_in_recep,trial_T20190908_110155_440676
+Put the knife and microwaved sliced of apple to the left of the microwave.,pick_heat_then_place_in_recep,trial_T20190908_110155_440676
+"cook an egg in the microwave, put it on the shelf",pick_heat_then_place_in_recep,trial_T20190907_065242_490083
+place a cooked egg on the elevated kitchen counter top,pick_heat_then_place_in_recep,trial_T20190907_065242_490083
+Take a cooked egg to a shelf.,pick_heat_then_place_in_recep,trial_T20190907_065242_490083
+Place a heated egg in the garbage.,pick_heat_then_place_in_recep,trial_T20190909_101236_908258
+place microwaved egg in white bin,pick_heat_then_place_in_recep,trial_T20190909_101236_908258
+trash a cooked egg,pick_heat_then_place_in_recep,trial_T20190909_101236_908258
+Put a cooked potato slice on the counter by the toaster.,pick_heat_then_place_in_recep,trial_T20190908_015424_255114
+put of cooked slice of potato on to the counter with the bread,pick_heat_then_place_in_recep,trial_T20190908_015424_255114
+To heat a potato slice and put it on the counter to the right of the stove.,pick_heat_then_place_in_recep,trial_T20190908_015424_255114
+Cut an apple and cook a piece,pick_heat_then_place_in_recep,trial_T20190908_204156_929199
+Put a heated piece of apple on the table.,pick_heat_then_place_in_recep,trial_T20190908_204156_929199
+Put a microwaved slice of apple on the table.,pick_heat_then_place_in_recep,trial_T20190908_204156_929199
+Heat up an apple and put it in the fridge.,pick_heat_then_place_in_recep,trial_T20190908_153803_890180
+Heat up an apple in the microwave to put in the freezer.,pick_heat_then_place_in_recep,trial_T20190908_153803_890180
+"Remove an apple from a trash can, heat it up and place it in the refrigerator.",pick_heat_then_place_in_recep,trial_T20190908_153803_890180
+heat mug in the oven,pick_heat_then_place_in_recep,trial_T20190907_012116_449794
+"Heat the coffee mug up, place it in the coffee maker",pick_heat_then_place_in_recep,trial_T20190907_012116_449794
+Place a microwaved mug in a coffee maker.,pick_heat_then_place_in_recep,trial_T20190907_012116_449794
+Place a warm apple in the sink.,pick_heat_then_place_in_recep,trial_T20190909_014301_214304
+Put heated apple in the sink.,pick_heat_then_place_in_recep,trial_T20190909_014301_214304
+Put the cooked apple in the sink,pick_heat_then_place_in_recep,trial_T20190909_014301_214304
+cook a cup in the microwave to be put on top of the shelves in the corner of the room,pick_heat_then_place_in_recep,trial_T20190907_022430_495851
+Put a heated coffee cup on the top shelf.,pick_heat_then_place_in_recep,trial_T20190907_022430_495851
+Put a heated mug on the wooded rack.,pick_heat_then_place_in_recep,trial_T20190907_022430_495851
+Put a heated mug in the sink.,pick_heat_then_place_in_recep,trial_T20190908_131941_358219
+Put a warm mug in the sink.,pick_heat_then_place_in_recep,trial_T20190908_131941_358219
+Warm the mug for cleaning in the sink.,pick_heat_then_place_in_recep,trial_T20190908_131941_358219
+Place a cooked tomato slice into the sink.,pick_heat_then_place_in_recep,trial_T20190906_200951_591592
+place a microwaved red pepper slice inside the sink,pick_heat_then_place_in_recep,trial_T20190906_200951_591592
+Heat up the egg in front of the tomato.,pick_heat_then_place_in_recep,trial_T20190906_204447_269451
+Place a heated egg on the counter.,pick_heat_then_place_in_recep,trial_T20190906_204447_269451
+Heat a tomato and chill it.,pick_heat_then_place_in_recep,trial_T20190909_003326_516119
+put a heated tomato into a fridge,pick_heat_then_place_in_recep,trial_T20190909_003326_516119
+pick up two red credit cards and place them on the counter top the tv set is on,pick_two_obj_and_place,trial_T20190907_201834_073281
+Put two credit cards down on a cabinet.,pick_two_obj_and_place,trial_T20190907_201834_073281
+To move two credit cards to the white shelf with the television on it.,pick_two_obj_and_place,trial_T20190907_201834_073281
+Move two sets of keys onto a chair seat.,pick_two_obj_and_place,trial_T20190906_213318_485668
+Place two key chains on a chair.,pick_two_obj_and_place,trial_T20190906_213318_485668
+Put keys on a seat's cushion.,pick_two_obj_and_place,trial_T20190906_213318_485668
+Move two CDs from the dresser to the shelf.,pick_two_obj_and_place,trial_T20190907_200622_451724
+Move two discs to a shelf.,pick_two_obj_and_place,trial_T20190907_200622_451724
+Take both CD's from the dresser and put them on the book shelf,pick_two_obj_and_place,trial_T20190907_200622_451724
+Move the spatulas from the sink into the cubbard,pick_two_obj_and_place,trial_T20190918_162346_300273
+Move two spatulas from sink and put in drawer near stove.,pick_two_obj_and_place,trial_T20190918_162346_300273
+Put spatulas in drawer,pick_two_obj_and_place,trial_T20190918_162346_300273
+Put two pencils on a desk.,pick_two_obj_and_place,trial_T20190907_234611_599540
+Putting two pencils on the white desk,pick_two_obj_and_place,trial_T20190911_224632_531947
+To move two pencils from the shelves to the white desk.,pick_two_obj_and_place,trial_T20190907_234611_599540
+Move the Soap bottles to the Toilet Tank.,pick_two_obj_and_place,trial_T20190909_145919_337726
+Place two bottles of soap on a toilet tank.,pick_two_obj_and_place,trial_T20190909_145919_337726
+Put two bottles of liquid soap on the toilet.,pick_two_obj_and_place,trial_T20190909_145919_337726
+Put two spatulas away in a drawer.,pick_two_obj_and_place,trial_T20190908_183331_203888
+Put two spatulas in the drawer,pick_two_obj_and_place,trial_T20190908_183331_203888
+Put two spatulas in the drawer by the stove.,pick_two_obj_and_place,trial_T20190908_183331_203888
+clean up a container and jar and put them onto the table,pick_two_obj_and_place,trial_T20190909_050706_578681
+"Put a red round object, a silver vase on the white table.",pick_two_obj_and_place,trial_T20190909_050706_578681
+Put a two vases on the dining table.,pick_two_obj_and_place,trial_T20190909_050706_578681
+Discard two sponges in a bathroom wastebasket.,pick_two_obj_and_place,trial_T20190907_163245_355955
+Put two sponges in the garbage.,pick_two_obj_and_place,trial_T20190907_163245_355955
+Put two sponges in the trash can.,pick_two_obj_and_place,trial_T20190907_163245_355955
+Place soap on top of toilet,pick_two_obj_and_place,trial_T20190908_113826_070070
+Place two perfume bottles on top of a toilet,pick_two_obj_and_place,trial_T20190908_113826_070070
+To move two bottles of lotion to the back of the toilet.,pick_two_obj_and_place,trial_T20190908_113826_070070
+Move two cloths to a shelf.,pick_two_obj_and_place,trial_T20190908_112333_938142
+Move two towels to an underneath shelf,pick_two_obj_and_place,trial_T20190908_112333_938142
+put two dirty cloths on to the shelf under the counter,pick_two_obj_and_place,trial_T20190908_112333_938142
+Move two credit cards to the coffee table.,pick_two_obj_and_place,trial_T20190911_170408_164050
+Pick up two credit cards from around the room and place them on the coffee table,pick_two_obj_and_place,trial_T20190911_170408_164050
+Place two credit cards on a table.,pick_two_obj_and_place,trial_T20190911_170408_164050
+place a funnel with a glass bowl on the table,pick_two_obj_and_place,trial_T20190910_072914_747890
+Put a vase and a lid on a table.,pick_two_obj_and_place,trial_T20190910_072914_747890
+Put the vase and the red disk on the table.,pick_two_obj_and_place,trial_T20190910_072914_747890
+Move two pillows from a sofa to a chair.,pick_two_obj_and_place,trial_T20190908_034605_540049
+Place the two pillows from the long sofa on to the chair with the red credit card.,pick_two_obj_and_place,trial_T20190908_034605_540049
+"Place two pillows inside the chair, one on the left and one on the right.",pick_two_obj_and_place,trial_T20190908_034605_540049
+Move two cell phones to a couch.,pick_two_obj_and_place,trial_T20190907_194445_206988
+Put two phones on the couch to the left of the door.,pick_two_obj_and_place,trial_T20190907_194445_206988
+Take both phones from the dresser and set them on the sofa.,pick_two_obj_and_place,trial_T20190907_194445_206988
+Move two glass bottles into a cabinet.,pick_two_obj_and_place,trial_T20190909_074653_538268
+place two bottles of wine inside of the kitchen cabinet to the bottom left of the sink,pick_two_obj_and_place,trial_T20190909_074653_538268
+Put two green bottles away in a cabinet below the roll of paper towels.,pick_two_obj_and_place,trial_T20190909_074653_538268
+move remote's from the table to the black chair,pick_two_obj_and_place,trial_T20190909_011022_706846
+Move two remote control wands from an end table to a chair seat.,pick_two_obj_and_place,trial_T20190909_011022_706846
+Take the remote controls and place them on the couch.,pick_two_obj_and_place,trial_T20190909_011022_706846
+place two sets of keys in desk drawer,pick_two_obj_and_place,trial_T20190909_035451_649886
+Place two sets of keys inside the desk drawer.,pick_two_obj_and_place,trial_T20190909_035451_649886
+Put two keys in a desk drawer.,pick_two_obj_and_place,trial_T20190909_035451_649886
+drop two pens on the cupboard between the beds,pick_two_obj_and_place,trial_T20190908_050747_727444
+Move two pens and place on a nightstand.,pick_two_obj_and_place,trial_T20190908_050747_727444
+To move two pens to the night stand.,pick_two_obj_and_place,trial_T20190908_050747_727444
+Put both heads of lettuce in the refrigerator.,pick_two_obj_and_place,trial_T20190909_005137_011141
+"Retrieve two heads of lettuce, place on top shelf of fridge",pick_two_obj_and_place,trial_T20190909_005137_011141
+"Take the heads of lettuce, put them in the refrigerator, shut the refrigerator door",pick_two_obj_and_place,trial_T20190909_005137_011141
+Place the toilet paper and cardboard roll in the drawer below the sink.,pick_two_obj_and_place,trial_T20190906_193352_707342
+put the tube and the toilet paper roll in the kitchen cabinet drawer,pick_two_obj_and_place,trial_T20190906_193352_707342
+Put toilet paper rolls in a drawer.,pick_two_obj_and_place,trial_T20190906_193352_707342
+Cut tomatoes in the microwave.,pick_two_obj_and_place,trial_T20190907_013704_727644
+Pick up a knife while two tomatoes cook in the microwave.,pick_two_obj_and_place,trial_T20190907_013704_727644
+Slice up two tomatoes in the microwave.,pick_two_obj_and_place,trial_T20190907_013704_727644
+place two purple bottles on counter to the right of bathtub,pick_two_obj_and_place,trial_T20190909_045033_783510
+Put two bottles down behind the tub in a bathroom.,pick_two_obj_and_place,trial_T20190909_045033_783510
+Put two spray bottle on the tub counter,pick_two_obj_and_place,trial_T20190909_045033_783510
+Move two newspapers from the sofa and table to the arm chair.,pick_two_obj_and_place,trial_T20190909_011031_694881
+Place news paper on the small couch.,pick_two_obj_and_place,trial_T20190909_011031_694881
+Put two newspaper on the chair,pick_two_obj_and_place,trial_T20190909_011031_694881
+Place the two pencils in the stand,pick_two_obj_and_place,trial_T20190907_003920_143354
+Put two pencils in a drawer.,pick_two_obj_and_place,trial_T20190907_003920_143354
+Putting pencils inside of a cabinet,pick_two_obj_and_place,trial_T20190907_003920_143354
+Move an empty roll and roll of toilet paper to the drawer.,pick_two_obj_and_place,trial_T20190908_151607_287067
+put a roll of toilet paper along with an empty toilet paper roll in to the drawer,pick_two_obj_and_place,trial_T20190908_151607_287067
+Put two rolls of toilet paper in the bathroom drawer.,pick_two_obj_and_place,trial_T20190908_151607_287067
+Place two pots on the shelf,pick_two_obj_and_place,trial_T20190907_210536_883114
+Put two pots on the brown shelf unit.,pick_two_obj_and_place,trial_T20190907_210536_883114
+Put two pots on the wooden shelf.,pick_two_obj_and_place,trial_T20190907_210536_883114
+pick up the two sauce pans off the stove to put them on the counter to the left,pick_two_obj_and_place,trial_T20190918_175910_161432
+Place the pans on the counter,pick_two_obj_and_place,trial_T20190918_175910_161432
+Put the pans on the kitchen counter,pick_two_obj_and_place,trial_T20190918_175910_161432
+"Pick up pens from the room, place on tv stand",pick_two_obj_and_place,trial_T20190908_043711_689596
+Set two pens on the TV stand.,pick_two_obj_and_place,trial_T20190908_043711_689596
+To move to pens to the television stand.,pick_two_obj_and_place,trial_T20190908_043711_689596
+Move two black rags to a small white dresser.,pick_two_obj_and_place,trial_T20190909_095845_033128
+Place two rags from the bath tub on the small white table to the right of the sink.,pick_two_obj_and_place,trial_T20190909_095845_033128
+To move two rags from the bath tub to the small white table to the right of the sink.,pick_two_obj_and_place,trial_T20190909_095845_033128
+clean up spray bottles and put them on top of the toilet,pick_two_obj_and_place,trial_T20190908_164720_891084
+Place spray bottles on top of the toilet.,pick_two_obj_and_place,trial_T20190908_164720_891084
+Put two white spray bottles on top of the toilet tank.,pick_two_obj_and_place,trial_T20190908_164720_891084
+drop two pieces of cloth on the toilet,pick_two_obj_and_place,trial_T20190909_114342_663548
+Put two pieces of purple fabric on top of the toilet tank.,pick_two_obj_and_place,trial_T20190909_114342_663548
+Put two purple cloths on top of the toilet,pick_two_obj_and_place,trial_T20190909_114342_663548
+Place two bottles on the toilet tank.,pick_two_obj_and_place,trial_T20190909_014637_759728
+put two bottles on toilet tank top,pick_two_obj_and_place,trial_T20190909_014637_759728
+Put two copper-colored bottles on top of the toilet tank.,pick_two_obj_and_place,trial_T20190909_014637_759728
+Put keys from a coffee table and a love seat respectively on a single sofa.,pick_two_obj_and_place,trial_T20190909_100237_670347
+put two pairs of keys in the chair,pick_two_obj_and_place,trial_T20190909_100237_670347
+Putting two sets of keys on the armchair,pick_two_obj_and_place,trial_T20190909_100237_670347
+Move two sculptures to the coffee table.,pick_two_obj_and_place,trial_T20190907_174318_168269
+Put a statue and a trophy on the coffee table.,pick_two_obj_and_place,trial_T20190907_174318_168269
+Put two statues on the coffee table.,pick_two_obj_and_place,trial_T20190907_174318_168269
+Move two bars of soap to the counter.,pick_two_obj_and_place,trial_T20190908_133156_866013
+Put soap near the sink.,pick_two_obj_and_place,trial_T20190908_133156_866013
+To move two bars of soap to next to the sink.,pick_two_obj_and_place,trial_T20190908_133156_866013
+Put the purple cloths on the small table,pick_two_obj_and_place,trial_T20190907_182136_372371
+Put two rags on the end table across from the toilet.,pick_two_obj_and_place,trial_T20190907_182136_372371
+Put two rags on the table.,pick_two_obj_and_place,trial_T20190907_182136_372371
+place two remote controller's down on the chair,pick_two_obj_and_place,trial_T20190909_081354_457269
+put two remotes on plush chair,pick_two_obj_and_place,trial_T20190909_081354_457269
+To move two remote to the left chair to the left of the chair.,pick_two_obj_and_place,trial_T20190909_081354_457269
+Move two mugs from the desktop to the desk storage space,pick_two_obj_and_place,trial_T20190910_055356_172564
+Move two white mugs into a cabinet.,pick_two_obj_and_place,trial_T20190910_055356_172564
+Pick up the cups on the desk and place them in the desk drawer.,pick_two_obj_and_place,trial_T20190910_055356_172564
+Place two apple slices and a knife in the microwave,pick_two_obj_and_place,trial_T20190909_045346_196671
+Put the knife and two apple slices from different apples inside the microwave.,pick_two_obj_and_place,trial_T20190909_045346_196671
+Put two apple slices in the microwave.,pick_two_obj_and_place,trial_T20190909_045346_196671
+Move the red rags from the cabinet to the top of the toilet tank.,pick_two_obj_and_place,trial_T20190908_152140_753366
+Move two cloths from cabinets to the back of the toilet.,pick_two_obj_and_place,trial_T20190908_152140_753366
+Put the red towels on the toilet.,pick_two_obj_and_place,trial_T20190908_152140_753366
+Move two discs to the trash can.,pick_two_obj_and_place,trial_T20190908_132301_116696
+Place two CDs in a trash bin,pick_two_obj_and_place,trial_T20190908_132301_116696
+Throw away two disks into garbage can,pick_two_obj_and_place,trial_T20190908_132301_116696
+Move two knives into the sink,pick_two_obj_and_place,trial_T20190908_124318_750122
+Move two knives to the sink.,pick_two_obj_and_place,trial_T20190908_124318_750122
+Put two knives in the sink.,pick_two_obj_and_place,trial_T20190908_124318_750122
+Move two spoons to the kitchen counter.,pick_two_obj_and_place,trial_T20190908_065238_500229
+"Pick up the spoons from the sink and table, put them both on the counter.",pick_two_obj_and_place,trial_T20190908_065238_500229
+Place two spoons on a counter.,pick_two_obj_and_place,trial_T20190908_065238_500229
+Place keys on a dresser,pick_two_obj_and_place,trial_T20190908_132529_662268
+Put two keys on the cabinet,pick_two_obj_and_place,trial_T20190908_132529_662268
+To move two sets of keys to the dresser.,pick_two_obj_and_place,trial_T20190908_132529_662268
+place both of the water spouts on top of the black cabinet on the floor,pick_two_obj_and_place,trial_T20190907_031145_289164
+Place two tea pots on the bench.,pick_two_obj_and_place,trial_T20190907_031145_289164
+Put two tea kettle on the display shelf.,pick_two_obj_and_place,trial_T20190907_031145_289164
+Move two rags from the bathtub to the sink.,pick_two_obj_and_place,trial_T20190909_074450_340302
+Pick up the rags from the bathtub and move them to the sink.,pick_two_obj_and_place,trial_T20190909_074450_340302
+put two red cloths in to the sink,pick_two_obj_and_place,trial_T20190909_074450_340302
+Move two knives to a sink.,pick_two_obj_and_place,trial_T20190908_124521_606135
+Place two butter knives in the sink.,pick_two_obj_and_place,trial_T20190908_124521_606135
+Place two knives into the sink.,pick_two_obj_and_place,trial_T20190908_124521_606135
+Place two pens into the top drawer of the white cabinet.,pick_two_obj_and_place,trial_T20190908_072228_981753
+Put two pens in the drawer of the television stand.,pick_two_obj_and_place,trial_T20190908_072228_981753
+Put two pens inside the top dresser drawer.,pick_two_obj_and_place,trial_T20190908_072228_981753
+Move cell phones to dresser.,pick_two_obj_and_place,trial_T20190908_042509_028087
+Move two cell phones at different areas of the room to the dresser,pick_two_obj_and_place,trial_T20190908_042509_028087
+Put two phones on the dresser at the foot of the bed.,pick_two_obj_and_place,trial_T20190908_042509_028087
+Put two cd on the dresser,pick_two_obj_and_place,trial_T20190908_085759_424304
+Put two CD's on a dresser.,pick_two_obj_and_place,trial_T20190908_085759_424304
+Put two CDs on a chest of drawers,pick_two_obj_and_place,trial_T20190908_085759_424304
+Place two bottles inside of the can,pick_two_obj_and_place,trial_T20190906_200415_535998
+Put the two bottles inside the bin next to the fridge.,pick_two_obj_and_place,trial_T20190906_200415_535998
+Recycle two wine bottles,pick_two_obj_and_place,trial_T20190906_200415_535998
+Place two spoons inside the drawer next to the refrigerator.,pick_two_obj_and_place,trial_T20190908_041203_753159
+Put two spoons in the drawer.,pick_two_obj_and_place,trial_T20190908_041203_753159
+Put two spoons in the drawer to the right of the fridge.,pick_two_obj_and_place,trial_T20190908_041203_753159
+put two sets of keys on to the night stand,pick_two_obj_and_place,trial_T20190908_161125_750427
+Putting two sets of keys on a nightstand,pick_two_obj_and_place,trial_T20190908_161125_750427
+To place two sets of keys on the table between the beds.,pick_two_obj_and_place,trial_T20190908_161125_750427
+Move two vases to an end table.,pick_two_obj_and_place,trial_T20190908_013635_132882
+Moving two vases from the fireplace to a side table,pick_two_obj_and_place,trial_T20190908_013635_132882
+Put two vases down on a table,pick_two_obj_and_place,trial_T20190908_013635_132882
+Place the two clocks that are on the black table on to the desk.,pick_two_obj_and_place,trial_T20190909_054541_175663
+Place two alarm clocks on a desk.,pick_two_obj_and_place,trial_T20190909_054541_175663
+To move two silver objects from the small black table to the desk.,pick_two_obj_and_place,trial_T20190909_054541_175663
+Place two newspapers on the right-hand yellow chair.,pick_two_obj_and_place,trial_T20190907_074201_426995
+Put two newspapers on a chair's cushion.,pick_two_obj_and_place,trial_T20190907_074201_426995
+Putting newspapers on the chair,pick_two_obj_and_place,trial_T20190907_074201_426995
+Move two watches to the inside of a desk.,pick_two_obj_and_place,trial_T20190911_150057_341885
+Place two watches on a shelf.,pick_two_obj_and_place,trial_T20190911_150057_341885
+place two wrist watches in the cabinet on the right side of the desk,pick_two_obj_and_place,trial_T20190911_150057_341885
+Move two candles to the counter by the sink.,pick_two_obj_and_place,trial_T20190909_082809_314519
+Move two candles to the counter in between the sinks.,pick_two_obj_and_place,trial_T20190909_082809_314519
+Place two candles on the middle of the storage table.,pick_two_obj_and_place,trial_T20190909_082809_314519
+Place two cards on the sofa next to the laptop,pick_two_obj_and_place,trial_T20190906_203503_354880
+Put the credit cards on the blue sofa,pick_two_obj_and_place,trial_T20190906_203503_354880
+Put two credit cards on a couch cushion.,pick_two_obj_and_place,trial_T20190906_203503_354880
+Put away the salt shakers.,pick_two_obj_and_place,trial_T20190908_102210_822954
+Put the salt and pepper grinders in the cabinet.,pick_two_obj_and_place,trial_T20190908_102210_822954
+To move two salt shakers to the cabinet below the counter.,pick_two_obj_and_place,trial_T20190908_102210_822954
+Move the cushions on the sofa to the arm chair.,pick_two_obj_and_place,trial_T20190918_164652_274628
+Put the pillows on the arm chair,pick_two_obj_and_place,trial_T20190918_164652_274628
+Set two pillows in the chair on the right.,pick_two_obj_and_place,trial_T20190918_164652_274628
+place two toilet paper rolls on toilet,pick_two_obj_and_place,trial_T20190909_080302_174780
+Put two rolls of toilet paper on the back of a toilet.,pick_two_obj_and_place,trial_T20190909_080302_174780
+put two toilet papers on toilet tank lid,pick_two_obj_and_place,trial_T20190909_080302_174780
+Place magazines on the table.,pick_two_obj_and_place,trial_T20190909_002648_871253
+Put both books on the desk.,pick_two_obj_and_place,trial_T20190909_002648_871253
+To move two books to the table at the foot of the bed.,pick_two_obj_and_place,trial_T20190909_002648_871253
+place a toilet paper roll and a toilet paper roll holding tube inside of the bathroom cabinet,pick_two_obj_and_place,trial_T20190909_085658_782847
+Put a new and empty toilet paper rolls into the cabinet.,pick_two_obj_and_place,trial_T20190909_085658_782847
+put toilet paper and roll in cabinet,pick_two_obj_and_place,trial_T20190909_085658_782847
+Moving kettle pots to the table.,pick_two_obj_and_place,trial_T20190906_233756_544999
+place two tea kettles on the black dining room table,pick_two_obj_and_place,trial_T20190906_233756_544999
+Put two kettles on a round table.,pick_two_obj_and_place,trial_T20190906_233756_544999
+Move bottles of lotion to the back of toilet.,pick_two_obj_and_place,trial_T20190907_184729_585161
+Place two dispensers on toilet tank,pick_two_obj_and_place,trial_T20190907_184729_585161
+Put the lotion bottles on top of the toilet,pick_two_obj_and_place,trial_T20190907_184729_585161
+put the toilet paper and the empty tube on the shelf,pick_two_obj_and_place,trial_T20190908_172037_784467
+Put toilet paper and an empty toilet paper roll on the shelf.,pick_two_obj_and_place,trial_T20190908_172037_784467
+Put toilet paper rolls onto shelf,pick_two_obj_and_place,trial_T20190908_172037_784467
+Place the two salt shakers on the wooden shelf.,pick_two_obj_and_place,trial_T20190906_200701_399969
+Place two salt shakers next to each other on a shelf in the corner of the room.,pick_two_obj_and_place,trial_T20190906_200701_399969
+Put the salt shakers from the counter and cabinet onto the wooden self.,pick_two_obj_and_place,trial_T20190906_200701_399969
+put two dishes on the coffee table,pick_two_obj_and_place,trial_T20190909_034051_446517
+"Retrieve a blue item and a red vase from the shelves, place them on the coffee table.",pick_two_obj_and_place,trial_T20190909_034051_446517
+TO move a blue and red lid to the living room table.,pick_two_obj_and_place,trial_T20190909_034051_446517
+Place two glass cups on the shelf.,pick_two_obj_and_place,trial_T20190908_015321_582840
+Put two cups on the shelf.,pick_two_obj_and_place,trial_T20190908_015321_582840
+To put the cups away.,pick_two_obj_and_place,trial_T20190908_015321_582840
+Place two glasses on a shelf.,pick_two_obj_and_place,trial_T20190908_015402_128805
+Put the glasses away on the shelf.,pick_two_obj_and_place,trial_T20190908_015402_128805
+To move two glasses from the cabinet above the wine bottle to the second shelf from the bottom of the shelves.,pick_two_obj_and_place,trial_T20190908_015402_128805
+Move the keys on the desk to the middle of the desk.,pick_two_obj_and_place,trial_T20190918_223544_338918
+Move two pairs of keys to a desk,pick_two_obj_and_place,trial_T20190918_223544_338918
+Pick up two set of keys from the top shelf of a desk and place them onto the desk.,pick_two_obj_and_place,trial_T20190918_223544_338918
+Place two green spray bottles on top of the white dresser,pick_two_obj_and_place,trial_T20190906_193324_684519
+Put two spray bottles on a cabinet.,pick_two_obj_and_place,trial_T20190906_193324_684519
+Put two spray bottles on top of a chest of drawers.,pick_two_obj_and_place,trial_T20190906_193324_684519
+Place an empty roll and a paper roll on the table,pick_two_obj_and_place,trial_T20190909_114817_260394
+Place two rolls of toilet paper on a table.,pick_two_obj_and_place,trial_T20190909_114817_260394
+To move a roll of toilet paper plus an empty roll to the black table.,pick_two_obj_and_place,trial_T20190909_114817_260394
+Move two green apples to a grey trash can.,pick_two_obj_and_place,trial_T20190907_153912_295856
+place two apples inside of the garbage bin,pick_two_obj_and_place,trial_T20190907_153912_295856
+Put 2 apples in a bin.,pick_two_obj_and_place,trial_T20190907_153912_295856
+put two bars of soap in to the trash can,pick_two_obj_and_place,trial_T20190908_143300_746836
+Put two bars of soap into a garbage can.,pick_two_obj_and_place,trial_T20190908_143300_746836
+To move two bars of soap to the green bin.,pick_two_obj_and_place,trial_T20190908_143300_746836
+drop two pens on the table,pick_two_obj_and_place,trial_T20190908_063003_015125
+Grab two pen and put them on the other side of the desk,pick_two_obj_and_place,trial_T20190908_063003_015125
+Moving blue pens from a desk to another location,pick_two_obj_and_place,trial_T20190908_063003_015125
+Move toilet paper and empty roll to black table.,pick_two_obj_and_place,trial_T20190909_193854_783741
+Putting a cardboard tube and a toilet paper roll on an end table,pick_two_obj_and_place,trial_T20190909_193854_783741
+To put a roll of toilet paper plus an empty roll on the black table.,pick_two_obj_and_place,trial_T20190909_193854_783741
+Moving 2 CD's to a drawer,pick_two_obj_and_place,trial_T20190908_180821_779973
+Put the CDs in the dark side table drawer,pick_two_obj_and_place,trial_T20190908_180821_779973
+Put two CDs in the drawer in the nightstand,pick_two_obj_and_place,trial_T20190908_180821_779973
+pick up the credit cards and place them in the drawer,pick_two_obj_and_place,trial_T20190909_020407_284128
+put two credit cards in bureau drawer,pick_two_obj_and_place,trial_T20190909_020407_284128
+To move two cards to the right drawer of the TV stand.,pick_two_obj_and_place,trial_T20190909_020407_284128
+Place soap into a trash bin.,pick_two_obj_and_place,trial_T20190908_143325_889991
+put 2 soap bars inside the green trash can,pick_two_obj_and_place,trial_T20190908_143325_889991
+Put two bars of soap in the trash bin.,pick_two_obj_and_place,trial_T20190908_143325_889991
+Put the two soap in the cabinet,pick_two_obj_and_place,trial_T20190909_081814_796540
+Put two soap bars inside the sink cabinet,pick_two_obj_and_place,trial_T20190909_081814_796540
+To move two bars of soap to the cabinet below the sink.,pick_two_obj_and_place,trial_T20190909_081814_796540
+Pit two grinders in the cabinet farthest from the stove on the right.,pick_two_obj_and_place,trial_T20190912_115301_827103
+Place two pepper grinders in the rightmost cabinet next to the oven.,pick_two_obj_and_place,trial_T20190912_115301_827103
+Put the two pepper shakers away.,pick_two_obj_and_place,trial_T20190912_115301_827103
+Place the soaps in the cabinet under the sink.,pick_two_obj_and_place,trial_T20190909_211711_664720
+Place two pump bottles in a cabinet.,pick_two_obj_and_place,trial_T20190909_211711_664720
+Store away two soap dispensers under the sink,pick_two_obj_and_place,trial_T20190909_211711_664720
+Move candle and toilet paper to back of toilet.,pick_two_obj_and_place,trial_T20190910_062201_303964
+Move two toilet rolls to the toilet.,pick_two_obj_and_place,trial_T20190910_062201_303964
+put an empty roll and a full roll of toilet paper on the toilet tank,pick_two_obj_and_place,trial_T20190910_062201_303964
+Place a salt shaker inside the top drawer on the sight side of the counter.,pick_two_obj_and_place,trial_T20190907_175527_049563
+Place two salt shakers in the drawer next to the sink.,pick_two_obj_and_place,trial_T20190907_175527_049563
+Put two salt shakers inside the drawer to the right of the sink.,pick_two_obj_and_place,trial_T20190907_175527_049563
+Place two cell phones on the grey  sofa.,pick_two_obj_and_place,trial_T20190907_231953_945601
+Place two smartphones on the couch.,pick_two_obj_and_place,trial_T20190907_231953_945601
+To gather 2 media devices and place them on the right side of the couch.,pick_two_obj_and_place,trial_T20190907_231953_945601
+Place orange object and toilet paper in middle drawer below sink,pick_two_obj_and_place,trial_T20190908_111346_211082
+put a cup ad toilet paper in a drawer,pick_two_obj_and_place,trial_T20190908_111346_211082
+Put candle and toilet paper in left side of a drawer.,pick_two_obj_and_place,trial_T20190908_111346_211082
+getting out the salt mills.,pick_two_obj_and_place,trial_T20190906_191855_392122
+place both of the salt shakers on top of the kitchen table,pick_two_obj_and_place,trial_T20190906_191855_392122
+Place two salt shakers on the dining table.,pick_two_obj_and_place,trial_T20190906_191855_392122
+Put the salt shakers on the table.,pick_two_obj_and_place,trial_T20190918_215048_043255
+Put two grinders on a table.,pick_two_obj_and_place,trial_T20190918_215048_043255
+To move two pepper mills from the counter to the table.,pick_two_obj_and_place,trial_T20190918_215048_043255
+place two pink sponges in black bin,pick_two_obj_and_place,trial_T20190909_055504_993999
+Throw away two bars of soap.,pick_two_obj_and_place,trial_T20190909_055504_993999
+throw away two soap bars into the trash,pick_two_obj_and_place,trial_T20190909_055504_993999
+Put away the spatulas.,pick_two_obj_and_place,trial_T20190906_235247_414897
+Put two spatulas in the drawer that has a knife above it.,pick_two_obj_and_place,trial_T20190906_235247_414897
+Put two spatulas into the drawer under the yellow-handled knife.,pick_two_obj_and_place,trial_T20190906_235247_414897
+"Grab both tomatoes, cook them in the microwave grab the knife from the sink",pick_two_obj_and_place,trial_T20190907_013546_073160
+"Place two tomatoes in the microwave, as well as cut them into slices.",pick_two_obj_and_place,trial_T20190907_013546_073160
+Put two tomatoes with the tops cut off into the microwave.,pick_two_obj_and_place,trial_T20190907_013546_073160
+Place the two rolls on the sink.,pick_two_obj_and_place,trial_T20190906_224516_486826
+"Place two rolls of toilet paper, one full and one empty, on a counter.",pick_two_obj_and_place,trial_T20190906_224516_486826
+Put two toilet paper rolls on a desk.,pick_two_obj_and_place,trial_T20190906_224516_486826
+Place toilet paper and orange object in lower right cabinet,pick_two_obj_and_place,trial_T20190908_141702_352728
+Put the toilet paper and the toilet paper tube inside the vanity.,pick_two_obj_and_place,trial_T20190908_141702_352728
+Store the cardboard spool in the cabinet.,pick_two_obj_and_place,trial_T20190908_141702_352728
+Place news paper on center table.,pick_two_obj_and_place,trial_T20190908_205451_924838
+place two newspapers on coffee table,pick_two_obj_and_place,trial_T20190908_205451_924838
+put two newspapers onto coffee table,pick_two_obj_and_place,trial_T20190908_205451_924838
+place two newspapers on top of the black sofa,pick_two_obj_and_place,trial_T20190906_190045_063430
+Placing newspaper onto the sofa,pick_two_obj_and_place,trial_T20190906_190045_063430
+Put the newspapers on the couch.,pick_two_obj_and_place,trial_T20190906_190045_063430
+Move two rags from the tub to a small white dresser.,pick_two_obj_and_place,trial_T20190909_095927_497623
+Place two black cloths on the dresser.,pick_two_obj_and_place,trial_T20190909_095927_497623
+To move two dirty rags to the table to the right of the sink.,pick_two_obj_and_place,trial_T20190909_095927_497623
+Put a knife and two slices of bread into a trash can.,pick_two_obj_and_place,trial_T20190907_235824_273660
+Put several items in the trash can.,pick_two_obj_and_place,trial_T20190907_235824_273660
+To put two slices of bread from two different loaves into the trash can.,pick_two_obj_and_place,trial_T20190907_235824_273660
+Move two credit cards from the nightstand to the table.,pick_two_obj_and_place,trial_T20190909_001332_765357
+Place two credit cards on the table.,pick_two_obj_and_place,trial_T20190909_001332_765357
+"Put two credit cards, from the nightstand, on the desk.",pick_two_obj_and_place,trial_T20190909_001332_765357
+Put the empty toilet paper roll on the toilet tank.,pick_two_obj_and_place,trial_T20190908_080311_139840
+Put two rolls on the toilet tank.,pick_two_obj_and_place,trial_T20190908_080311_139840
+To move two tubes to the back of the toilet.,pick_two_obj_and_place,trial_T20190908_080311_139840
+Put two bottles of lotion away under the sink.,pick_two_obj_and_place,trial_T20190909_080546_252803
+Put two containers in the drawer,pick_two_obj_and_place,trial_T20190909_080546_252803
+Put two soap bottles in the drawer.,pick_two_obj_and_place,trial_T20190909_080546_252803
+pick up soap from the tub   and candle  then put them in the bottom sink drawer.,pick_two_obj_and_place,trial_T20190909_022005_295641
+Putting two candles in a drawer,pick_two_obj_and_place,trial_T20190909_022005_295641
+to put the candles in the drawer,pick_two_obj_and_place,trial_T20190909_022005_295641
+Move the news paper to the couch.,pick_two_obj_and_place,trial_T20190909_010843_771227
+Move the newspapers from the coffee table and black shelf to the lounge chair.,pick_two_obj_and_place,trial_T20190909_010843_771227
+Put two newspapers on the chair,pick_two_obj_and_place,trial_T20190909_010843_771227
+Put the two couch pillows on the ottoman,pick_two_obj_and_place,trial_T20190907_030106_770418
+Put two cushions on an ottoman.,pick_two_obj_and_place,trial_T20190907_030106_770418
+Move two pans to a shelf to the left of the counter.,pick_two_obj_and_place,trial_T20190908_171357_561933
+Put two pots on a shelf.,pick_two_obj_and_place,trial_T20190908_171357_561933
+"Pick up two pepper shakers in different areas of the kitchen, place them on the table",pick_two_obj_and_place,trial_T20190919_002034_827829
+Put two pepper mills on a table.,pick_two_obj_and_place,trial_T20190919_002034_827829
+Put two rolls of toilet paper on the back of the toilet.,pick_two_obj_and_place,trial_T20190909_080347_367417
+To move two rolls of toilet paper to the back of the toilet.,pick_two_obj_and_place,trial_T20190909_080347_367417
