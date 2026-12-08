@@ -1,0 +1,10 @@
+# Lightweight inference & benchmark environment for Raspberry Pi 5 (64-bit OS, no PyTorch).
+# Record any wheel version adjustments required by the Pi 5 Python/aarch64 environment.
+scikit-learn==1.7.2
+numpy==2.2.6
+scipy==1.15.3
+joblib==1.6.0
+threadpoolctl==3.8.0
+onnxruntime==1.23.2
+tokenizers==0.23.3
+psutil==7.2.2

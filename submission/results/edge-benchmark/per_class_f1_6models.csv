@@ -1,0 +1,7 @@
+id,model,look_at_obj_in_light,pick_and_place_simple,pick_and_place_with_movable_recep,pick_clean_then_place_in_recep,pick_cool_then_place_in_recep,pick_heat_then_place_in_recep,pick_two_obj_and_place
+logistic_regression,Logistic Regression,0.99471,0.86235,0.92622,0.94048,0.91717,0.94902,0.95087
+linear_svc,Linear SVM,0.98936,0.86333,0.9325,0.93861,0.92153,0.95127,0.95556
+bert_fp32,BERT (FP32),0.99471,0.9015,0.9393,0.9501,0.8932,0.95257,0.96367
+bert_int8,BERT (INT8),0.99735,0.88925,0.9378,0.948,0.89162,0.95238,0.96238
+distilbert_fp32,DistilBERT (FP32),0.99471,0.89756,0.94155,0.952,0.89641,0.94545,0.96378
+distilbert_int8,DistilBERT (INT8),0.99471,0.89246,0.93461,0.94611,0.9,0.94523,0.96541
