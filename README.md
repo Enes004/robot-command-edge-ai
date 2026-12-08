@@ -2,6 +2,8 @@
 
 Natural language robot command classification using classical ML and Transformers, with INT8 quantization and edge deployment on Raspberry Pi 5.
 
+**Google Colab Notebook (BİL482):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Lm6t5Wq7WYhhthO7SGeq79CvxHWwj7ou) — https://colab.research.google.com/drive/1Lm6t5Wq7WYhhthO7SGeq79CvxHWwj7ou
+
 ## Repository structure
 
 | Path | Description |

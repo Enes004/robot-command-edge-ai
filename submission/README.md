@@ -14,9 +14,9 @@ Rapor ve sunum ekip tarafından hazırlanıyor. Tek ZIP tesliminden önce en az 
 
 ## Colab ve yerel Jupyter
 
-- Hazırlık dizinini bir bütün olarak Drive'a kopyalayın. Notebook'u Colab'da açın. İlk hücrede `MOUNT_DRIVE = True` yapın ve gerekirse `SUBMISSION_DIR` alanında tam klasör yolunu belirtin. Dizin Colab oturum diskine çıkarılmışsa `MOUNT_DRIVE` kapalı kalabilir.
-- Yerelde Python 3.10+ ile `python -m pip install -r requirements/requirements-notebook.txt notebook` komutunu çalıştırıp Jupyter'ı teslim dizininden başlatın.
-- Boş bir Git checkout'ta üç CSV yerel olarak kopyalanmalıdır. Mevcut `data/processed/` bölümünü olduğu gibi kullanın. Orijinal kopya yoksa resmi Lite arşivini [proje kaynak deposundaki](https://github.com/Enes004/robot-command-edge-ai/blob/c88c70da8081331e078826107dbfad790e863db0/README.md#prepare-the-alfred-dataset) adımlarla edinin ve `source/` dizininden `python -m scripts.prepare_alfred --input-dir ../dataset/json_2.1.0 --output-dir ../dataset` komutunu çalıştırın. Çıkarılan ham arşiv farklı bir dizindeyse `--input-dir` değerini düzenleyin.
+- **Google Colab doğrudan bağlantısı:** https://colab.research.google.com/drive/1Lm6t5Wq7WYhhthO7SGeq79CvxHWwj7ou (Notebook Colab'da açıldığında proje deposunu ve `submission/dataset/` altındaki CSV dosyalarını otomatik olarak klonlar; ayrıca Drive bağlamak gerekmez.)
+- İsteğe bağlı olarak hazırlık dizinini Drive'a kopyalayıp ilk hücrede `MOUNT_DRIVE = True` yapabilirsiniz.
+- Yerelde Python 3.10+ ile `python -m pip install -r requirements/requirements-notebook.txt notebook` komutunu çalıştırıp Jupyter'ı teslim dizininden başlatın; yerel `submission/` dosyaları otomatik algılanır.
 
 ## Evaluation mode
 
